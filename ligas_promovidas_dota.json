@@ -1,6 +1,6 @@
 {
  "_como": "ligas que a OpenDota marca fora de professional/premium; promovida = entra no produto como professional (ligas_dota.classificar). acompanhar = ligas cujas partidas o robo traz pelo /leagues/{id}/matchIds. julgadas = ligas ja olhadas pela varredura.",
- "gerado_em": "2026-11-28T04:24:08",
+ "gerado_em": "2026-11-28T18:44:14",
  "ligas": {
   "16110": {
    "nome": "Dota 2 Space League",
@@ -402,9 +402,9 @@
   "20212": {
    "nome": "Esportsprocircuit",
    "tier": "excluded",
-   "partidas": 227,
-   "pct_pro": 33.5,
-   "ate": "2026-11-27",
+   "partidas": 229,
+   "pct_pro": 33.6,
+   "ate": "2026-11-28",
    "promovida": false,
    "motivo": "liga de nível mais baixo: 34% de times profissionais (corte: 50%)",
    "nivel_baixo": true
@@ -422,29 +422,29 @@
   "20275": {
    "nome": "Ultras Dota Pro League  2026-2027",
    "tier": "excluded",
-   "partidas": 390,
+   "partidas": 403,
    "pct_pro": 50.1,
-   "ate": "2026-11-27",
+   "ate": "2026-11-28",
    "promovida": true,
-   "motivo": "50% das participacoes sao de times do universo profissional (390 partidas; rodada 2)"
+   "motivo": "50% das participacoes sao de times do universo profissional (403 partidas; rodada 2)"
   },
   "20276": {
    "nome": "European Pro League  2026-2027 Season",
    "tier": "excluded",
-   "partidas": 97,
-   "pct_pro": 67.0,
-   "ate": "2026-11-27",
+   "partidas": 100,
+   "pct_pro": 68.0,
+   "ate": "2026-11-28",
    "promovida": true,
-   "motivo": "67% das participacoes sao de times do universo profissional (97 partidas; rodada 1)"
+   "motivo": "68% das participacoes sao de times do universo profissional (100 partidas; rodada 1)"
   },
   "20277": {
    "nome": "EPL World Series: Southeast Asia 2026-2027 Season",
    "tier": "excluded",
-   "partidas": 97,
-   "pct_pro": 58.2,
-   "ate": "2026-11-27",
+   "partidas": 104,
+   "pct_pro": 57.7,
+   "ate": "2026-11-28",
    "promovida": true,
-   "motivo": "58% das participacoes sao de times do universo profissional (97 partidas; rodada 2)"
+   "motivo": "58% das participacoes sao de times do universo profissional (104 partidas; rodada 2)"
   },
   "20334": {
    "nome": "NEXUS SERIES II",
@@ -1020,7 +1020,7 @@
   },
   "20387": {
    "nome": "DPL #8",
-   "ids": 2,
+   "ids": 17,
    "time_pro": false
   },
   "20386": {
