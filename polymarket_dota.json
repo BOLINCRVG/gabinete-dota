@@ -1,15 +1,15 @@
 {
- "coletado_em": "2026-11-28T15:51:14+00:00",
+ "coletado_em": "2026-11-28T18:24:38+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=102366",
  "partidas": [
   {
    "time_a": "Team Synapse",
    "time_b": "V",
-   "p_a": 0.775,
-   "p_b": 0.225,
+   "p_a": 0.77,
+   "p_b": 0.23,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.33,
-   "liquidez": 76.0845,
+   "spread": 0.34,
+   "liquidez": 73.3536,
    "volume": 308.06165300000004,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group A",
@@ -64,7 +64,7 @@
    "p_b": 0.83,
    "fonte_preco": "meio_do_livro",
    "spread": 0.12,
-   "liquidez": 211.0546,
+   "liquidez": 203.186,
    "volume": null,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group A",
@@ -79,10 +79,10 @@
       "4ikibamboni",
       "Team Synapse"
      ],
-     "p1": 0.23,
+     "p1": 0.495,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.3,
-     "liquidez": 97.4241
+     "spread": 0.89,
+     "liquidez": 23.4927
     },
     {
      "tipo": "child_moneyline",
@@ -92,10 +92,10 @@
       "4ikibamboni",
       "Team Synapse"
      ],
-     "p1": 0.255,
+     "p1": 0.275,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.23,
-     "liquidez": 198.8663
+     "spread": 0.21,
+     "liquidez": 81.2654
     },
     {
      "tipo": "totals",
@@ -105,25 +105,25 @@
       "Over",
       "Under"
      ],
-     "p1": 0.49,
+     "p1": 0.495,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.82,
-     "liquidez": 15.8196
+     "spread": 0.87,
+     "liquidez": 18.039
     }
    ]
   },
   {
    "time_a": "Hokori",
    "time_b": "Legends Gaming",
-   "p_a": 0.73,
-   "p_b": 0.27,
+   "p_a": 0.315,
+   "p_b": 0.685,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.18,
-   "liquidez": 462.8726,
-   "volume": null,
+   "spread": 0.05,
+   "liquidez": 1651.9891,
+   "volume": 481.58337800000004,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group B",
-   "inicio_utc": "2026-11-28 18:00:00+00",
+   "inicio_utc": "2026-11-28 19:00:00+00",
    "evento": "dota2-hkr-legend1-2026-11-28",
    "mercados": [
     {
@@ -134,10 +134,10 @@
       "Hokori",
       "Legends Gaming"
      ],
-     "p1": 0.505,
+     "p1": 0.32,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.95,
-     "liquidez": 5.0995
+     "spread": 0.4,
+     "liquidez": 136.8019
     },
     {
      "tipo": "child_moneyline",
@@ -147,10 +147,10 @@
       "Hokori",
       "Legends Gaming"
      ],
-     "p1": 0.53,
+     "p1": 0.435,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.88,
-     "liquidez": 5.1191
+     "spread": 0.37,
+     "liquidez": 234.6749
     },
     {
      "tipo": "totals",
@@ -163,7 +163,75 @@
      "p1": 0.5,
      "fonte_preco": "meio_do_livro",
      "spread": 0.98,
-     "liquidez": 1.9198
+     "liquidez": 1.92
+    }
+   ]
+  },
+  {
+   "time_a": "Team Yandex",
+   "time_b": "1win",
+   "p_a": 0.665,
+   "p_b": 0.335,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.01,
+   "liquidez": 27108.9882,
+   "volume": 556.026864,
+   "bo": 3,
+   "torneio": "BLAST Slam Playoffs",
+   "inicio_utc": "2026-11-29 10:00:00+00",
+   "evento": "dota2-ty-1win-2026-11-29",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "mapa": 1,
+     "linha": null,
+     "lados": [
+      "Team Yandex",
+      "1win"
+     ],
+     "p1": 0.615,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.03,
+     "liquidez": 10333.2049
+    },
+    {
+     "tipo": "child_moneyline",
+     "mapa": 2,
+     "linha": null,
+     "lados": [
+      "Team Yandex",
+      "1win"
+     ],
+     "p1": 0.63,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.02,
+     "liquidez": 9699.1857
+    },
+    {
+     "tipo": "totals",
+     "mapa": 0,
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.46,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.02,
+     "liquidez": 5059.4174
+    },
+    {
+     "tipo": "map_handicap",
+     "mapa": 0,
+     "linha": -1.5,
+     "lados": [
+      "Team Yandex",
+      "1win"
+     ],
+     "p1": 0.4,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.02,
+     "liquidez": 11581.9634
     }
    ]
   }
