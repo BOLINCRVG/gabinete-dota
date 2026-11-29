@@ -36,3 +36,12 @@ class TestCompletudeDota(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestNomeComId(unittest.TestCase):
+    def test_team_allied_casa_com_allied_hash_id(self):
+        from app_core.schedule_import_core import resolve_schedule_team as r
+        T = ["Allied #10331595", "Team Spirit", "Hokori", "Hokori #7119077"]
+        self.assertEqual(r("Team Allied", T, {}), ("Allied #10331595", True))
+        self.assertEqual(r("Hokori", T, {}), ("Hokori", True))      # o nome sem #id ganha
+        self.assertEqual(r("V", T, {})[1], False)
