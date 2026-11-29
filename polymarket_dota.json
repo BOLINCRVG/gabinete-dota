@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-11-29T09:21:29+00:00",
+ "coletado_em": "2026-11-29T09:25:41+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=102366",
  "partidas": [
   {
@@ -9,7 +9,7 @@
    "p_b": 0.23,
    "fonte_preco": "meio_do_livro",
    "spread": 0.34,
-   "liquidez": 67.2537,
+   "liquidez": 71.2537,
    "volume": 308.06165300000004,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group A",
@@ -64,7 +64,7 @@
    "p_b": 0.83,
    "fonte_preco": "meio_do_livro",
    "spread": 0.12,
-   "liquidez": 234.8822,
+   "liquidez": 217.5222,
    "volume": null,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group A",
@@ -82,7 +82,7 @@
      "p1": 0.275,
      "fonte_preco": "meio_do_livro",
      "spread": 0.21,
-     "liquidez": 75.0343
+     "liquidez": 93.4341
     },
     {
      "tipo": "child_moneyline",
@@ -95,7 +95,7 @@
      "p1": 0.28,
      "fonte_preco": "meio_do_livro",
      "spread": 0.2,
-     "liquidez": 91.7537
+     "liquidez": 76.5134
     },
     {
      "tipo": "totals",
@@ -108,7 +108,7 @@
      "p1": 0.495,
      "fonte_preco": "meio_do_livro",
      "spread": 0.83,
-     "liquidez": 21.3795
+     "liquidez": 19.8315
     }
    ]
   },
@@ -119,7 +119,7 @@
    "p_b": 0.375,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 157070.2365,
+   "liquidez": 154419.355,
    "volume": 106976.34998500001,
    "bo": 3,
    "torneio": "BLAST Slam Playoffs",
@@ -137,7 +137,7 @@
      "p1": 0.595,
      "fonte_preco": "meio_do_livro",
      "spread": 0.01,
-     "liquidez": 39234.3186
+     "liquidez": 39255.1166
     },
     {
      "tipo": "child_moneyline",
@@ -150,7 +150,7 @@
      "p1": 0.595,
      "fonte_preco": "meio_do_livro",
      "spread": 0.01,
-     "liquidez": 29032.4621
+     "liquidez": 28710.1945
     },
     {
      "tipo": "totals",
@@ -160,10 +160,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.475,
+     "p1": 0.48,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.01,
-     "liquidez": 28937.5231
+     "spread": 0.02,
+     "liquidez": 28962.6921
     },
     {
      "tipo": "map_handicap",
@@ -176,18 +176,18 @@
      "p1": 0.355,
      "fonte_preco": "meio_do_livro",
      "spread": 0.01,
-     "liquidez": 100965.9587
+     "liquidez": 102284.1071
     }
    ]
   },
   {
    "time_a": "Legends Gaming",
    "time_b": "Red John",
-   "p_a": 0.55,
-   "p_b": 0.45,
+   "p_a": 0.545,
+   "p_b": 0.455,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.04,
-   "liquidez": 2003.9506,
+   "spread": 0.03,
+   "liquidez": 1843.0426,
    "volume": 45.866665,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group B",
@@ -202,10 +202,10 @@
       "Legends Gaming",
       "Red John"
      ],
-     "p1": 0.485,
+     "p1": 0.49,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.19,
-     "liquidez": 213.027
+     "spread": 0.2,
+     "liquidez": 239.897
     },
     {
      "tipo": "child_moneyline",
@@ -215,10 +215,10 @@
       "Legends Gaming",
       "Red John"
      ],
-     "p1": 0.49,
+     "p1": 0.485,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.2,
-     "liquidez": 219.7602
+     "spread": 0.19,
+     "liquidez": 193.7342
     },
     {
      "tipo": "totals",
@@ -238,11 +238,11 @@
   {
    "time_a": "Hokori",
    "time_b": "Troll Division",
-   "p_a": 0.595,
-   "p_b": 0.405,
+   "p_a": 0.56,
+   "p_b": 0.44,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.11,
-   "liquidez": 707.1352,
+   "spread": 0.14,
+   "liquidez": 912.4302,
    "volume": 109.036401,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group B",
