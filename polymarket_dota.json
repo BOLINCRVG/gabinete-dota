@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-11-29T09:25:41+00:00",
+ "coletado_em": "2026-11-29T15:53:45+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=102366",
  "partidas": [
   {
@@ -60,11 +60,11 @@
   {
    "time_a": "4ikibamboni",
    "time_b": "Team Synapse",
-   "p_a": 0.17,
-   "p_b": 0.83,
+   "p_a": 0.175,
+   "p_b": 0.825,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.12,
-   "liquidez": 217.5222,
+   "spread": 0.13,
+   "liquidez": 200.5803,
    "volume": null,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group A",
@@ -79,10 +79,10 @@
       "4ikibamboni",
       "Team Synapse"
      ],
-     "p1": 0.275,
+     "p1": 0.26,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.21,
-     "liquidez": 93.4341
+     "spread": 0.28,
+     "liquidez": 83.4711
     },
     {
      "tipo": "child_moneyline",
@@ -92,10 +92,10 @@
       "4ikibamboni",
       "Team Synapse"
      ],
-     "p1": 0.28,
+     "p1": 0.25,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.2,
-     "liquidez": 76.5134
+     "spread": 0.3,
+     "liquidez": 85.8916
     },
     {
      "tipo": "totals",
@@ -104,146 +104,23 @@
      "lados": [
       "Over",
       "Under"
-     ],
-     "p1": 0.495,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.83,
-     "liquidez": 19.8315
-    }
-   ]
-  },
-  {
-   "time_a": "Team Yandex",
-   "time_b": "1win",
-   "p_a": 0.625,
-   "p_b": 0.375,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 154419.355,
-   "volume": 106976.34998500001,
-   "bo": 3,
-   "torneio": "BLAST Slam Playoffs",
-   "inicio_utc": "2026-11-29 10:00:00+00",
-   "evento": "dota2-ty-1win-2026-11-29",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "mapa": 1,
-     "linha": null,
-     "lados": [
-      "Team Yandex",
-      "1win"
-     ],
-     "p1": 0.595,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.01,
-     "liquidez": 39255.1166
-    },
-    {
-     "tipo": "child_moneyline",
-     "mapa": 2,
-     "linha": null,
-     "lados": [
-      "Team Yandex",
-      "1win"
-     ],
-     "p1": 0.595,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.01,
-     "liquidez": 28710.1945
-    },
-    {
-     "tipo": "totals",
-     "mapa": 0,
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.48,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.02,
-     "liquidez": 28962.6921
-    },
-    {
-     "tipo": "map_handicap",
-     "mapa": 0,
-     "linha": -1.5,
-     "lados": [
-      "Team Yandex",
-      "1win"
-     ],
-     "p1": 0.355,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.01,
-     "liquidez": 102284.1071
-    }
-   ]
-  },
-  {
-   "time_a": "Legends Gaming",
-   "time_b": "Red John",
-   "p_a": 0.545,
-   "p_b": 0.455,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.03,
-   "liquidez": 1843.0426,
-   "volume": 45.866665,
-   "bo": 3,
-   "torneio": "Esports Pro Circuit  Group B",
-   "inicio_utc": "2026-11-29 15:00:00+00",
-   "evento": "dota2-legend1-redjoh-2026-11-29",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "mapa": 1,
-     "linha": null,
-     "lados": [
-      "Legends Gaming",
-      "Red John"
      ],
      "p1": 0.49,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.2,
-     "liquidez": 239.897
-    },
-    {
-     "tipo": "child_moneyline",
-     "mapa": 2,
-     "linha": null,
-     "lados": [
-      "Legends Gaming",
-      "Red John"
-     ],
-     "p1": 0.485,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.19,
-     "liquidez": 193.7342
-    },
-    {
-     "tipo": "totals",
-     "mapa": 0,
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.5,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.92,
-     "liquidez": 4.5192
+     "spread": 0.88,
+     "liquidez": 7.3976
     }
    ]
   },
   {
    "time_a": "Hokori",
    "time_b": "Troll Division",
-   "p_a": 0.56,
-   "p_b": 0.44,
+   "p_a": 0.295,
+   "p_b": 0.705,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.14,
-   "liquidez": 912.4302,
-   "volume": 109.036401,
+   "spread": 0.07,
+   "liquidez": 2936.5896,
+   "volume": 573.5844119999999,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group B",
    "inicio_utc": "2026-11-29 18:00:00+00",
@@ -257,10 +134,10 @@
       "Hokori",
       "Troll Division"
      ],
-     "p1": 0.485,
+     "p1": 0.49,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.87,
-     "liquidez": 99.6612
+     "spread": 0.92,
+     "liquidez": 22.7236
     },
     {
      "tipo": "child_moneyline",
@@ -270,10 +147,10 @@
       "Hokori",
       "Troll Division"
      ],
-     "p1": 0.5,
+     "p1": 0.505,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.92,
-     "liquidez": 97.2902
+     "spread": 0.83,
+     "liquidez": 34.8358
     },
     {
      "tipo": "totals",
@@ -285,8 +162,8 @@
      ],
      "p1": 0.5,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.92,
-     "liquidez": 4.519
+     "spread": 0.98,
+     "liquidez": 1.9198
     }
    ]
   }
