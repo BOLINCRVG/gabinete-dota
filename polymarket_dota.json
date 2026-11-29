@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-11-29T00:47:34+00:00",
+ "coletado_em": "2026-11-29T01:37:25+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=102366",
  "partidas": [
   {
@@ -79,10 +79,10 @@
       "4ikibamboni",
       "Team Synapse"
      ],
-     "p1": 0.225,
+     "p1": 0.235,
      "fonte_preco": "meio_do_livro",
      "spread": 0.27,
-     "liquidez": 187.6033
+     "liquidez": 213.4663
     },
     {
      "tipo": "child_moneyline",
@@ -92,10 +92,10 @@
       "4ikibamboni",
       "Team Synapse"
      ],
-     "p1": 0.225,
+     "p1": 0.24,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.29,
-     "liquidez": 97.5509
+     "spread": 0.28,
+     "liquidez": 143.7941
     },
     {
      "tipo": "totals",
@@ -105,10 +105,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.46,
+     "p1": 0.51,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.82,
-     "liquidez": 20.4639
+     "spread": 0.88,
+     "liquidez": 12.4894
     }
    ]
   },
@@ -119,8 +119,8 @@
    "p_b": 0.375,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 48760.5184,
-   "volume": 52211.71838800001,
+   "liquidez": 53328.7973,
+   "volume": 72650.94434300001,
    "bo": 3,
    "torneio": "BLAST Slam Playoffs",
    "inicio_utc": "2026-11-29 10:00:00+00",
@@ -137,7 +137,7 @@
      "p1": 0.595,
      "fonte_preco": "meio_do_livro",
      "spread": 0.01,
-     "liquidez": 19285.6087
+     "liquidez": 19382.2106
     },
     {
      "tipo": "child_moneyline",
@@ -147,10 +147,10 @@
       "Team Yandex",
       "1win"
      ],
-     "p1": 0.59,
+     "p1": 0.585,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.02,
-     "liquidez": 15538.667
+     "spread": 0.01,
+     "liquidez": 15244.8176
     },
     {
      "tipo": "totals",
@@ -163,7 +163,7 @@
      "p1": 0.48,
      "fonte_preco": "meio_do_livro",
      "spread": 0.02,
-     "liquidez": 10963.2095
+     "liquidez": 10887.8897
     },
     {
      "tipo": "map_handicap",
@@ -176,7 +176,7 @@
      "p1": 0.355,
      "fonte_preco": "meio_do_livro",
      "spread": 0.01,
-     "liquidez": 17450.3039
+     "liquidez": 17725.6515
     }
    ]
   },
@@ -187,7 +187,7 @@
    "p_b": 0.285,
    "fonte_preco": "meio_do_livro",
    "spread": 0.43,
-   "liquidez": 192.3417,
+   "liquidez": 192.5032,
    "volume": null,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group B",
@@ -205,7 +205,7 @@
      "p1": 0.5,
      "fonte_preco": "meio_do_livro",
      "spread": 0.92,
-     "liquidez": 95.9738
+     "liquidez": 94.9196
     },
     {
      "tipo": "child_moneyline",
@@ -242,7 +242,7 @@
    "p_b": 0.5,
    "fonte_preco": "meio_do_livro",
    "spread": 0.88,
-   "liquidez": 155.7679,
+   "liquidez": 146.7556,
    "volume": null,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group B",
