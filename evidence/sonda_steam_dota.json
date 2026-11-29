@@ -1,9 +1,9 @@
 {
- "quando": "2026-11-28T18:27:45+00:00",
+ "quando": "2026-11-29T03:13:46+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9108161664,
-  "data": "2026-11-27T21:00:46.000Z"
+  "match_id": 9109378181,
+  "data": "2026-11-28T17:24:20.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -26,22 +26,22 @@
   ]
  },
  "GetMatchHistory_por_liga": {
+  "20275": {
+   "status": 200,
+   "partidas": 43,
+   "mais_novas_que_a_base": 1,
+   "resultado": 1
+  },
   "20277": {
    "status": 200,
    "partidas": 55,
-   "mais_novas_que_a_base": 7,
+   "mais_novas_que_a_base": 0,
    "resultado": 1
   },
-  "20275": {
+  "20208": {
    "status": 200,
-   "partidas": 42,
-   "mais_novas_que_a_base": 13,
-   "resultado": 1
-  },
-  "20212": {
-   "status": 200,
-   "partidas": 50,
-   "mais_novas_que_a_base": 2,
+   "partidas": 62,
+   "mais_novas_que_a_base": 0,
    "resultado": 1
   }
  },
@@ -68,8 +68,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 19,
-  "com_scoreboard": 18,
+  "jogos": 7,
+  "com_scoreboard": 6,
   "estrutura_jogo": {
    "players": [
     {
@@ -138,47 +138,47 @@
     }
    }
   },
-  "lidos_pelo_app": 11,
+  "lidos_pelo_app": 5,
   "exemplo_lido": {
-   "radiant": "PANDA EL TERRO DE LAS BB",
-   "dire": "VILLANO Y SUS KBROS",
+   "radiant": "REGROUP GAMING",
+   "dire": "The Secret Shop",
    "picks": [
     [
-     "65",
-     "93",
-     "86",
-     "5",
-     "28"
+     "145",
+     "15",
+     "69",
+     "131",
+     "30"
     ],
     [
-     "49",
+     "18",
+     "7",
      "135",
-     "61",
-     "64",
-     "14"
+     "27",
+     "85"
     ]
    ],
    "bans": [
     [
-     "58",
-     "46",
-     "43",
-     "23",
-     "70",
+     "93",
      "76",
-     "13"
+     "112",
+     "1",
+     "60",
+     "39",
+     "16"
     ],
     [
-     "11",
-     "8",
-     "109",
-     "7",
-     "113",
-     "35",
-     "138"
+     "38",
+     "119",
+     "102",
+     "13",
+     "72",
+     "12",
+     "32"
     ]
    ],
-   "duracao": 721.7667846679688
+   "duracao": 1309.333251953125
   }
  }
 }
