@@ -1,9 +1,9 @@
 {
- "quando": "2026-11-29T03:13:46+00:00",
+ "quando": "2026-11-29T18:51:38+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9109378181,
-  "data": "2026-11-28T17:24:20.000Z"
+  "match_id": 9109624937,
+  "data": "2026-11-28T20:16:18.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -28,8 +28,8 @@
  "GetMatchHistory_por_liga": {
   "20275": {
    "status": 200,
-   "partidas": 43,
-   "mais_novas_que_a_base": 1,
+   "partidas": 39,
+   "mais_novas_que_a_base": 10,
    "resultado": 1
   },
   "20277": {
@@ -41,7 +41,7 @@
   "20208": {
    "status": 200,
    "partidas": 62,
-   "mais_novas_que_a_base": 0,
+   "mais_novas_que_a_base": 5,
    "resultado": 1
   }
  },
@@ -68,8 +68,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 7,
-  "com_scoreboard": 6,
+  "jogos": 23,
+  "com_scoreboard": 23,
   "estrutura_jogo": {
    "players": [
     {
@@ -78,18 +78,6 @@
      "team": "int"
     }
    ],
-   "radiant_team": {
-    "team_name": "str",
-    "team_id": "int",
-    "team_logo": "int",
-    "complete": "bool"
-   },
-   "dire_team": {
-    "team_name": "str",
-    "team_id": "int",
-    "team_logo": "int",
-    "complete": "bool"
-   },
    "lobby_id": "int",
    "match_id": "int",
    "spectators": "int",
@@ -106,12 +94,6 @@
      "score": "int",
      "tower_state": "int",
      "barracks_state": "int",
-     "picks": [
-      "dict"
-     ],
-     "bans": [
-      "dict"
-     ],
      "players": [
       "dict"
      ],
@@ -123,12 +105,6 @@
      "score": "int",
      "tower_state": "int",
      "barracks_state": "int",
-     "picks": [
-      "dict"
-     ],
-     "bans": [
-      "dict"
-     ],
      "players": [
       "dict"
      ],
@@ -138,47 +114,39 @@
     }
    }
   },
-  "lidos_pelo_app": 5,
+  "lidos_pelo_app": 12,
   "exemplo_lido": {
-   "radiant": "REGROUP GAMING",
-   "dire": "The Secret Shop",
+   "radiant": "DOTADATING ",
+   "dire": "",
    "picks": [
     [
-     "145",
-     "15",
-     "69",
-     "131",
-     "30"
+     "94",
+     "62",
+     "55",
+     "104",
+     "100"
     ],
     [
-     "18",
-     "7",
-     "135",
-     "27",
-     "85"
+     "74",
+     "65",
+     "81",
+     "3",
+     "21"
     ]
    ],
    "bans": [
     [
-     "93",
-     "76",
-     "112",
-     "1",
-     "60",
-     "39",
-     "16"
+     "102",
+     "35",
+     "37"
     ],
     [
-     "38",
-     "119",
-     "102",
-     "13",
-     "72",
-     "12",
-     "32"
+     "28",
+     "108",
+     "36"
     ]
    ],
-   "duracao": 1309.333251953125
+   "duracao": 476.16668701171875
   }
  }
 }
