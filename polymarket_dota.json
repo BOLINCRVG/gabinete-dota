@@ -1,15 +1,15 @@
 {
- "coletado_em": "2026-11-29T22:55:08+00:00",
+ "coletado_em": "2026-11-30T00:45:50+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=102366",
  "partidas": [
   {
    "time_a": "Team Synapse",
    "time_b": "V",
-   "p_a": 0.78,
-   "p_b": 0.22,
+   "p_a": 0.775,
+   "p_b": 0.225,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.32,
-   "liquidez": 84.8665,
+   "spread": 0.33,
+   "liquidez": 79.5309,
    "volume": 308.06165300000004,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group A",
@@ -60,11 +60,11 @@
   {
    "time_a": "4ikibamboni",
    "time_b": "Team Synapse",
-   "p_a": 0.185,
-   "p_b": 0.815,
+   "p_a": 0.175,
+   "p_b": 0.825,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.11,
-   "liquidez": 148.1215,
+   "spread": 0.13,
+   "liquidez": 135.0172,
    "volume": null,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group A",
@@ -79,10 +79,10 @@
       "4ikibamboni",
       "Team Synapse"
      ],
-     "p1": 0.275,
+     "p1": 0.245,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.25,
-     "liquidez": 55.5244
+     "spread": 0.29,
+     "liquidez": 173.8109
     },
     {
      "tipo": "child_moneyline",
@@ -95,7 +95,7 @@
      "p1": 0.25,
      "fonte_preco": "meio_do_livro",
      "spread": 0.3,
-     "liquidez": 52.1668
+     "liquidez": 79.221
     },
     {
      "tipo": "totals",
@@ -105,22 +105,22 @@
       "Over",
       "Under"
      ],
-     "p1": 0.48,
+     "p1": 0.475,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.86,
-     "liquidez": 30.3451
+     "spread": 0.87,
+     "liquidez": 12.9618
     }
    ]
   },
   {
    "time_a": "Red John",
    "time_b": "old blood",
-   "p_a": 0.73,
-   "p_b": 0.27,
+   "p_a": 0.505,
+   "p_b": 0.495,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.42,
-   "liquidez": 289.8989,
-   "volume": null,
+   "spread": 0.73,
+   "liquidez": 399.8449,
+   "volume": 17.0,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group B",
    "inicio_utc": "2026-11-30 09:00:00+00",
@@ -137,7 +137,7 @@
      "p1": 0.5,
      "fonte_preco": "meio_do_livro",
      "spread": 0.84,
-     "liquidez": 97.3314
+     "liquidez": 97.8319
     },
     {
      "tipo": "child_moneyline",
@@ -150,7 +150,7 @@
      "p1": 0.5,
      "fonte_preco": "meio_do_livro",
      "spread": 0.92,
-     "liquidez": 96.6342
+     "liquidez": 97.2816
     },
     {
      "tipo": "totals",
@@ -170,11 +170,11 @@
   {
    "time_a": "Troll Division",
    "time_b": "Legends Gaming",
-   "p_a": 0.47,
-   "p_b": 0.53,
+   "p_a": 0.29,
+   "p_b": 0.71,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.9,
-   "liquidez": 5.2595,
+   "spread": 0.26,
+   "liquidez": 804.12,
    "volume": null,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group B",
@@ -204,8 +204,8 @@
      ],
      "p1": 0.5,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.96,
-     "liquidez": 3.8842
+     "spread": 0.94,
+     "liquidez": 4.6662
     },
     {
      "tipo": "totals",
@@ -225,12 +225,12 @@
   {
    "time_a": "4ikibamboni",
    "time_b": "Amaru Gaming",
-   "p_a": 0.25,
-   "p_b": 0.75,
+   "p_a": 0.335,
+   "p_b": 0.665,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.36,
-   "liquidez": 353.5845,
-   "volume": null,
+   "spread": 0.29,
+   "liquidez": 493.9095,
+   "volume": 31.0,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group A",
    "inicio_utc": "2026-11-30 15:00:00+00",
@@ -247,7 +247,7 @@
      "p1": 0.5,
      "fonte_preco": "meio_do_livro",
      "spread": 0.84,
-     "liquidez": 97.2818
+     "liquidez": 97.2994
     },
     {
      "tipo": "child_moneyline",
@@ -280,11 +280,11 @@
   {
    "time_a": "Zero Tenacity",
    "time_b": "Amaru Gaming",
-   "p_a": 0.755,
-   "p_b": 0.245,
+   "p_a": 0.85,
+   "p_b": 0.15,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.37,
-   "liquidez": 350.8214,
+   "spread": 0.18,
+   "liquidez": 307.4511,
    "volume": null,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group A",
@@ -302,7 +302,7 @@
      "p1": 0.5,
      "fonte_preco": "meio_do_livro",
      "spread": 0.84,
-     "liquidez": 97.2818
+     "liquidez": 97.9316
     },
     {
      "tipo": "child_moneyline",
