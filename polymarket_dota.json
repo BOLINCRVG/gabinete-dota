@@ -1,15 +1,15 @@
 {
- "coletado_em": "2026-11-30T19:45:52+00:00",
+ "coletado_em": "2026-11-30T23:40:29+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=102366",
  "partidas": [
   {
    "time_a": "Team Synapse",
    "time_b": "V",
-   "p_a": 0.71,
-   "p_b": 0.29,
+   "p_a": 0.725,
+   "p_b": 0.275,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.46,
-   "liquidez": 47.0052,
+   "spread": 0.43,
+   "liquidez": 45.2276,
    "volume": 339.556373,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group A",
@@ -60,11 +60,11 @@
   {
    "time_a": "4ikibamboni",
    "time_b": "Team Synapse",
-   "p_a": 0.22,
-   "p_b": 0.78,
+   "p_a": 0.19,
+   "p_b": 0.81,
    "fonte_preco": "meio_do_livro",
    "spread": 0.12,
-   "liquidez": 218.4068,
+   "liquidez": 261.6069,
    "volume": null,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group A",
@@ -79,10 +79,10 @@
       "4ikibamboni",
       "Team Synapse"
      ],
-     "p1": 0.5,
+     "p1": 0.49,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.86,
-     "liquidez": 21.8687
+     "spread": 0.88,
+     "liquidez": 25.5988
     },
     {
      "tipo": "child_moneyline",
@@ -109,6 +109,171 @@
      "fonte_preco": "meio_do_livro",
      "spread": 0.88,
      "liquidez": 10.0194
+    }
+   ]
+  },
+  {
+   "time_a": "Red John",
+   "time_b": "Troll Division",
+   "p_a": 0.78,
+   "p_b": 0.22,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.3,
+   "liquidez": 237.206,
+   "volume": 30.0,
+   "bo": 3,
+   "torneio": "Esports Pro Circuit  Group B",
+   "inicio_utc": "2026-12-01 09:00:00+00",
+   "evento": "dota2-redjoh-trolld-2026-12-01",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "mapa": 1,
+     "linha": null,
+     "lados": [
+      "Red John",
+      "Troll Division"
+     ],
+     "p1": 0.5,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.92,
+     "liquidez": 96.6584
+    },
+    {
+     "tipo": "child_moneyline",
+     "mapa": 2,
+     "linha": null,
+     "lados": [
+      "Red John",
+      "Troll Division"
+     ],
+     "p1": 0.5,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.92,
+     "liquidez": 96.6584
+    },
+    {
+     "tipo": "totals",
+     "mapa": 0,
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.98,
+     "liquidez": 1.92
+    }
+   ]
+  },
+  {
+   "time_a": "Troll Division",
+   "time_b": "old blood",
+   "p_a": 0.295,
+   "p_b": 0.705,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.27,
+   "liquidez": 293.1555,
+   "volume": 30.0,
+   "bo": 3,
+   "torneio": "Esports Pro Circuit  Group B",
+   "inicio_utc": "2026-12-01 15:00:00+00",
+   "evento": "dota2-trolld-oldblo-2026-12-01",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "mapa": 1,
+     "linha": null,
+     "lados": [
+      "Troll Division",
+      "old blood"
+     ],
+     "p1": 0.5,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.92,
+     "liquidez": 96.6584
+    },
+    {
+     "tipo": "child_moneyline",
+     "mapa": 2,
+     "linha": null,
+     "lados": [
+      "Troll Division",
+      "old blood"
+     ],
+     "p1": 0.5,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.92,
+     "liquidez": 96.6584
+    },
+    {
+     "tipo": "totals",
+     "mapa": 0,
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.98,
+     "liquidez": 1.92
+    }
+   ]
+  },
+  {
+   "time_a": "Hokori",
+   "time_b": "Red John",
+   "p_a": 0.395,
+   "p_b": 0.605,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.23,
+   "liquidez": 296.0059,
+   "volume": 51.177778,
+   "bo": 3,
+   "torneio": "Esports Pro Circuit  Group B",
+   "inicio_utc": "2026-12-01 18:00:00+00",
+   "evento": "dota2-hkr-redjoh-2026-12-01",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "mapa": 1,
+     "linha": null,
+     "lados": [
+      "Hokori",
+      "Red John"
+     ],
+     "p1": 0.5,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.92,
+     "liquidez": 96.6584
+    },
+    {
+     "tipo": "child_moneyline",
+     "mapa": 2,
+     "linha": null,
+     "lados": [
+      "Hokori",
+      "Red John"
+     ],
+     "p1": 0.5,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.92,
+     "liquidez": 96.6584
+    },
+    {
+     "tipo": "totals",
+     "mapa": 0,
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.98,
+     "liquidez": 1.92
     }
    ]
   }
