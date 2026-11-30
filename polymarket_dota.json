@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-11-30T01:36:05+00:00",
+ "coletado_em": "2026-11-30T10:34:24+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=102366",
  "partidas": [
   {
@@ -9,7 +9,7 @@
    "p_b": 0.225,
    "fonte_preco": "meio_do_livro",
    "spread": 0.33,
-   "liquidez": 79.5309,
+   "liquidez": 69.9304,
    "volume": 308.06165300000004,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group A",
@@ -60,11 +60,11 @@
   {
    "time_a": "4ikibamboni",
    "time_b": "Team Synapse",
-   "p_a": 0.175,
-   "p_b": 0.825,
+   "p_a": 0.205,
+   "p_b": 0.795,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.13,
-   "liquidez": 171.4957,
+   "spread": 0.07,
+   "liquidez": 152.2075,
    "volume": null,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group A",
@@ -79,10 +79,10 @@
       "4ikibamboni",
       "Team Synapse"
      ],
-     "p1": 0.25,
+     "p1": 0.48,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.28,
-     "liquidez": 145.3985
+     "spread": 0.9,
+     "liquidez": 13.7191
     },
     {
      "tipo": "child_moneyline",
@@ -92,10 +92,10 @@
       "4ikibamboni",
       "Team Synapse"
      ],
-     "p1": 0.255,
+     "p1": 0.5,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.29,
-     "liquidez": 119.5301
+     "spread": 0.94,
+     "liquidez": 9.5595
     },
     {
      "tipo": "totals",
@@ -105,77 +105,22 @@
       "Over",
       "Under"
      ],
-     "p1": 0.48,
+     "p1": 0.495,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.88,
-     "liquidez": 11.7097
-    }
-   ]
-  },
-  {
-   "time_a": "Red John",
-   "time_b": "old blood",
-   "p_a": 0.515,
-   "p_b": 0.485,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.71,
-   "liquidez": 430.4011,
-   "volume": 17.0,
-   "bo": 3,
-   "torneio": "Esports Pro Circuit  Group B",
-   "inicio_utc": "2026-11-30 09:00:00+00",
-   "evento": "dota2-redjoh-oldblo-2026-11-30",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "mapa": 1,
-     "linha": null,
-     "lados": [
-      "Red John",
-      "old blood"
-     ],
-     "p1": 0.5,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.92,
-     "liquidez": 97.5689
-    },
-    {
-     "tipo": "child_moneyline",
-     "mapa": 2,
-     "linha": null,
-     "lados": [
-      "Red John",
-      "old blood"
-     ],
-     "p1": 0.475,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.87,
-     "liquidez": 97.3104
-    },
-    {
-     "tipo": "totals",
-     "mapa": 0,
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.5,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.92,
-     "liquidez": 4.519
+     "spread": 0.89,
+     "liquidez": 26.8994
     }
    ]
   },
   {
    "time_a": "Troll Division",
    "time_b": "Legends Gaming",
-   "p_a": 0.19,
-   "p_b": 0.81,
+   "p_a": 0.15,
+   "p_b": 0.85,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.16,
-   "liquidez": 835.741,
-   "volume": null,
+   "spread": 0.02,
+   "liquidez": 3363.0737,
+   "volume": 699.2940779999999,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group B",
    "inicio_utc": "2026-11-30 12:00:00+00",
@@ -189,10 +134,10 @@
       "Troll Division",
       "Legends Gaming"
      ],
-     "p1": 0.5,
+     "p1": 0.235,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.84,
-     "liquidez": 4.9315
+     "spread": 0.19,
+     "liquidez": 1318.9987
     },
     {
      "tipo": "child_moneyline",
@@ -202,10 +147,10 @@
       "Troll Division",
       "Legends Gaming"
      ],
-     "p1": 0.5,
+     "p1": 0.255,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.94,
-     "liquidez": 4.8338
+     "spread": 0.17,
+     "liquidez": 931.1107
     },
     {
      "tipo": "totals",
@@ -215,22 +160,22 @@
       "Over",
       "Under"
      ],
-     "p1": 0.5,
+     "p1": 0.435,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.98,
-     "liquidez": 1.92
+     "spread": 0.71,
+     "liquidez": 40.1328
     }
    ]
   },
   {
    "time_a": "4ikibamboni",
    "time_b": "Amaru Gaming",
-   "p_a": 0.355,
-   "p_b": 0.645,
+   "p_a": 0.465,
+   "p_b": 0.535,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.21,
-   "liquidez": 481.3639,
-   "volume": 31.0,
+   "spread": 0.01,
+   "liquidez": 6068.394,
+   "volume": 2897.338113,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group A",
    "inicio_utc": "2026-11-30 15:00:00+00",
@@ -244,10 +189,10 @@
       "4ikibamboni",
       "Amaru Gaming"
      ],
-     "p1": 0.5,
+     "p1": 0.425,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.84,
-     "liquidez": 97.2994
+     "spread": 0.15,
+     "liquidez": 644.5264
     },
     {
      "tipo": "child_moneyline",
@@ -257,10 +202,10 @@
       "4ikibamboni",
       "Amaru Gaming"
      ],
-     "p1": 0.5,
+     "p1": 0.425,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.92,
-     "liquidez": 95.916
+     "spread": 0.15,
+     "liquidez": 542.5355
     },
     {
      "tipo": "totals",
@@ -280,12 +225,12 @@
   {
    "time_a": "Zero Tenacity",
    "time_b": "Amaru Gaming",
-   "p_a": 0.815,
-   "p_b": 0.185,
+   "p_a": 0.79,
+   "p_b": 0.21,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.13,
-   "liquidez": 361.2063,
-   "volume": null,
+   "spread": 0.02,
+   "liquidez": 2133.9676,
+   "volume": 588.457316,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group A",
    "inicio_utc": "2026-11-30 18:00:00+00",
@@ -299,10 +244,10 @@
       "Zero Tenacity",
       "Amaru Gaming"
      ],
-     "p1": 0.5,
+     "p1": 0.67,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.84,
-     "liquidez": 97.9316
+     "spread": 0.16,
+     "liquidez": 299.5085
     },
     {
      "tipo": "child_moneyline",
@@ -312,10 +257,10 @@
       "Zero Tenacity",
       "Amaru Gaming"
      ],
-     "p1": 0.5,
+     "p1": 0.67,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.92,
-     "liquidez": 95.884
+     "spread": 0.16,
+     "liquidez": 280.1172
     },
     {
      "tipo": "totals",
@@ -325,10 +270,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.5,
+     "p1": 0.49,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.92,
-     "liquidez": 4.5196
+     "spread": 0.82,
+     "liquidez": 18.5198
     }
    ]
   }
