@@ -1,16 +1,16 @@
 {
- "coletado_em": "2026-11-30T16:04:32+00:00",
+ "coletado_em": "2026-11-30T19:45:52+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=102366",
  "partidas": [
   {
    "time_a": "Team Synapse",
    "time_b": "V",
-   "p_a": 0.69,
-   "p_b": 0.31,
+   "p_a": 0.71,
+   "p_b": 0.29,
    "fonte_preco": "meio_do_livro",
    "spread": 0.46,
-   "liquidez": 17.2759,
-   "volume": 308.06165300000004,
+   "liquidez": 47.0052,
+   "volume": 339.556373,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group A",
    "inicio_utc": "2026-12-03 12:00:00+00",
@@ -60,11 +60,11 @@
   {
    "time_a": "4ikibamboni",
    "time_b": "Team Synapse",
-   "p_a": 0.2,
-   "p_b": 0.8,
+   "p_a": 0.22,
+   "p_b": 0.78,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.08,
-   "liquidez": 230.9668,
+   "spread": 0.12,
+   "liquidez": 218.4068,
    "volume": null,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group A",
@@ -79,10 +79,10 @@
       "4ikibamboni",
       "Team Synapse"
      ],
-     "p1": 0.495,
+     "p1": 0.5,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.87,
-     "liquidez": 25.8691
+     "spread": 0.86,
+     "liquidez": 21.8687
     },
     {
      "tipo": "child_moneyline",
@@ -109,116 +109,6 @@
      "fonte_preco": "meio_do_livro",
      "spread": 0.88,
      "liquidez": 10.0194
-    }
-   ]
-  },
-  {
-   "time_a": "4ikibamboni",
-   "time_b": "Amaru Gaming",
-   "p_a": 0.39,
-   "p_b": 0.61,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.02,
-   "liquidez": 45035.0323,
-   "volume": 6884.449515,
-   "bo": 3,
-   "torneio": "Esports Pro Circuit  Group A",
-   "inicio_utc": "2026-11-30 16:30:00+00",
-   "evento": "dota2-4iki-amaru-2026-11-30",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "mapa": 1,
-     "linha": null,
-     "lados": [
-      "4ikibamboni",
-      "Amaru Gaming"
-     ],
-     "p1": 0.505,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.07,
-     "liquidez": 1742.4341
-    },
-    {
-     "tipo": "child_moneyline",
-     "mapa": 2,
-     "linha": null,
-     "lados": [
-      "4ikibamboni",
-      "Amaru Gaming"
-     ],
-     "p1": 0.5,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.16,
-     "liquidez": 824.3097
-    },
-    {
-     "tipo": "totals",
-     "mapa": 0,
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.5,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.98,
-     "liquidez": 1.9199
-    }
-   ]
-  },
-  {
-   "time_a": "Zero Tenacity",
-   "time_b": "Amaru Gaming",
-   "p_a": 0.755,
-   "p_b": 0.245,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 6224.3516,
-   "volume": 1271.2147069999999,
-   "bo": 3,
-   "torneio": "Esports Pro Circuit  Group A",
-   "inicio_utc": "2026-11-30 19:00:00+00",
-   "evento": "dota2-z10-amaru-2026-11-30",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "mapa": 1,
-     "linha": null,
-     "lados": [
-      "Zero Tenacity",
-      "Amaru Gaming"
-     ],
-     "p1": 0.69,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.1,
-     "liquidez": 3836.752
-    },
-    {
-     "tipo": "child_moneyline",
-     "mapa": 2,
-     "linha": null,
-     "lados": [
-      "Zero Tenacity",
-      "Amaru Gaming"
-     ],
-     "p1": 0.68,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.1,
-     "liquidez": 2189.5647
-    },
-    {
-     "tipo": "totals",
-     "mapa": 0,
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.45,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.74,
-     "liquidez": 48.4123
     }
    ]
   }
