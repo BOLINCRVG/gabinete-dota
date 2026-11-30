@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-29T19:21:20",
+ "gerado_em": "2026-11-30T04:16:12",
  "reguas": [
   {
    "arquivo": "dota_scorecard.json",
@@ -19,28 +19,28 @@
    "arquivo": "regua_pinnacle_vencedor_dota.json",
    "rotulo": "(nao declarada)",
    "cadencia_dias": null,
-   "idade_dias": 5.3,
-   "estado": "frequencia nao declarada"
-  },
-  {
-   "arquivo": "regua_28.json",
-   "rotulo": "(nao declarada)",
-   "cadencia_dias": null,
-   "idade_dias": 0.7,
+   "idade_dias": 5.7,
    "estado": "frequencia nao declarada"
   },
   {
    "arquivo": "desempenho.json",
    "rotulo": "(nao declarada)",
    "cadencia_dias": null,
-   "idade_dias": 0.1,
+   "idade_dias": 0.5,
    "estado": "frequencia nao declarada"
   },
   {
    "arquivo": "suite_esteira.json",
    "rotulo": "(nao declarada)",
    "cadencia_dias": null,
-   "idade_dias": 0.1,
+   "idade_dias": 0.5,
+   "estado": "frequencia nao declarada"
+  },
+  {
+   "arquivo": "regua_28.json",
+   "rotulo": "(nao declarada)",
+   "cadencia_dias": null,
+   "idade_dias": 0.4,
    "estado": "frequencia nao declarada"
   },
   {
@@ -110,7 +110,7 @@
    "arquivo": "frescor.json",
    "rotulo": "esta propria varredura",
    "cadencia_dias": 1.0,
-   "idade_dias": 0.7,
+   "idade_dias": 0.4,
    "estado": "ok"
   },
   {

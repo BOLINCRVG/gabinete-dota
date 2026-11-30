@@ -1,9 +1,9 @@
 {
- "quando": "2026-11-29T18:51:38+00:00",
+ "quando": "2026-11-30T03:41:24+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9109624937,
-  "data": "2026-11-28T20:16:18.000Z"
+  "match_id": 9110941034,
+  "data": "2026-11-29T17:16:39.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -28,20 +28,20 @@
  "GetMatchHistory_por_liga": {
   "20275": {
    "status": 200,
-   "partidas": 39,
-   "mais_novas_que_a_base": 10,
-   "resultado": 1
-  },
-  "20277": {
-   "status": 200,
-   "partidas": 55,
-   "mais_novas_que_a_base": 0,
+   "partidas": 40,
+   "mais_novas_que_a_base": 2,
    "resultado": 1
   },
   "20208": {
    "status": 200,
-   "partidas": 62,
-   "mais_novas_que_a_base": 5,
+   "partidas": 65,
+   "mais_novas_que_a_base": 3,
+   "resultado": 1
+  },
+  "20212": {
+   "status": 200,
+   "partidas": 51,
+   "mais_novas_que_a_base": 1,
    "resultado": 1
   }
  },
@@ -68,8 +68,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 23,
-  "com_scoreboard": 23,
+  "jogos": 14,
+  "com_scoreboard": 13,
   "estrutura_jogo": {
    "players": [
     {
@@ -94,6 +94,12 @@
      "score": "int",
      "tower_state": "int",
      "barracks_state": "int",
+     "picks": [
+      "dict"
+     ],
+     "bans": [
+      "dict"
+     ],
      "players": [
       "dict"
      ],
@@ -105,6 +111,12 @@
      "score": "int",
      "tower_state": "int",
      "barracks_state": "int",
+     "picks": [
+      "dict"
+     ],
+     "bans": [
+      "dict"
+     ],
      "players": [
       "dict"
      ],
@@ -114,39 +126,47 @@
     }
    }
   },
-  "lidos_pelo_app": 12,
+  "lidos_pelo_app": 8,
   "exemplo_lido": {
-   "radiant": "DOTADATING ",
+   "radiant": "",
    "dire": "",
    "picks": [
     [
-     "94",
-     "62",
-     "55",
-     "104",
-     "100"
+     "114",
+     "14",
+     "33",
+     "5",
+     "2"
     ],
     [
-     "74",
-     "65",
-     "81",
-     "3",
-     "21"
+     "72",
+     "135",
+     "92",
+     "26",
+     "58"
     ]
    ],
    "bans": [
     [
-     "102",
-     "35",
-     "37"
+     "47",
+     "38",
+     "78",
+     "7",
+     "68",
+     "86",
+     "65"
     ],
     [
-     "28",
-     "108",
-     "36"
+     "63",
+     "155",
+     "16",
+     "102",
+     "18",
+     "76",
+     "43"
     ]
    ],
-   "duracao": 476.16668701171875
+   "duracao": 1358.699951171875
   }
  }
 }
