@@ -1,15 +1,15 @@
 {
- "coletado_em": "2026-12-01T09:07:34+00:00",
+ "coletado_em": "2026-12-01T12:14:20+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=102366",
  "partidas": [
   {
    "time_a": "Team Synapse",
    "time_b": "V",
-   "p_a": 0.705,
-   "p_b": 0.295,
+   "p_a": 0.725,
+   "p_b": 0.275,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.49,
-   "liquidez": 63.6274,
+   "spread": 0.15,
+   "liquidez": 49.2282,
    "volume": 339.556373,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group A",
@@ -60,11 +60,11 @@
   {
    "time_a": "4ikibamboni",
    "time_b": "Team Synapse",
-   "p_a": 0.19,
-   "p_b": 0.81,
+   "p_a": 0.195,
+   "p_b": 0.805,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.12,
-   "liquidez": 254.9075,
+   "spread": 0.11,
+   "liquidez": 239.6377,
    "volume": null,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group A",
@@ -79,10 +79,10 @@
       "4ikibamboni",
       "Team Synapse"
      ],
-     "p1": 0.495,
+     "p1": 0.485,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.87,
-     "liquidez": 25.8687
+     "spread": 0.89,
+     "liquidez": 17.8691
     },
     {
      "tipo": "child_moneyline",
@@ -115,12 +115,12 @@
   {
    "time_a": "Troll Division",
    "time_b": "old blood",
-   "p_a": 0.415,
-   "p_b": 0.585,
+   "p_a": 0.4,
+   "p_b": 0.6,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.05,
-   "liquidez": 2365.2156,
-   "volume": 57.653847,
+   "spread": 0.02,
+   "liquidez": 2429.562,
+   "volume": 88.63674900000001,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group B",
    "inicio_utc": "2026-12-01 15:00:00+00",
@@ -134,10 +134,10 @@
       "Troll Division",
       "old blood"
      ],
-     "p1": 0.44,
+     "p1": 0.43,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.22,
-     "liquidez": 559.1305
+     "spread": 0.12,
+     "liquidez": 838.3088
     },
     {
      "tipo": "child_moneyline",
@@ -147,10 +147,10 @@
       "Troll Division",
       "old blood"
      ],
-     "p1": 0.44,
+     "p1": 0.43,
      "fonte_preco": "meio_do_livro",
      "spread": 0.22,
-     "liquidez": 549.1094
+     "liquidez": 471.6576
     },
     {
      "tipo": "totals",
@@ -160,22 +160,22 @@
       "Over",
       "Under"
      ],
-     "p1": 0.465,
+     "p1": 0.515,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.91,
-     "liquidez": 17.8215
+     "spread": 0.95,
+     "liquidez": 13.9196
     }
    ]
   },
   {
    "time_a": "Hokori",
    "time_b": "Red John",
-   "p_a": 0.405,
-   "p_b": 0.595,
+   "p_a": 0.325,
+   "p_b": 0.675,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.13,
-   "liquidez": 459.4158,
-   "volume": 53.071716,
+   "spread": 0.25,
+   "liquidez": 934.8893,
+   "volume": 1894.0829919999999,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group B",
    "inicio_utc": "2026-12-01 18:00:00+00",
@@ -192,7 +192,7 @@
      "p1": 0.5,
      "fonte_preco": "meio_do_livro",
      "spread": 0.92,
-     "liquidez": 88.6584
+     "liquidez": 72.9301
     },
     {
      "tipo": "child_moneyline",
@@ -205,7 +205,7 @@
      "p1": 0.5,
      "fonte_preco": "meio_do_livro",
      "spread": 0.92,
-     "liquidez": 88.6584
+     "liquidez": 72.9301
     },
     {
      "tipo": "totals",
