@@ -1,9 +1,9 @@
 {
- "quando": "2026-11-30T03:41:24+00:00",
+ "quando": "2026-11-30T23:40:37+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9110941034,
-  "data": "2026-11-29T17:16:39.000Z"
+  "match_id": 9111239590,
+  "data": "2026-11-29T21:23:42.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -28,20 +28,20 @@
  "GetMatchHistory_por_liga": {
   "20275": {
    "status": 200,
-   "partidas": 40,
-   "mais_novas_que_a_base": 2,
+   "partidas": 36,
+   "mais_novas_que_a_base": 16,
    "resultado": 1
   },
   "20208": {
    "status": 200,
    "partidas": 65,
-   "mais_novas_que_a_base": 3,
+   "mais_novas_que_a_base": 0,
    "resultado": 1
   },
   "20212": {
    "status": 200,
-   "partidas": 51,
-   "mais_novas_que_a_base": 1,
+   "partidas": 49,
+   "mais_novas_que_a_base": 10,
    "resultado": 1
   }
  },
@@ -78,6 +78,18 @@
      "team": "int"
     }
    ],
+   "radiant_team": {
+    "team_name": "str",
+    "team_id": "int",
+    "team_logo": "int",
+    "complete": "bool"
+   },
+   "dire_team": {
+    "team_name": "str",
+    "team_id": "int",
+    "team_logo": "int",
+    "complete": "bool"
+   },
    "lobby_id": "int",
    "match_id": "int",
    "spectators": "int",
@@ -88,7 +100,7 @@
    "dire_series_wins": "int",
    "series_type": "int",
    "scoreboard": {
-    "duration": "float",
+    "duration": "int",
     "roshan_respawn_timer": "int",
     "radiant": {
      "score": "int",
@@ -101,9 +113,6 @@
       "dict"
      ],
      "players": [
-      "dict"
-     ],
-     "abilities": [
       "dict"
      ]
     },
@@ -119,54 +128,51 @@
      ],
      "players": [
       "dict"
-     ],
-     "abilities": [
-      "dict"
      ]
     }
    }
   },
-  "lidos_pelo_app": 8,
+  "lidos_pelo_app": 5,
   "exemplo_lido": {
-   "radiant": "",
-   "dire": "",
+   "radiant": "TEAMANDUA",
+   "dire": "La Bestia Negra",
    "picks": [
     [
-     "114",
-     "14",
-     "33",
-     "5",
-     "2"
+     "63",
+     "29",
+     "126",
+     "68",
+     "31"
     ],
     [
-     "72",
-     "135",
-     "92",
-     "26",
-     "58"
+     "88",
+     "145",
+     "15",
+     "30",
+     "129"
     ]
    ],
    "bans": [
     [
-     "47",
-     "38",
-     "78",
-     "7",
-     "68",
+     "114",
+     "33",
      "86",
-     "65"
+     "66",
+     "34",
+     "128",
+     "131"
     ],
     [
-     "63",
-     "155",
-     "16",
-     "102",
-     "18",
-     "76",
-     "43"
+     "50",
+     "54",
+     "75",
+     "135",
+     "1",
+     "39",
+     "23"
     ]
    ],
-   "duracao": 1358.699951171875
+   "duracao": 317.7332763671875
   }
  }
 }
