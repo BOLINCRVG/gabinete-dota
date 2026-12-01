@@ -1,15 +1,15 @@
 {
- "coletado_em": "2026-12-01T07:14:18+00:00",
+ "coletado_em": "2026-12-01T09:07:34+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=102366",
  "partidas": [
   {
    "time_a": "Team Synapse",
    "time_b": "V",
-   "p_a": 0.755,
-   "p_b": 0.245,
+   "p_a": 0.705,
+   "p_b": 0.295,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.37,
-   "liquidez": 48.4367,
+   "spread": 0.49,
+   "liquidez": 63.6274,
    "volume": 339.556373,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group A",
@@ -60,11 +60,11 @@
   {
    "time_a": "4ikibamboni",
    "time_b": "Team Synapse",
-   "p_a": 0.185,
-   "p_b": 0.815,
+   "p_a": 0.19,
+   "p_b": 0.81,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.11,
-   "liquidez": 203.5975,
+   "spread": 0.12,
+   "liquidez": 254.9075,
    "volume": null,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group A",
@@ -79,10 +79,10 @@
       "4ikibamboni",
       "Team Synapse"
      ],
-     "p1": 0.485,
+     "p1": 0.495,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.89,
-     "liquidez": 17.8691
+     "spread": 0.87,
+     "liquidez": 25.8687
     },
     {
      "tipo": "child_moneyline",
@@ -113,68 +113,13 @@
    ]
   },
   {
-   "time_a": "Red John",
-   "time_b": "Troll Division",
-   "p_a": 0.765,
-   "p_b": 0.235,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.03,
-   "liquidez": 4230.0194,
-   "volume": 47.325269,
-   "bo": 3,
-   "torneio": "Esports Pro Circuit  Group B",
-   "inicio_utc": "2026-12-01 09:00:00+00",
-   "evento": "dota2-redjoh-trolld-2026-12-01",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "mapa": 1,
-     "linha": null,
-     "lados": [
-      "Red John",
-      "Troll Division"
-     ],
-     "p1": 0.68,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.22,
-     "liquidez": 3153.1046
-    },
-    {
-     "tipo": "child_moneyline",
-     "mapa": 2,
-     "linha": null,
-     "lados": [
-      "Red John",
-      "Troll Division"
-     ],
-     "p1": 0.68,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.2,
-     "liquidez": 2465.7577
-    },
-    {
-     "tipo": "totals",
-     "mapa": 0,
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.5,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.94,
-     "liquidez": 10.9195
-    }
-   ]
-  },
-  {
    "time_a": "Troll Division",
    "time_b": "old blood",
-   "p_a": 0.425,
-   "p_b": 0.575,
+   "p_a": 0.415,
+   "p_b": 0.585,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.07,
-   "liquidez": 2408.5085,
+   "spread": 0.05,
+   "liquidez": 2365.2156,
    "volume": 57.653847,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group B",
@@ -192,7 +137,7 @@
      "p1": 0.44,
      "fonte_preco": "meio_do_livro",
      "spread": 0.22,
-     "liquidez": 423.9963
+     "liquidez": 559.1305
     },
     {
      "tipo": "child_moneyline",
@@ -205,7 +150,7 @@
      "p1": 0.44,
      "fonte_preco": "meio_do_livro",
      "spread": 0.22,
-     "liquidez": 437.9078
+     "liquidez": 549.1094
     },
     {
      "tipo": "totals",
@@ -215,22 +160,22 @@
       "Over",
       "Under"
      ],
-     "p1": 0.5,
+     "p1": 0.465,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.98,
-     "liquidez": 1.9199
+     "spread": 0.91,
+     "liquidez": 17.8215
     }
    ]
   },
   {
    "time_a": "Hokori",
    "time_b": "Red John",
-   "p_a": 0.265,
-   "p_b": 0.735,
+   "p_a": 0.405,
+   "p_b": 0.595,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.39,
-   "liquidez": 277.8129,
-   "volume": 51.177778,
+   "spread": 0.13,
+   "liquidez": 459.4158,
+   "volume": 53.071716,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group B",
    "inicio_utc": "2026-12-01 18:00:00+00",
@@ -247,7 +192,7 @@
      "p1": 0.5,
      "fonte_preco": "meio_do_livro",
      "spread": 0.92,
-     "liquidez": 88.4584
+     "liquidez": 88.6584
     },
     {
      "tipo": "child_moneyline",
@@ -260,7 +205,7 @@
      "p1": 0.5,
      "fonte_preco": "meio_do_livro",
      "spread": 0.92,
-     "liquidez": 88.4584
+     "liquidez": 88.6584
     },
     {
      "tipo": "totals",
