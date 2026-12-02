@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-02T08:14:09+00:00",
+ "quando": "2026-12-02T17:49:06+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9112965129,
-  "data": "2026-12-01T10:28:17.000Z"
+  "match_id": 9114106595,
+  "data": "2026-12-02T07:18:32.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -28,14 +28,8 @@
  "GetMatchHistory_por_liga": {
   "20275": {
    "status": 200,
-   "partidas": 40,
-   "mais_novas_que_a_base": 14,
-   "resultado": 1
-  },
-  "20212": {
-   "status": 200,
-   "partidas": 49,
-   "mais_novas_que_a_base": 7,
+   "partidas": 42,
+   "mais_novas_que_a_base": 8,
    "resultado": 1
   }
  },
@@ -62,8 +56,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 11,
-  "com_scoreboard": 9,
+  "jogos": 20,
+  "com_scoreboard": 17,
   "estrutura_jogo": {
    "players": [
     {
@@ -94,7 +88,7 @@
    "dire_series_wins": "int",
    "series_type": "int",
    "scoreboard": {
-    "duration": "float",
+    "duration": "int",
     "roshan_respawn_timer": "int",
     "radiant": {
      "score": "int",
@@ -107,9 +101,6 @@
       "dict"
      ],
      "players": [
-      "dict"
-     ],
-     "abilities": [
       "dict"
      ]
     },
@@ -125,54 +116,51 @@
      ],
      "players": [
       "dict"
-     ],
-     "abilities": [
-      "dict"
      ]
     }
    }
   },
-  "lidos_pelo_app": 3,
+  "lidos_pelo_app": 10,
   "exemplo_lido": {
-   "radiant": "CYBSUTIS",
-   "dire": "CибГУТИ Г",
+   "radiant": "LV United",
+   "dire": "Lunar Vibes",
    "picks": [
     [
-     "62",
-     "7",
-     "37",
-     "19",
-     "55"
+     "6",
+     "60",
+     "126",
+     "5",
+     "22"
     ],
     [
-     "5",
-     "126",
-     "2",
-     "65",
-     "21"
+     "46",
+     "18",
+     "48",
+     "37",
+     "9"
     ]
    ],
    "bans": [
     [
-     "78",
-     "31",
-     "30",
-     "114",
-     "102",
-     "54",
-     "145"
+     "35",
+     "93",
+     "14",
+     "86",
+     "53",
+     "21",
+     "17"
     ],
     [
-     "98",
-     "112",
-     "77",
-     "85",
-     "90",
-     "70",
+     "31",
+     "80",
+     "72",
+     "103",
+     "76",
+     "155",
      "12"
     ]
    ],
-   "duracao": 237.23333740234375
+   "duracao": 1638.400146484375
   }
  }
 }
