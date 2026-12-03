@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-03T12:51:44+00:00",
+ "quando": "2026-12-03T21:47:09+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9114691721,
-  "data": "2026-12-02T16:34:48.000Z"
+  "match_id": 9116025278,
+  "data": "2026-12-03T12:15:06.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -28,20 +28,20 @@
  "GetMatchHistory_por_liga": {
   "20275": {
    "status": 200,
-   "partidas": 39,
-   "mais_novas_que_a_base": 11,
-   "resultado": 1
-  },
-  "20212": {
-   "status": 200,
-   "partidas": 48,
-   "mais_novas_que_a_base": 3,
+   "partidas": 41,
+   "mais_novas_que_a_base": 6,
    "resultado": 1
   },
   "20635": {
    "status": 200,
-   "partidas": 33,
-   "mais_novas_que_a_base": 16,
+   "partidas": 56,
+   "mais_novas_que_a_base": 20,
+   "resultado": 1
+  },
+  "20212": {
+   "status": 200,
+   "partidas": 47,
+   "mais_novas_que_a_base": 5,
    "resultado": 1
   }
  },
@@ -68,8 +68,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 42,
-  "com_scoreboard": 38,
+  "jogos": 14,
+  "com_scoreboard": 14,
   "estrutura_jogo": {
    "players": [
     {
@@ -78,6 +78,18 @@
      "team": "int"
     }
    ],
+   "radiant_team": {
+    "team_name": "str",
+    "team_id": "int",
+    "team_logo": "int",
+    "complete": "bool"
+   },
+   "dire_team": {
+    "team_name": "str",
+    "team_id": "int",
+    "team_logo": "int",
+    "complete": "bool"
+   },
    "lobby_id": "int",
    "match_id": "int",
    "spectators": "int",
@@ -88,16 +100,19 @@
    "dire_series_wins": "int",
    "series_type": "int",
    "scoreboard": {
-    "duration": "float",
+    "duration": "int",
     "roshan_respawn_timer": "int",
     "radiant": {
      "score": "int",
      "tower_state": "int",
      "barracks_state": "int",
-     "players": [
+     "picks": [
       "dict"
      ],
-     "abilities": [
+     "bans": [
+      "dict"
+     ],
+     "players": [
       "dict"
      ]
     },
@@ -105,56 +120,56 @@
      "score": "int",
      "tower_state": "int",
      "barracks_state": "int",
-     "players": [
+     "bans": [
       "dict"
      ],
-     "abilities": [
+     "players": [
       "dict"
      ]
     }
    }
   },
-  "lidos_pelo_app": 25,
+  "lidos_pelo_app": 8,
   "exemplo_lido": {
-   "radiant": "RISE",
-   "dire": "PARIVISION",
+   "radiant": "Die Nachbarschaft",
+   "dire": "Unser Coach ist afk",
    "picks": [
     [
-     "114",
+     "35",
      "102",
-     "16",
-     "63",
-     "87"
+     "137",
+     "121",
+     "31"
     ],
     [
-     "17",
-     "10",
-     "38",
-     "37",
-     "93"
+     "138",
+     "119",
+     "68",
+     "64",
+     "2"
     ]
    ],
    "bans": [
     [
-     "65",
-     "97",
-     "155",
-     "62",
-     "47",
-     "1",
-     "46"
+     "75",
+     "135",
+     "87",
+     "12",
+     "50",
+     "42",
+     "95"
     ],
     [
-     "66",
-     "7",
-     "80",
-     "79",
-     "58",
-     "121",
-     "68"
+     "112",
+     "57",
+     "16",
+     "76",
+     "54",
+     "6",
+     "67"
     ]
    ],
-   "duracao": 1058.13330078125
+   "duracao": 4470.50048828125
   }
  }
 }
