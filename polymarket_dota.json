@@ -1,15 +1,15 @@
 {
- "coletado_em": "2026-12-03T09:23:25+00:00",
+ "coletado_em": "2026-12-03T09:28:45+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=102366",
  "partidas": [
   {
    "time_a": "Team Synapse",
    "time_b": "V",
-   "p_a": 0.69,
-   "p_b": 0.31,
+   "p_a": 0.675,
+   "p_b": 0.325,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.1,
-   "liquidez": 3763.31,
+   "spread": 0.09,
+   "liquidez": 3742.3981,
    "volume": 2707.7104209999998,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group A",
@@ -24,10 +24,10 @@
       "Team Synapse",
       "V"
      ],
-     "p1": 0.6,
+     "p1": 0.605,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.18,
-     "liquidez": 148.269
+     "spread": 0.19,
+     "liquidez": 160.3181
     },
     {
      "tipo": "child_moneyline",
@@ -40,7 +40,7 @@
      "p1": 0.575,
      "fonte_preco": "meio_do_livro",
      "spread": 0.13,
-     "liquidez": 142.2494
+     "liquidez": 142.2485
     },
     {
      "tipo": "totals",
@@ -53,7 +53,7 @@
      "p1": 0.48,
      "fonte_preco": "meio_do_livro",
      "spread": 0.38,
-     "liquidez": 30.3948
+     "liquidez": 30.3973
     }
    ]
   },
@@ -64,7 +64,7 @@
    "p_b": 0.765,
    "fonte_preco": "meio_do_livro",
    "spread": 0.03,
-   "liquidez": 484.0675,
+   "liquidez": 474.6675,
    "volume": 212.782389,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Group A",
@@ -79,10 +79,10 @@
       "4ikibamboni",
       "Team Synapse"
      ],
-     "p1": 0.315,
+     "p1": 0.31,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.11,
-     "liquidez": 153.2413
+     "spread": 0.1,
+     "liquidez": 157.6913
     },
     {
      "tipo": "child_moneyline",
@@ -92,10 +92,10 @@
       "4ikibamboni",
       "Team Synapse"
      ],
-     "p1": 0.315,
+     "p1": 0.31,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.11,
-     "liquidez": 150.5914
+     "spread": 0.1,
+     "liquidez": 155.0414
     },
     {
      "tipo": "totals",
@@ -105,10 +105,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.5,
+     "p1": 0.505,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.28,
-     "liquidez": 91.1971
+     "spread": 0.29,
+     "liquidez": 75.2
     }
    ]
   },
@@ -170,11 +170,11 @@
   {
    "time_a": "Team Spirit",
    "time_b": "Team Nemesis",
-   "p_a": 0.855,
-   "p_b": 0.145,
+   "p_a": 0.84,
+   "p_b": 0.16,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 8724.8455,
+   "spread": 0.02,
+   "liquidez": 10192.7778,
    "volume": 4254.374868,
    "bo": 3,
    "torneio": "DreamLeague Group Stage",
@@ -192,7 +192,7 @@
      "p1": 0.745,
      "fonte_preco": "meio_do_livro",
      "spread": 0.01,
-     "liquidez": 5387.7762
+     "liquidez": 5208.446
     },
     {
      "tipo": "child_moneyline",
@@ -205,7 +205,7 @@
      "p1": 0.745,
      "fonte_preco": "meio_do_livro",
      "spread": 0.03,
-     "liquidez": 3080.5111
+     "liquidez": 2877.1607
     },
     {
      "tipo": "totals",
@@ -218,7 +218,7 @@
      "p1": 0.355,
      "fonte_preco": "meio_do_livro",
      "spread": 0.03,
-     "liquidez": 1244.929
+     "liquidez": 1192.629
     },
     {
      "tipo": "map_handicap",
@@ -231,7 +231,7 @@
      "p1": 0.605,
      "fonte_preco": "meio_do_livro",
      "spread": 0.01,
-     "liquidez": 41033.465
+     "liquidez": 39926.9866
     },
     {
      "tipo": "kill_over_under_game",
@@ -268,7 +268,7 @@
    "p_b": 0.475,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 16483.6597,
+   "liquidez": 16436.5862,
    "volume": 3843.9956159999997,
    "bo": 3,
    "torneio": "DreamLeague Group Stage",
@@ -283,10 +283,10 @@
       "OG",
       "DO KONCA"
      ],
-     "p1": 0.515,
+     "p1": 0.51,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.01,
-     "liquidez": 3852.3554
+     "spread": 0.02,
+     "liquidez": 4200.0849
     },
     {
      "tipo": "child_moneyline",
@@ -299,7 +299,7 @@
      "p1": 0.515,
      "fonte_preco": "meio_do_livro",
      "spread": 0.03,
-     "liquidez": 1494.5804
+     "liquidez": 1495.4606
     },
     {
      "tipo": "totals",
@@ -312,7 +312,7 @@
      "p1": 0.49,
      "fonte_preco": "meio_do_livro",
      "spread": 0.02,
-     "liquidez": 1857.4779
+     "liquidez": 2111.6203
     },
     {
      "tipo": "map_handicap",
@@ -325,7 +325,7 @@
      "p1": 0.245,
      "fonte_preco": "meio_do_livro",
      "spread": 0.03,
-     "liquidez": 1286.2607
+     "liquidez": 1289.9107
     },
     {
      "tipo": "kill_over_under_game",
@@ -338,7 +338,7 @@
      "p1": 0.59,
      "fonte_preco": "meio_do_livro",
      "spread": 0.06,
-     "liquidez": 508.5565
+     "liquidez": 458.5566
     },
     {
      "tipo": "kill_over_under_game",
@@ -351,7 +351,7 @@
      "p1": 0.595,
      "fonte_preco": "meio_do_livro",
      "spread": 0.07,
-     "liquidez": 509.2822
+     "liquidez": 459.2823
     },
     {
      "tipo": "map_handicap",
@@ -361,10 +361,10 @@
       "OG",
       "DO KONCA"
      ],
-     "p1": 0.27,
+     "p1": 0.275,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.02,
-     "liquidez": 2091.5496
+     "spread": 0.03,
+     "liquidez": 2087.9296
     },
     {
      "tipo": "kill_over_under_game",
@@ -374,10 +374,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.515,
+     "p1": 0.52,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.89,
-     "liquidez": 36.3992
+     "spread": 0.84,
+     "liquidez": 34.3986
     },
     {
      "tipo": "kill_over_under_game",
@@ -387,10 +387,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.495,
+     "p1": 0.505,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.87,
-     "liquidez": 49.1036
+     "spread": 0.91,
+     "liquidez": 28.7191
     }
    ]
   },
@@ -401,7 +401,7 @@
    "p_b": 0.215,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 8160.9463,
+   "liquidez": 8158.3963,
    "volume": 491.026908,
    "bo": 3,
    "torneio": "DreamLeague Group Stage",
@@ -419,7 +419,7 @@
      "p1": 0.72,
      "fonte_preco": "meio_do_livro",
      "spread": 0.04,
-     "liquidez": 978.9967
+     "liquidez": 974.4816
     },
     {
      "tipo": "child_moneyline",
@@ -432,7 +432,7 @@
      "p1": 0.72,
      "fonte_preco": "meio_do_livro",
      "spread": 0.04,
-     "liquidez": 1526.518
+     "liquidez": 1476.658
     },
     {
      "tipo": "totals",
@@ -442,10 +442,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.405,
+     "p1": 0.395,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.03,
-     "liquidez": 1284.0089
+     "spread": 0.01,
+     "liquidez": 1309.1638
     },
     {
      "tipo": "map_handicap",
@@ -468,10 +468,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.475,
+     "p1": 0.49,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.87,
-     "liquidez": 31.3989
+     "spread": 0.9,
+     "liquidez": 38.3994
     },
     {
      "tipo": "kill_over_under_game",
@@ -481,10 +481,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.515,
+     "p1": 0.53,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.85,
-     "liquidez": 47.3993
+     "spread": 0.86,
+     "liquidez": 32.3992
     }
    ]
   },
@@ -495,7 +495,7 @@
    "p_b": 0.115,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 5444.9154,
+   "liquidez": 5452.5762,
    "volume": 514.9901829999999,
    "bo": 3,
    "torneio": "DreamLeague Group Stage",
@@ -523,10 +523,10 @@
       "PARIVISION",
       "RISE"
      ],
-     "p1": 0.73,
+     "p1": 0.69,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.22,
-     "liquidez": 387.4227
+     "spread": 0.3,
+     "liquidez": 349.0577
     },
     {
      "tipo": "totals",
@@ -539,7 +539,7 @@
      "p1": 0.315,
      "fonte_preco": "meio_do_livro",
      "spread": 0.03,
-     "liquidez": 472.0089
+     "liquidez": 475.3589
     },
     {
      "tipo": "map_handicap",
@@ -552,7 +552,7 @@
      "p1": 0.685,
      "fonte_preco": "meio_do_livro",
      "spread": 0.01,
-     "liquidez": 46941.3316
+     "liquidez": 46938.7306
     },
     {
      "tipo": "kill_over_under_game",
@@ -562,10 +562,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.48,
+     "p1": 0.52,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.88,
-     "liquidez": 14.3996
+     "spread": 0.92,
+     "liquidez": 9.7667
     },
     {
      "tipo": "kill_over_under_game",
@@ -575,10 +575,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.5,
+     "p1": 0.48,
      "fonte_preco": "meio_do_livro",
      "spread": 0.92,
-     "liquidez": 10.3994
+     "liquidez": 10.8991
     }
    ]
   },
@@ -589,7 +589,7 @@
    "p_b": 0.125,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 3582.6206,
+   "liquidez": 3432.6211,
    "volume": 47.469692,
    "bo": 3,
    "torneio": "DreamLeague Group Stage",
@@ -604,10 +604,10 @@
       "GamerLegion",
       "Team Lynx"
      ],
-     "p1": 0.785,
+     "p1": 0.79,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.03,
-     "liquidez": 1252.1352
+     "spread": 0.04,
+     "liquidez": 1259.1928
     },
     {
      "tipo": "child_moneyline",
@@ -620,7 +620,7 @@
      "p1": 0.755,
      "fonte_preco": "meio_do_livro",
      "spread": 0.07,
-     "liquidez": 351.9899
+     "liquidez": 348.7899
     },
     {
      "tipo": "totals",
@@ -646,7 +646,7 @@
      "p1": 0.645,
      "fonte_preco": "meio_do_livro",
      "spread": 0.05,
-     "liquidez": 2110.5123
+     "liquidez": 2071.1021
     },
     {
      "tipo": "kill_over_under_game",
@@ -656,10 +656,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.485,
+     "p1": 0.47,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.89,
-     "liquidez": 43.3999
+     "spread": 0.86,
+     "liquidez": 32.3993
     },
     {
      "tipo": "kill_over_under_game",
@@ -669,10 +669,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.515,
+     "p1": 0.485,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.85,
-     "liquidez": 37.3986
+     "spread": 0.83,
+     "liquidez": 43.3986
     }
    ]
   },
@@ -683,7 +683,7 @@
    "p_b": 0.555,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 21091.3682,
+   "liquidez": 21083.6779,
    "volume": 4871.485594,
    "bo": 3,
    "torneio": "DreamLeague Group Stage",
@@ -698,10 +698,10 @@
       "Natus Vincere",
       "1win"
      ],
-     "p1": 0.455,
+     "p1": 0.465,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.05,
-     "liquidez": 1688.554
+     "spread": 0.03,
+     "liquidez": 1729.769
     },
     {
      "tipo": "child_moneyline",
@@ -714,7 +714,7 @@
      "p1": 0.45,
      "fonte_preco": "meio_do_livro",
      "spread": 0.06,
-     "liquidez": 1394.9026
+     "liquidez": 1403.4718
     },
     {
      "tipo": "totals",
@@ -740,7 +740,7 @@
      "p1": 0.315,
      "fonte_preco": "meio_do_livro",
      "spread": 0.01,
-     "liquidez": 2019.1049
+     "liquidez": 2068.7035
     },
     {
      "tipo": "kill_over_under_game",
@@ -750,10 +750,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.5,
+     "p1": 0.465,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.92,
-     "liquidez": 10.3994
+     "spread": 0.89,
+     "liquidez": 43.3996
     },
     {
      "tipo": "kill_over_under_game",
@@ -763,10 +763,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.515,
+     "p1": 0.5,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.95,
-     "liquidez": 6.3997
+     "spread": 0.92,
+     "liquidez": 35.9329
     }
    ]
   },
@@ -777,7 +777,7 @@
    "p_b": 0.215,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 8877.7312,
+   "liquidez": 8878.7188,
    "volume": 3518.518636,
    "bo": 3,
    "torneio": "DreamLeague Group Stage",
@@ -795,7 +795,7 @@
      "p1": 0.695,
      "fonte_preco": "meio_do_livro",
      "spread": 0.03,
-     "liquidez": 1435.1278
+     "liquidez": 1413.4138
     },
     {
      "tipo": "child_moneyline",
@@ -805,10 +805,10 @@
       "Team Liquid",
       "LGD Gaming"
      ],
-     "p1": 0.7,
+     "p1": 0.705,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.04,
-     "liquidez": 1391.6921
+     "spread": 0.03,
+     "liquidez": 1361.3823
     },
     {
      "tipo": "totals",
@@ -821,7 +821,7 @@
      "p1": 0.4,
      "fonte_preco": "meio_do_livro",
      "spread": 0.02,
-     "liquidez": 1208.5355
+     "liquidez": 1188.5347
     },
     {
      "tipo": "map_handicap",
@@ -834,7 +834,7 @@
      "p1": 0.525,
      "fonte_preco": "meio_do_livro",
      "spread": 0.01,
-     "liquidez": 8351.077
+     "liquidez": 8352.397
     },
     {
      "tipo": "kill_over_under_game",
@@ -844,10 +844,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.52,
+     "p1": 0.53,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.92,
-     "liquidez": 33.7668
+     "spread": 0.9,
+     "liquidez": 33.5649
     },
     {
      "tipo": "kill_over_under_game",
@@ -857,10 +857,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.49,
+     "p1": 0.515,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.9,
-     "liquidez": 12.3989
+     "spread": 0.93,
+     "liquidez": 42.3127
     }
    ]
   },
@@ -889,7 +889,7 @@
      "p1": 0.725,
      "fonte_preco": "meio_do_livro",
      "spread": 0.03,
-     "liquidez": 1368.8957
+     "liquidez": 1308.178
     },
     {
      "tipo": "child_moneyline",
@@ -902,7 +902,7 @@
      "p1": 0.73,
      "fonte_preco": "meio_do_livro",
      "spread": 0.04,
-     "liquidez": 1295.0031
+     "liquidez": 1303.3833
     },
     {
      "tipo": "totals",
@@ -928,7 +928,7 @@
      "p1": 0.54,
      "fonte_preco": "meio_do_livro",
      "spread": 0.02,
-     "liquidez": 3300.1038
+     "liquidez": 3300.2642
     },
     {
      "tipo": "kill_over_under_game",
@@ -965,7 +965,7 @@
    "p_b": 0.385,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 5436.7441,
+   "liquidez": 5436.0439,
    "volume": 2369.699585,
    "bo": 3,
    "torneio": "DreamLeague Group Stage",
@@ -996,7 +996,7 @@
      "p1": 0.585,
      "fonte_preco": "meio_do_livro",
      "spread": 0.01,
-     "liquidez": 1102.5994
+     "liquidez": 1104.6494
     },
     {
      "tipo": "totals",
@@ -1022,7 +1022,7 @@
      "p1": 0.355,
      "fonte_preco": "meio_do_livro",
      "spread": 0.01,
-     "liquidez": 3163.9775
+     "liquidez": 3122.3777
     },
     {
      "tipo": "kill_over_under_game",
@@ -1077,7 +1077,7 @@
      "p1": 0.525,
      "fonte_preco": "meio_do_livro",
      "spread": 0.01,
-     "liquidez": 1217.6467
+     "liquidez": 1217.738
     },
     {
      "tipo": "child_moneyline",
@@ -1090,7 +1090,7 @@
      "p1": 0.525,
      "fonte_preco": "meio_do_livro",
      "spread": 0.01,
-     "liquidez": 1184.7292
+     "liquidez": 1188.3292
     },
     {
      "tipo": "totals",
@@ -1100,10 +1100,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.485,
+     "p1": 0.49,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.03,
-     "liquidez": 1144.9701
+     "spread": 0.02,
+     "liquidez": 1148.6964
     },
     {
      "tipo": "map_handicap",
@@ -1116,7 +1116,7 @@
      "p1": 0.29,
      "fonte_preco": "meio_do_livro",
      "spread": 0.06,
-     "liquidez": 403.8747
+     "liquidez": 361.7947
     },
     {
      "tipo": "kill_over_under_game",
@@ -1126,10 +1126,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.525,
+     "p1": 0.53,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.91,
-     "liquidez": 41.3999
+     "spread": 0.9,
+     "liquidez": 34.3998
     },
     {
      "tipo": "kill_over_under_game",
@@ -1139,10 +1139,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.5,
+     "p1": 0.53,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.92,
-     "liquidez": 25.8703
+     "spread": 0.9,
+     "liquidez": 41.5956
     }
    ]
   },
@@ -1153,7 +1153,7 @@
    "p_b": 0.1,
    "fonte_preco": "meio_do_livro",
    "spread": 0.02,
-   "liquidez": 1625.0876,
+   "liquidez": 1562.5505,
    "volume": 288.547123,
    "bo": 3,
    "torneio": "DreamLeague Group Stage",
@@ -1168,10 +1168,10 @@
       "Team Yandex",
       "PlayTime"
      ],
-     "p1": 0.515,
+     "p1": 0.51,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.87,
-     "liquidez": 97.6292
+     "spread": 0.88,
+     "liquidez": 109.4761
     },
     {
      "tipo": "child_moneyline",
@@ -1181,10 +1181,10 @@
       "Team Yandex",
       "PlayTime"
      ],
-     "p1": 0.495,
+     "p1": 0.515,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.85,
-     "liquidez": 105.6462
+     "spread": 0.87,
+     "liquidez": 107.2176
     },
     {
      "tipo": "totals",
@@ -1194,10 +1194,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.28,
+     "p1": 0.275,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.02,
-     "liquidez": 1236.897
+     "spread": 0.03,
+     "liquidez": 1274.8068
     },
     {
      "tipo": "map_handicap",
@@ -1210,7 +1210,7 @@
      "p1": 0.715,
      "fonte_preco": "meio_do_livro",
      "spread": 0.01,
-     "liquidez": 7070.0513
+     "liquidez": 5548.6792
     },
     {
      "tipo": "kill_over_under_game",
@@ -1304,7 +1304,7 @@
      "p1": 0.65,
      "fonte_preco": "meio_do_livro",
      "spread": 0.04,
-     "liquidez": 1045.0251
+     "liquidez": 1038.5251
     },
     {
      "tipo": "totals",
@@ -1314,10 +1314,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.46,
+     "p1": 0.47,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.02,
-     "liquidez": 1187.5757
+     "spread": 0.04,
+     "liquidez": 1209.3359
     },
     {
      "tipo": "map_handicap",
@@ -1327,10 +1327,10 @@
       "LEGION",
       "Team Tidebound"
      ],
-     "p1": 0.415,
+     "p1": 0.4,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.03,
-     "liquidez": 2792.8794
+     "spread": 0.04,
+     "liquidez": 2732.5194
     },
     {
      "tipo": "kill_over_under_game",
@@ -1340,10 +1340,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.495,
+     "p1": 0.515,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.83,
-     "liquidez": 35.0179
+     "spread": 0.93,
+     "liquidez": 38.8186
     },
     {
      "tipo": "kill_over_under_game",
@@ -1353,10 +1353,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.485,
+     "p1": 0.505,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.87,
-     "liquidez": 42.3991
+     "spread": 0.85,
+     "liquidez": 35.3991
     }
    ]
   }
