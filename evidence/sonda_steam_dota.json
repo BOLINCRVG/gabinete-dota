@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-02T17:49:06+00:00",
+ "quando": "2026-12-03T12:51:44+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9114106595,
-  "data": "2026-12-02T07:18:32.000Z"
+  "match_id": 9114691721,
+  "data": "2026-12-02T16:34:48.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -28,8 +28,20 @@
  "GetMatchHistory_por_liga": {
   "20275": {
    "status": 200,
-   "partidas": 42,
-   "mais_novas_que_a_base": 8,
+   "partidas": 39,
+   "mais_novas_que_a_base": 11,
+   "resultado": 1
+  },
+  "20212": {
+   "status": 200,
+   "partidas": 48,
+   "mais_novas_que_a_base": 3,
+   "resultado": 1
+  },
+  "20635": {
+   "status": 200,
+   "partidas": 33,
+   "mais_novas_que_a_base": 16,
    "resultado": 1
   }
  },
@@ -56,8 +68,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 20,
-  "com_scoreboard": 17,
+  "jogos": 42,
+  "com_scoreboard": 38,
   "estrutura_jogo": {
    "players": [
     {
@@ -66,18 +78,6 @@
      "team": "int"
     }
    ],
-   "radiant_team": {
-    "team_name": "str",
-    "team_id": "int",
-    "team_logo": "int",
-    "complete": "bool"
-   },
-   "dire_team": {
-    "team_name": "str",
-    "team_id": "int",
-    "team_logo": "int",
-    "complete": "bool"
-   },
    "lobby_id": "int",
    "match_id": "int",
    "spectators": "int",
@@ -88,19 +88,16 @@
    "dire_series_wins": "int",
    "series_type": "int",
    "scoreboard": {
-    "duration": "int",
+    "duration": "float",
     "roshan_respawn_timer": "int",
     "radiant": {
      "score": "int",
      "tower_state": "int",
      "barracks_state": "int",
-     "picks": [
-      "dict"
-     ],
-     "bans": [
-      "dict"
-     ],
      "players": [
+      "dict"
+     ],
+     "abilities": [
       "dict"
      ]
     },
@@ -108,59 +105,56 @@
      "score": "int",
      "tower_state": "int",
      "barracks_state": "int",
-     "picks": [
-      "dict"
-     ],
-     "bans": [
-      "dict"
-     ],
      "players": [
+      "dict"
+     ],
+     "abilities": [
       "dict"
      ]
     }
    }
   },
-  "lidos_pelo_app": 10,
+  "lidos_pelo_app": 25,
   "exemplo_lido": {
-   "radiant": "LV United",
-   "dire": "Lunar Vibes",
+   "radiant": "RISE",
+   "dire": "PARIVISION",
    "picks": [
     [
-     "6",
-     "60",
-     "126",
-     "5",
-     "22"
+     "114",
+     "102",
+     "16",
+     "63",
+     "87"
     ],
     [
-     "46",
-     "18",
-     "48",
+     "17",
+     "10",
+     "38",
      "37",
-     "9"
+     "93"
     ]
    ],
    "bans": [
     [
-     "35",
-     "93",
-     "14",
-     "86",
-     "53",
-     "21",
-     "17"
+     "65",
+     "97",
+     "155",
+     "62",
+     "47",
+     "1",
+     "46"
     ],
     [
-     "31",
+     "66",
+     "7",
      "80",
-     "72",
-     "103",
-     "76",
-     "155",
-     "12"
+     "79",
+     "58",
+     "121",
+     "68"
     ]
    ],
-   "duracao": 1638.400146484375
+   "duracao": 1058.13330078125
   }
  }
 }

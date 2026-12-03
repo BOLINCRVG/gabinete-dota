@@ -1,6 +1,6 @@
 {
  "_como": "ligas que a OpenDota marca fora de professional/premium; promovida = entra no produto como professional (ligas_dota.classificar). acompanhar = ligas cujas partidas o robo traz pelo /leagues/{id}/matchIds. julgadas = ligas ja olhadas pela varredura.",
- "gerado_em": "2026-12-02T18:01:16",
+ "gerado_em": "2026-12-03T13:04:16",
  "ligas": {
   "16110": {
    "nome": "Dota 2 Space League",
@@ -402,9 +402,9 @@
   "20212": {
    "nome": "Esportsprocircuit",
    "tier": "excluded",
-   "partidas": 259,
-   "pct_pro": 31.5,
-   "ate": "2026-12-02",
+   "partidas": 263,
+   "pct_pro": 32.3,
+   "ate": "2026-12-03",
    "promovida": false,
    "motivo": "liga de nível mais baixo: 32% de times profissionais (corte: 50%)",
    "nivel_baixo": true
@@ -422,11 +422,11 @@
   "20275": {
    "nome": "Ultras Dota Pro League  2026-2027",
    "tier": "excluded",
-   "partidas": 460,
-   "pct_pro": 52.3,
-   "ate": "2026-12-02",
+   "partidas": 472,
+   "pct_pro": 52.4,
+   "ate": "2026-12-03",
    "promovida": true,
-   "motivo": "52% das participacoes sao de times do universo profissional (460 partidas; rodada 2)"
+   "motivo": "52% das participacoes sao de times do universo profissional (472 partidas; rodada 2)"
   },
   "20276": {
    "nome": "European Pro League  2026-2027 Season",
@@ -503,15 +503,6 @@
    "promovida": false,
    "motivo": "liga de nível mais baixo: 0% de times profissionais (corte: 50%)",
    "nivel_baixo": true
-  },
-  "20635": {
-   "nome": "DreamLeague Season 30",
-   "tier": "sem_tier",
-   "partidas": 17,
-   "pct_pro": 88.2,
-   "ate": "2026-12-02",
-   "promovida": true,
-   "motivo": "edicao nova (17 partidas) de uma liga do universo profissional"
   }
  },
  "acompanhar": {
@@ -583,6 +574,11 @@
   "20075": {
    "nome": "BETBOOM Streamers Battle Dota 14",
    "desde": "2026-11-16",
+   "motivo": "edicao nova de uma liga do universo profissional (pelo nome)"
+  },
+  "20658": {
+   "nome": "Asgard Championship",
+   "desde": "2026-12-03",
    "motivo": "edicao nova de uma liga do universo profissional (pelo nome)"
   }
  },
@@ -2556,7 +2552,19 @@
    "nome": "Кубок России Сбера 2026",
    "ids": 0,
    "time_pro": false
+  },
+  "20609": {
+   "nome": "Asgard Championship S3",
+   "ids": 0,
+   "time_pro": false
+  },
+  "20498": {
+   "nome": "Asgard Championship S2",
+   "ids": 0,
+   "time_pro": false
   }
  },
- "rebaixadas_na_ultima_rodada": []
+ "rebaixadas_na_ultima_rodada": [
+  "20635"
+ ]
 }
