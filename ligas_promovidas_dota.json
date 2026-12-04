@@ -1,6 +1,6 @@
 {
  "_como": "ligas que a OpenDota marca fora de professional/premium; promovida = entra no produto como professional (ligas_dota.classificar). acompanhar = ligas cujas partidas o robo traz pelo /leagues/{id}/matchIds. julgadas = ligas ja olhadas pela varredura.",
- "gerado_em": "2026-12-04T11:28:17",
+ "gerado_em": "2026-12-04T19:39:19",
  "ligas": {
   "16110": {
    "nome": "Dota 2 Space League",
@@ -422,11 +422,11 @@
   "20275": {
    "nome": "Ultras Dota Pro League  2026-2027",
    "tier": "excluded",
-   "partidas": 472,
-   "pct_pro": 52.4,
-   "ate": "2026-12-03",
+   "partidas": 493,
+   "pct_pro": 52.0,
+   "ate": "2026-12-04",
    "promovida": true,
-   "motivo": "52% das participacoes sao de times do universo profissional (472 partidas; rodada 2)"
+   "motivo": "52% das participacoes sao de times do universo profissional (493 partidas; rodada 2)"
   },
   "20276": {
    "nome": "European Pro League  2026-2027 Season",
@@ -2560,6 +2560,11 @@
   },
   "20498": {
    "nome": "Asgard Championship S2",
+   "ids": 0,
+   "time_pro": false
+  },
+  "20709": {
+   "nome": "Dota League Ec",
    "ids": 0,
    "time_pro": false
   }

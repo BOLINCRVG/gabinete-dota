@@ -1,4 +1,80 @@
 match_id,date,year,league,team_id,teamname,opp_team_id,opp_teamname,side,duration,result,teamkills,oppkills,towers,opp_towers,roshans,opp_roshans,barracks,opp_barracks,league_id,start_time,has_objectives,objective_events,data_quality,quality_flags,source_mode,first_blood,first_tower,first_roshan,firsts_pass
+9119307492,2026-12-04T18:26:56.000Z,2026,Ultras Dota Pro League  2026-2027,10340388,Blink Dagger Club,10331778,KIRIN,radiant,1999,1,59,28,0,0,0,0,0,0,20275.0,1796408816.0,False,0.0,partial,missing_objectives,opendota_api,,,,1.0
+9119307492,2026-12-04T18:26:56.000Z,2026,Ultras Dota Pro League  2026-2027,10331778,KIRIN,10340388,Blink Dagger Club,dire,1999,0,28,59,0,0,0,0,0,0,20275.0,1796408816.0,False,0.0,partial,missing_objectives,opendota_api,,,,1.0
+9119213177,2026-12-04T17:56:14.000Z,2026,DreamLeague Season 30,15,LGD Gaming,2576071,Yellow Submarine,radiant,3029,1,38,25,11,3,3,0,6,0,20635.0,1796406974.0,True,31.0,ok,,opendota_api,1.0,0.0,1.0,1.0
+9119213177,2026-12-04T17:56:14.000Z,2026,DreamLeague Season 30,2576071,Yellow Submarine,15,LGD Gaming,dire,3029,0,25,38,3,11,0,3,0,6,20635.0,1796406974.0,True,31.0,ok,,opendota_api,0.0,1.0,0.0,1.0
+9119213817,2026-12-04T17:55:01.000Z,2026,DreamLeague Season 30,10251974,Inner Circle x Insanity,5017210,Team Resilience,dire,2227,1,30,12,5,3,0,1,0,0,20635.0,1796406901.0,True,16.0,ok,,opendota_api,1.0,0.0,0.0,1.0
+9119213817,2026-12-04T17:55:01.000Z,2026,DreamLeague Season 30,5017210,Team Resilience,10251974,Inner Circle x Insanity,radiant,2227,0,12,30,3,5,1,0,0,0,20635.0,1796406901.0,True,16.0,ok,,opendota_api,0.0,1.0,1.0,1.0
+9119213444,2026-12-04T17:55:00.000Z,2026,DreamLeague Season 30,10331884,Froglings,9640842,Team Tidebound,dire,1811,0,5,33,1,9,0,1,0,5,20635.0,1796406900.0,True,23.0,ok,,opendota_api,0.0,0.0,0.0,1.0
+9119213444,2026-12-04T17:55:00.000Z,2026,DreamLeague Season 30,9640842,Team Tidebound,10331884,Froglings,radiant,1811,1,33,5,9,1,1,0,5,0,20635.0,1796406900.0,True,23.0,ok,,opendota_api,1.0,1.0,1.0,1.0
+9119141692,2026-12-04T17:25:44.000Z,2026,Ultras Dota Pro League  2026-2027,10340388,Blink Dagger Club,10331778,KIRIN,dire,2667,1,60,46,11,10,1,1,6,6,20275.0,1796405144.0,True,42.0,ok,,opendota_api,0.0,0.0,0.0,1.0
+9119141692,2026-12-04T17:25:44.000Z,2026,Ultras Dota Pro League  2026-2027,10331778,KIRIN,10340388,Blink Dagger Club,radiant,2667,0,46,60,10,11,1,1,6,6,20275.0,1796405144.0,True,42.0,ok,,opendota_api,1.0,1.0,1.0,1.0
+9119085364,2026-12-04T17:06:01.000Z,2026,DreamLeague Season 30,2586976,OG,2163,Team Liquid,radiant,2584,0,29,28,4,9,0,2,0,4,20635.0,1796403961.0,True,30.0,ok,,opendota_api,1.0,1.0,0.0,1.0
+9119085364,2026-12-04T17:06:01.000Z,2026,DreamLeague Season 30,2163,Team Liquid,2586976,OG,dire,2584,1,28,29,9,4,2,0,4,0,20635.0,1796403961.0,True,30.0,ok,,opendota_api,0.0,0.0,1.0,1.0
+9119007255,2026-12-04T16:38:55.000Z,2026,Ultras Dota Pro League  2026-2027,9928428,Dominion,10331778,KIRIN,dire,1358,1,53,16,6,1,0,0,0,0,20275.0,1796402335.0,True,11.0,ok,,opendota_api,0.0,0.0,,1.0
+9119007255,2026-12-04T16:38:55.000Z,2026,Ultras Dota Pro League  2026-2027,10331778,KIRIN,9928428,Dominion,radiant,1358,0,16,53,1,6,0,0,0,0,20275.0,1796402335.0,True,11.0,ok,,opendota_api,1.0,1.0,,1.0
+9118906191,2026-12-04T15:59:06.000Z,2026,DreamLeague Season 30,2586976,OG,2163,Team Liquid,radiant,2174,1,25,11,11,1,2,0,6,0,20635.0,1796399946.0,True,33.0,ok,,opendota_api,0.0,1.0,1.0,1.0
+9118906191,2026-12-04T15:59:06.000Z,2026,DreamLeague Season 30,2163,Team Liquid,2586976,OG,dire,2174,0,11,25,1,11,0,2,0,6,20635.0,1796399946.0,True,33.0,ok,,opendota_api,1.0,0.0,0.0,1.0
+9118884117,2026-12-04T15:53:00.000Z,2026,DreamLeague Season 30,9964962,GamerLegion,10020555,PlayTime,radiant,2031,0,21,38,1,11,0,1,0,6,20635.0,1796399580.0,True,27.0,ok,,opendota_api,0.0,0.0,0.0,1.0
+9118884117,2026-12-04T15:53:00.000Z,2026,DreamLeague Season 30,10020555,PlayTime,9964962,GamerLegion,dire,2031,1,38,21,11,1,1,0,6,0,20635.0,1796399580.0,True,27.0,ok,,opendota_api,1.0,1.0,1.0,1.0
+9118862186,2026-12-04T15:43:01.000Z,2026,DreamLeague Season 30,10182357,1win,10282069,CyberHero,radiant,1873,1,46,9,8,0,1,0,2,0,20635.0,1796398981.0,True,18.0,ok,,opendota_api,1.0,1.0,1.0,1.0
+9118862186,2026-12-04T15:43:01.000Z,2026,DreamLeague Season 30,10282069,CyberHero,10182357,1win,dire,1873,0,9,46,0,8,0,1,0,2,20635.0,1796398981.0,True,18.0,ok,,opendota_api,0.0,0.0,0.0,1.0
+9118837190,2026-12-04T15:39:00.000Z,2026,DreamLeague Season 30,10291652,LEGION,9691969,Team Nemesis,dire,1764,1,29,10,10,2,1,0,6,0,20635.0,1796398740.0,True,25.0,ok,,opendota_api,0.0,0.0,1.0,1.0
+9118837190,2026-12-04T15:39:00.000Z,2026,DreamLeague Season 30,9691969,Team Nemesis,10291652,LEGION,radiant,1764,0,10,29,2,10,0,1,0,6,20635.0,1796398740.0,True,25.0,ok,,opendota_api,1.0,1.0,0.0,1.0
+9118856226,2026-12-04T15:35:42.000Z,2026,Ultras Dota Pro League  2026-2027,9928428,Dominion,10331778,KIRIN,dire,2367,1,48,42,5,5,1,0,1,0,20275.0,1796398542.0,True,17.0,ok,,opendota_api,1.0,1.0,1.0,1.0
+9118856226,2026-12-04T15:35:42.000Z,2026,Ultras Dota Pro League  2026-2027,10331778,KIRIN,9928428,Dominion,radiant,2367,0,42,48,5,5,0,1,0,1,20275.0,1796398542.0,True,17.0,ok,,opendota_api,0.0,0.0,0.0,1.0
+9118686009,2026-12-04T14:39:00.000Z,2026,DreamLeague Season 30,9964962,GamerLegion,10020555,PlayTime,radiant,2506,0,23,39,4,9,0,2,0,6,20635.0,1796395140.0,True,32.0,ok,,opendota_api,0.0,1.0,0.0,1.0
+9118686009,2026-12-04T14:39:00.000Z,2026,DreamLeague Season 30,10020555,PlayTime,9964962,GamerLegion,dire,2506,1,39,23,9,4,2,0,6,0,20635.0,1796395140.0,True,32.0,ok,,opendota_api,1.0,0.0,1.0,1.0
+9118670211,2026-12-04T14:34:27.000Z,2026,Ultras Dota Pro League  2026-2027,9928428,Dominion,10331778,KIRIN,radiant,2084,0,28,46,2,11,0,1,0,6,20275.0,1796394867.0,True,24.0,ok,,opendota_api,0.0,0.0,0.0,1.0
+9118670211,2026-12-04T14:34:27.000Z,2026,Ultras Dota Pro League  2026-2027,10331778,KIRIN,9928428,Dominion,dire,2084,1,46,28,11,2,1,0,6,0,20275.0,1796394867.0,True,24.0,ok,,opendota_api,1.0,1.0,1.0,1.0
+9118648188,2026-12-04T14:25:48.000Z,2026,DreamLeague Season 30,10182357,1win,10282069,CyberHero,radiant,2573,1,35,21,9,3,1,1,4,0,20635.0,1796394348.0,True,25.0,ok,,opendota_api,1.0,1.0,0.0,1.0
+9118648188,2026-12-04T14:25:48.000Z,2026,DreamLeague Season 30,10282069,CyberHero,10182357,1win,dire,2573,0,21,35,3,9,1,1,0,4,20635.0,1796394348.0,True,25.0,ok,,opendota_api,0.0,0.0,1.0,1.0
+9118649656,2026-12-04T14:25:13.000Z,2026,DreamLeague Season 30,10291652,LEGION,9691969,Team Nemesis,dire,2408,1,36,21,11,3,2,0,6,0,20635.0,1796394313.0,True,36.0,ok,,opendota_api,1.0,1.0,1.0,1.0
+9118649656,2026-12-04T14:25:13.000Z,2026,DreamLeague Season 30,9691969,Team Nemesis,10291652,LEGION,radiant,2408,0,21,36,3,11,0,2,0,6,20635.0,1796394313.0,True,36.0,ok,,opendota_api,0.0,0.0,0.0,1.0
+9118648427,2026-12-04T14:25:04.000Z,2026,DreamLeague Season 30,2586976,OG,2163,Team Liquid,dire,3752,0,22,31,7,8,2,1,2,3,20635.0,1796394304.0,True,35.0,ok,,opendota_api,0.0,1.0,1.0,1.0
+9118648427,2026-12-04T14:25:04.000Z,2026,DreamLeague Season 30,2163,Team Liquid,2586976,OG,radiant,3752,1,31,22,8,7,1,2,3,2,20635.0,1796394304.0,True,35.0,ok,,opendota_api,1.0,0.0,0.0,1.0
+9118512994,2026-12-04T13:27:38.000Z,2026,Ultras Dota Pro League  2026-2027,10281946,Celestials,10364396,NetherCore,radiant,1489,0,21,39,0,7,0,1,0,2,20275.0,1796390858.0,True,16.0,ok,,opendota_api,1.0,0.0,0.0,1.0
+9118512994,2026-12-04T13:27:38.000Z,2026,Ultras Dota Pro League  2026-2027,10364396,NetherCore,10281946,Celestials,dire,1489,1,39,21,7,0,1,0,2,0,20275.0,1796390858.0,True,16.0,ok,,opendota_api,0.0,1.0,1.0,1.0
+9118472112,2026-12-04T13:16:00.000Z,2026,DreamLeague Season 30,9467224,Aurora Gaming,10348482,RISE,radiant,2518,1,26,28,11,3,1,0,6,0,20635.0,1796390160.0,True,34.0,ok,,opendota_api,0.0,1.0,1.0,1.0
+9118472112,2026-12-04T13:16:00.000Z,2026,DreamLeague Season 30,10348482,RISE,9467224,Aurora Gaming,dire,2518,0,28,26,3,11,0,1,0,6,20635.0,1796390160.0,True,34.0,ok,,opendota_api,1.0,0.0,0.0,1.0
+9118452492,2026-12-04T13:02:56.000Z,2026,护鼠宝,0,Dire,0,Radiant,dire,773,0,3,21,0,1,0,0,0,0,18631.0,1796389376.0,True,3.0,partial,"missing_team_id,placeholder_radiant_name,placeholder_dire_name",opendota_api,0.0,0.0,,1.0
+9118452492,2026-12-04T13:02:56.000Z,2026,护鼠宝,0,Radiant,0,Dire,radiant,773,1,21,3,1,0,0,0,0,0,18631.0,1796389376.0,True,3.0,partial,"missing_team_id,placeholder_radiant_name,placeholder_dire_name",opendota_api,1.0,1.0,,1.0
+9118357346,2026-12-04T12:25:56.000Z,2026,DreamLeague Season 30,36,Natus Vincere,7119388,Team Spirit,radiant,2488,1,45,22,8,2,1,0,3,0,20635.0,1796387156.0,True,22.0,ok,,opendota_api,1.0,0.0,1.0,1.0
+9118357346,2026-12-04T12:25:56.000Z,2026,DreamLeague Season 30,7119388,Team Spirit,36,Natus Vincere,dire,2488,0,22,45,2,8,0,1,0,3,20635.0,1796387156.0,True,22.0,ok,,opendota_api,0.0,1.0,0.0,1.0
+9118350533,2026-12-04T12:21:03.000Z,2026,Ultras Dota Pro League  2026-2027,10281946,Celestials,10364373,Nethercore,dire,2941,0,71,56,6,6,0,0,0,2,20275.0,1796386863.0,True,22.0,ok,,opendota_api,1.0,1.0,,1.0
+9118350533,2026-12-04T12:21:03.000Z,2026,Ultras Dota Pro League  2026-2027,10364373,Nethercore,10281946,Celestials,radiant,2941,1,56,71,6,6,0,0,2,0,20275.0,1796386863.0,True,22.0,ok,,opendota_api,0.0,0.0,,1.0
+9118336412,2026-12-04T12:11:06.000Z,2026,护鼠宝,0,Dire,0,Radiant,dire,2371,1,41,21,10,3,1,0,6,0,18631.0,1796386266.0,True,27.0,partial,"missing_team_id,placeholder_radiant_name,placeholder_dire_name",opendota_api,0.0,1.0,1.0,1.0
+9118336412,2026-12-04T12:11:06.000Z,2026,护鼠宝,0,Radiant,0,Dire,radiant,2371,0,21,41,3,10,0,1,0,6,18631.0,1796386266.0,True,27.0,partial,"missing_team_id,placeholder_radiant_name,placeholder_dire_name",opendota_api,1.0,0.0,0.0,1.0
+9118311456,2026-12-04T12:04:44.000Z,2026,DreamLeague Season 30,10149530,HULIGANI,9928636,Team Lynx,radiant,1926,1,38,14,7,3,1,0,2,0,20635.0,1796385884.0,True,22.0,ok,,opendota_api,1.0,1.0,1.0,1.0
+9118311456,2026-12-04T12:04:44.000Z,2026,DreamLeague Season 30,9928636,Team Lynx,10149530,HULIGANI,dire,1926,0,14,38,3,7,0,1,0,2,20635.0,1796385884.0,True,22.0,ok,,opendota_api,0.0,0.0,0.0,1.0
+9118299600,2026-12-04T12:03:01.000Z,2026,DreamLeague Season 30,9467224,Aurora Gaming,10348482,RISE,dire,2498,1,25,21,11,4,1,0,6,0,20635.0,1796385781.0,True,43.0,ok,,opendota_api,,1.0,1.0,1.0
+9118299600,2026-12-04T12:03:01.000Z,2026,DreamLeague Season 30,10348482,RISE,9467224,Aurora Gaming,radiant,2498,0,21,25,4,11,0,1,0,6,20635.0,1796385781.0,True,43.0,ok,,opendota_api,,0.0,0.0,1.0
+9118265679,2026-12-04T11:50:00.000Z,2026,DreamLeague Season 30,10331139,DO KONCA,8261500,Xtreme Gaming,dire,2117,0,18,29,3,9,0,1,0,4,20635.0,1796385000.0,True,23.0,ok,,opendota_api,1.0,1.0,0.0,1.0
+9118265679,2026-12-04T11:50:00.000Z,2026,DreamLeague Season 30,8261500,Xtreme Gaming,10331139,DO KONCA,radiant,2117,1,29,18,9,3,1,0,4,0,20635.0,1796385000.0,True,23.0,ok,,opendota_api,0.0,0.0,1.0,1.0
+9118204481,2026-12-04T11:04:37.000Z,2026,Ultras Dota Pro League  2026-2027,9563873,Elite Eclipse,10014708,Eye Gaming,radiant,2261,0,41,39,3,6,1,1,0,2,20275.0,1796382277.0,True,22.0,ok,,opendota_api,0.0,1.0,1.0,1.0
+9118204481,2026-12-04T11:04:37.000Z,2026,Ultras Dota Pro League  2026-2027,10014708,Eye Gaming,9563873,Elite Eclipse,dire,2261,1,39,41,6,3,1,1,2,0,20275.0,1796382277.0,True,22.0,ok,,opendota_api,1.0,0.0,0.0,1.0
+9118184710,2026-12-04T10:55:06.000Z,2026,DreamLeague Season 30,10149530,HULIGANI,9928636,Team Lynx,dire,2301,1,25,11,9,4,1,0,5,0,20635.0,1796381706.0,True,26.0,ok,,opendota_api,0.0,1.0,1.0,1.0
+9118184710,2026-12-04T10:55:06.000Z,2026,DreamLeague Season 30,9928636,Team Lynx,10149530,HULIGANI,radiant,2301,0,11,25,4,9,0,1,0,5,20635.0,1796381706.0,True,26.0,ok,,opendota_api,1.0,0.0,0.0,1.0
+9118184652,2026-12-04T10:55:03.000Z,2026,DreamLeague Season 30,9467224,Aurora Gaming,10348482,RISE,radiant,2244,0,13,30,2,5,0,1,0,0,20635.0,1796381703.0,True,22.0,ok,,opendota_api,1.0,0.0,0.0,1.0
+9118184652,2026-12-04T10:55:03.000Z,2026,DreamLeague Season 30,10348482,RISE,9467224,Aurora Gaming,dire,2244,1,30,13,5,2,1,0,0,0,20635.0,1796381703.0,True,22.0,ok,,opendota_api,0.0,1.0,1.0,1.0
+9118184538,2026-12-04T10:55:01.000Z,2026,DreamLeague Season 30,36,Natus Vincere,7119388,Team Spirit,dire,3525,1,44,24,11,3,5,0,6,0,20635.0,1796381701.0,True,38.0,ok,,opendota_api,0.0,1.0,1.0,1.0
+9118184538,2026-12-04T10:55:01.000Z,2026,DreamLeague Season 30,7119388,Team Spirit,36,Natus Vincere,radiant,3525,0,24,44,3,11,0,5,0,6,20635.0,1796381701.0,True,38.0,ok,,opendota_api,1.0,0.0,0.0,1.0
+9118184445,2026-12-04T10:54:59.000Z,2026,DreamLeague Season 30,10331139,DO KONCA,8261500,Xtreme Gaming,radiant,1506,0,8,29,1,4,0,0,0,0,20635.0,1796381699.0,True,8.0,ok,,opendota_api,1.0,0.0,,1.0
+9118184445,2026-12-04T10:54:59.000Z,2026,DreamLeague Season 30,8261500,Xtreme Gaming,10331139,DO KONCA,dire,1506,1,29,8,4,1,0,0,0,0,20635.0,1796381699.0,True,8.0,ok,,opendota_api,0.0,1.0,,1.0
+9118131408,2026-12-04T10:16:46.000Z,2026,Ultras Dota Pro League  2026-2027,9563873,Elite Eclipse,10014708,Eye Gaming,dire,1814,0,17,33,0,11,0,1,0,6,20275.0,1796379406.0,True,22.0,ok,,opendota_api,1.0,0.0,0.0,1.0
+9118131408,2026-12-04T10:16:46.000Z,2026,Ultras Dota Pro League  2026-2027,10014708,Eye Gaming,9563873,Elite Eclipse,radiant,1814,1,33,17,11,0,1,0,6,0,20275.0,1796379406.0,True,22.0,ok,,opendota_api,0.0,1.0,1.0,1.0
+9118049505,2026-12-04T09:19:06.000Z,2026,Ultras Dota Pro League  2026-2027,9563873,Elite Eclipse,10014708,Eye Gaming,radiant,2256,1,54,46,8,2,0,0,4,0,20275.0,1796375946.0,True,18.0,ok,,opendota_api,1.0,0.0,,1.0
+9118049505,2026-12-04T09:19:06.000Z,2026,Ultras Dota Pro League  2026-2027,10014708,Eye Gaming,9563873,Elite Eclipse,dire,2256,0,46,54,2,8,0,0,0,4,20275.0,1796375946.0,True,18.0,ok,,opendota_api,0.0,1.0,,1.0
+9117916492,2026-12-04T07:34:55.000Z,2026,Ultras Dota Pro League  2026-2027,10241439,Elite Eclipse,9906210,Teiko,dire,2446,1,53,51,9,6,1,1,4,1,20275.0,1796369695.0,True,32.0,ok,,opendota_api,0.0,0.0,0.0,1.0
+9117916492,2026-12-04T07:34:55.000Z,2026,Ultras Dota Pro League  2026-2027,9906210,Teiko,10241439,Elite Eclipse,radiant,2446,0,51,53,6,9,1,1,1,4,20275.0,1796369695.0,True,32.0,ok,,opendota_api,1.0,1.0,1.0,1.0
+9117865150,2026-12-04T06:51:41.000Z,2026,Ultras Dota Pro League  2026-2027,10241439,Elite Eclipse,9906210,Teiko,radiant,1231,1,29,9,5,1,1,0,0,0,20275.0,1796367101.0,True,10.0,ok,,opendota_api,0.0,1.0,1.0,1.0
+9117865150,2026-12-04T06:51:41.000Z,2026,Ultras Dota Pro League  2026-2027,9906210,Teiko,10241439,Elite Eclipse,dire,1231,0,9,29,1,5,0,1,0,0,20275.0,1796367101.0,True,10.0,ok,,opendota_api,1.0,0.0,0.0,1.0
+9117807772,2026-12-04T05:55:29.000Z,2026,Ultras Dota Pro League  2026-2027,9729351,Dominion,10014708,Eye Gaming,dire,1515,0,25,52,0,6,0,0,0,0,20275.0,1796363729.0,True,10.0,ok,,opendota_api,1.0,0.0,,1.0
+9117807772,2026-12-04T05:55:29.000Z,2026,Ultras Dota Pro League  2026-2027,10014708,Eye Gaming,9729351,Dominion,radiant,1515,1,52,25,6,0,0,0,0,0,20275.0,1796363729.0,True,10.0,ok,,opendota_api,0.0,1.0,,1.0
+9117762139,2026-12-04T05:09:15.000Z,2026,Ultras Dota Pro League  2026-2027,9729351,Dominion,10014708,Eye Gaming,dire,1891,1,42,44,6,5,0,1,2,0,20275.0,1796360955.0,True,19.0,ok,,opendota_api,0.0,0.0,0.0,1.0
+9117762139,2026-12-04T05:09:15.000Z,2026,Ultras Dota Pro League  2026-2027,10014708,Eye Gaming,9729351,Dominion,radiant,1891,0,44,42,5,6,1,0,0,2,20275.0,1796360955.0,True,19.0,ok,,opendota_api,1.0,1.0,1.0,1.0
+9117716536,2026-12-04T04:23:39.000Z,2026,Ultras Dota Pro League  2026-2027,9729351,Dominion,10014708,Eye Gaming,radiant,1684,0,20,42,2,7,1,0,0,2,20275.0,1796358219.0,True,18.0,ok,,opendota_api,1.0,1.0,1.0,1.0
+9117716536,2026-12-04T04:23:39.000Z,2026,Ultras Dota Pro League  2026-2027,10014708,Eye Gaming,9729351,Dominion,dire,1684,1,42,20,7,2,0,1,2,0,20275.0,1796358219.0,True,18.0,ok,,opendota_api,0.0,0.0,0.0,1.0
 9117214905,2026-12-03T21:04:01.000Z,2026,Esportsprocircuit,10150267,Hokori,10340603,Old Blood,dire,3082,1,59,54,11,7,1,2,6,0,20212.0,1796331841.0,True,35.0,ok,,opendota_api,1.0,0.0,0.0,1.0
 9117214905,2026-12-03T21:04:01.000Z,2026,Esportsprocircuit,10340603,Old Blood,10150267,Hokori,radiant,3082,0,54,59,7,11,2,1,0,6,20212.0,1796331841.0,True,35.0,ok,,opendota_api,0.0,1.0,1.0,1.0
 9117197032,2026-12-03T20:51:23.000Z,2026,DreamLeague Season 30,10282069,CyberHero,5017210,Team Resilience,dire,3529,1,36,31,11,6,0,3,6,0,20635.0,1796331083.0,True,35.0,ok,,opendota_api,1.0,1.0,0.0,1.0
@@ -15,8 +91,12 @@ match_id,date,year,league,team_id,teamname,opp_team_id,opp_teamname,side,duratio
 9117047548,2026-12-03T19:35:31.000Z,2026,Esportsprocircuit,10340603,Old Blood,10150267,Hokori,radiant,2804,0,38,56,6,11,1,1,0,6,20212.0,1796326531.0,True,36.0,ok,,opendota_api,0.0,0.0,1.0,1.0
 9117009536,2026-12-03T19:30:01.000Z,2026,DreamLeague Season 30,10282069,CyberHero,5017210,Team Resilience,dire,2799,0,23,30,4,11,1,1,0,6,20635.0,1796326201.0,True,30.0,ok,,opendota_api,0.0,1.0,1.0,1.0
 9117009536,2026-12-03T19:30:01.000Z,2026,DreamLeague Season 30,5017210,Team Resilience,10282069,CyberHero,radiant,2799,1,30,23,11,4,1,1,6,0,20635.0,1796326201.0,True,30.0,ok,,opendota_api,1.0,0.0,0.0,1.0
+9117031507,2026-12-03T19:26:34.000Z,2026,Ultras Dota Pro League  2026-2027,10364302,Shinigami Gaming,9956396,Teiko,dire,1195,1,33,24,5,0,0,0,2,0,20275.0,1796325994.0,True,10.0,ok,,opendota_api,0.0,1.0,,1.0
+9117031507,2026-12-03T19:26:34.000Z,2026,Ultras Dota Pro League  2026-2027,9956396,Teiko,10364302,Shinigami Gaming,radiant,1195,0,24,33,0,5,0,0,0,2,20275.0,1796325994.0,True,10.0,ok,,opendota_api,1.0,0.0,,1.0
 9116948542,2026-12-03T18:48:19.000Z,2026,DreamLeague Season 30,10331884,Froglings,2576071,Yellow Submarine,radiant,2642,0,21,41,4,11,0,2,0,6,20635.0,1796323699.0,True,29.0,ok,,opendota_api,1.0,1.0,0.0,1.0
 9116948542,2026-12-03T18:48:19.000Z,2026,DreamLeague Season 30,2576071,Yellow Submarine,10331884,Froglings,dire,2642,1,41,21,11,4,2,0,6,0,20635.0,1796323699.0,True,29.0,ok,,opendota_api,0.0,0.0,1.0,1.0
+9116922224,2026-12-03T18:36:25.000Z,2026,Ultras Dota Pro League  2026-2027,10364302,Shinigami Gaming,9956396,Teiko,radiant,1966,1,48,34,11,1,0,0,6,0,20275.0,1796322985.0,True,24.0,ok,,opendota_api,0.0,1.0,,1.0
+9116922224,2026-12-03T18:36:25.000Z,2026,Ultras Dota Pro League  2026-2027,9956396,Teiko,10364302,Shinigami Gaming,dire,1966,0,34,48,1,11,0,0,0,6,20275.0,1796322985.0,True,24.0,ok,,opendota_api,1.0,0.0,,1.0
 9116908874,2026-12-03T18:33:56.000Z,2026,DreamLeague Season 30,10020555,PlayTime,9823272,Team Yandex,dire,2162,0,26,37,3,11,0,2,0,6,20635.0,1796322836.0,True,32.0,ok,,opendota_api,0.0,1.0,0.0,1.0
 9116908874,2026-12-03T18:33:56.000Z,2026,DreamLeague Season 30,9823272,Team Yandex,10020555,PlayTime,radiant,2162,1,37,26,11,3,2,0,6,0,20635.0,1796322836.0,True,32.0,ok,,opendota_api,1.0,0.0,1.0,1.0
 9116892151,2026-12-03T18:22:25.000Z,2026,Esportsprocircuit,10150267,Hokori,10340603,Old Blood,dire,2518,0,33,42,4,9,1,1,0,4,20212.0,1796322145.0,True,28.0,ok,,opendota_api,1.0,1.0,1.0,1.0
@@ -25,12 +105,16 @@ match_id,date,year,league,team_id,teamname,opp_team_id,opp_teamname,side,duratio
 9116847403,2026-12-03T18:07:51.000Z,2026,DreamLeague Season 30,5017210,Team Resilience,10282069,CyberHero,radiant,3070,0,33,39,7,10,2,1,0,2,20635.0,1796321271.0,True,29.0,ok,,opendota_api,0.0,1.0,1.0,1.0
 9116823610,2026-12-03T17:55:03.000Z,2026,DreamLeague Season 30,10291652,LEGION,9640842,Team Tidebound,dire,4035,1,32,23,11,6,4,1,6,0,20635.0,1796320503.0,True,41.0,ok,,opendota_api,0.0,0.0,1.0,1.0
 9116823610,2026-12-03T17:55:03.000Z,2026,DreamLeague Season 30,9640842,Team Tidebound,10291652,LEGION,radiant,4035,0,23,32,6,11,1,4,0,6,20635.0,1796320503.0,True,41.0,ok,,opendota_api,1.0,1.0,0.0,1.0
+9116699535,2026-12-03T16:56:20.000Z,2026,Ultras Dota Pro League  2026-2027,10196133,Eye Gaming,10364269,Teiko,dire,2196,0,46,48,4,5,0,0,0,0,20275.0,1796316980.0,True,14.0,ok,,opendota_api,0.0,0.0,,1.0
+9116699535,2026-12-03T16:56:20.000Z,2026,Ultras Dota Pro League  2026-2027,10364269,Teiko,10196133,Eye Gaming,radiant,2196,1,48,46,5,4,0,0,0,0,20275.0,1796316980.0,True,14.0,ok,,opendota_api,1.0,1.0,,1.0
 9116672064,2026-12-03T16:49:04.000Z,2026,DreamLeague Season 30,15,LGD Gaming,2163,Team Liquid,radiant,3738,0,33,31,7,7,4,1,1,2,20635.0,1796316544.0,True,35.0,ok,,opendota_api,0.0,1.0,1.0,1.0
 9116672064,2026-12-03T16:49:04.000Z,2026,DreamLeague Season 30,2163,Team Liquid,15,LGD Gaming,dire,3738,1,31,33,7,7,1,4,2,1,20635.0,1796316544.0,True,35.0,ok,,opendota_api,1.0,0.0,0.0,1.0
 9116669328,2026-12-03T16:48:00.000Z,2026,DreamLeague Season 30,10182357,1win,36,Natus Vincere,dire,2208,0,21,46,3,9,0,2,0,6,20635.0,1796316480.0,True,27.0,ok,,opendota_api,0.0,0.0,0.0,1.0
 9116669328,2026-12-03T16:48:00.000Z,2026,DreamLeague Season 30,36,Natus Vincere,10182357,1win,radiant,2208,1,46,21,9,3,2,0,6,0,20635.0,1796316480.0,True,27.0,ok,,opendota_api,1.0,1.0,1.0,1.0
 9116653202,2026-12-03T16:36:12.000Z,2026,Esportsprocircuit,10322407,4ikibamboni,10212329,Team Synapse,dire,2995,1,54,26,8,5,1,2,4,0,20212.0,1796315772.0,True,32.0,ok,,opendota_api,0.0,1.0,0.0,1.0
 9116653202,2026-12-03T16:36:12.000Z,2026,Esportsprocircuit,10212329,Team Synapse,10322407,4ikibamboni,radiant,2995,0,26,54,5,8,2,1,0,4,20212.0,1796315772.0,True,32.0,ok,,opendota_api,1.0,0.0,1.0,1.0
+9116590729,2026-12-03T16:10:20.000Z,2026,Ultras Dota Pro League  2026-2027,10196133,Eye Gaming,10364269,Teiko,dire,1913,0,34,51,2,6,1,0,0,2,20275.0,1796314220.0,True,16.0,ok,,opendota_api,0.0,0.0,1.0,1.0
+9116590729,2026-12-03T16:10:20.000Z,2026,Ultras Dota Pro League  2026-2027,10364269,Teiko,10196133,Eye Gaming,radiant,1913,1,51,34,6,2,0,1,2,0,20275.0,1796314220.0,True,16.0,ok,,opendota_api,1.0,1.0,0.0,1.0
 9116529506,2026-12-03T15:51:29.000Z,2026,DreamLeague Season 30,9467224,Aurora Gaming,10149530,HULIGANI,radiant,2813,1,41,24,11,2,3,0,6,0,20635.0,1796313089.0,True,33.0,ok,,opendota_api,0.0,1.0,1.0,1.0
 9116529506,2026-12-03T15:51:29.000Z,2026,DreamLeague Season 30,10149530,HULIGANI,9467224,Aurora Gaming,dire,2813,0,24,41,2,11,0,3,0,6,20635.0,1796313089.0,True,33.0,ok,,opendota_api,1.0,0.0,0.0,1.0
 9116517626,2026-12-03T15:45:00.000Z,2026,DreamLeague Season 30,9964962,GamerLegion,9928636,Team Lynx,dire,2435,1,34,16,9,3,2,0,6,0,20635.0,1796312700.0,True,28.0,ok,,opendota_api,1.0,1.0,1.0,1.0
@@ -41,6 +125,8 @@ match_id,date,year,league,team_id,teamname,opp_team_id,opp_teamname,side,duratio
 9116474734,2026-12-03T15:37:01.000Z,2026,DreamLeague Season 30,36,Natus Vincere,10182357,1win,dire,2407,0,26,43,3,8,0,2,0,4,20635.0,1796312221.0,True,30.0,ok,,opendota_api,0.0,1.0,0.0,1.0
 9116429832,2026-12-03T15:10:04.000Z,2026,Esportsprocircuit,10322407,4ikibamboni,10212329,Team Synapse,radiant,2542,1,53,30,10,3,1,0,4,0,20212.0,1796310604.0,True,23.0,ok,,opendota_api,1.0,0.0,1.0,1.0
 9116429832,2026-12-03T15:10:04.000Z,2026,Esportsprocircuit,10212329,Team Synapse,10322407,4ikibamboni,dire,2542,0,30,53,3,10,0,1,0,4,20212.0,1796310604.0,True,23.0,ok,,opendota_api,0.0,1.0,0.0,1.0
+9116393480,2026-12-03T14:50:31.000Z,2026,Ultras Dota Pro League  2026-2027,10196133,Eye Gaming,10364269,Teiko,radiant,3368,1,69,54,9,4,1,0,4,0,20275.0,1796309431.0,True,27.0,ok,,opendota_api,1.0,0.0,1.0,1.0
+9116393480,2026-12-03T14:50:31.000Z,2026,Ultras Dota Pro League  2026-2027,10364269,Teiko,10196133,Eye Gaming,dire,3368,0,54,69,4,9,0,1,0,4,20275.0,1796309431.0,True,27.0,ok,,opendota_api,0.0,1.0,0.0,1.0
 9116321057,2026-12-03T14:26:43.000Z,2026,DreamLeague Season 30,9467224,Aurora Gaming,10149530,HULIGANI,dire,3098,1,24,16,11,3,3,0,6,0,20635.0,1796308003.0,True,32.0,ok,,opendota_api,0.0,1.0,1.0,1.0
 9116321057,2026-12-03T14:26:43.000Z,2026,DreamLeague Season 30,10149530,HULIGANI,9467224,Aurora Gaming,radiant,3098,0,16,24,3,11,0,3,0,6,20635.0,1796308003.0,True,32.0,ok,,opendota_api,1.0,0.0,0.0,1.0
 9116321226,2026-12-03T14:25:02.000Z,2026,DreamLeague Season 30,10182357,1win,36,Natus Vincere,radiant,2440,0,15,35,3,6,0,2,0,2,20635.0,1796307902.0,True,19.0,ok,,opendota_api,0.0,0.0,0.0,1.0
@@ -53,6 +139,8 @@ match_id,date,year,league,team_id,teamname,opp_team_id,opp_teamname,side,duratio
 9116144842,2026-12-03T13:07:54.000Z,2026,Esportsprocircuit,10341062,V,10212329,Team Synapse,dire,2400,1,37,21,11,5,2,0,6,0,20212.0,1796303274.0,True,29.0,ok,,opendota_api,1.0,0.0,1.0,1.0
 9116142340,2026-12-03T13:05:25.000Z,2026,护鼠宝,0,Dire,0,Radiant,dire,2949,0,37,46,5,11,1,0,0,6,18631.0,1796303125.0,True,34.0,partial,"missing_team_id,placeholder_radiant_name,placeholder_dire_name",opendota_api,1.0,0.0,1.0,1.0
 9116142340,2026-12-03T13:05:25.000Z,2026,护鼠宝,0,Radiant,0,Dire,radiant,2949,1,46,37,11,5,0,1,6,0,18631.0,1796303125.0,True,34.0,partial,"missing_team_id,placeholder_radiant_name,placeholder_dire_name",opendota_api,0.0,1.0,0.0,1.0
+9116133428,2026-12-03T13:01:40.000Z,2026,Ultras Dota Pro League  2026-2027,10281946,Celestials,9593609,Nethercore,dire,1174,1,42,14,6,1,0,0,0,0,20275.0,1796302900.0,True,12.0,ok,,opendota_api,0.0,1.0,,1.0
+9116133428,2026-12-03T13:01:40.000Z,2026,Ultras Dota Pro League  2026-2027,9593609,Nethercore,10281946,Celestials,radiant,1174,0,14,42,1,6,0,0,0,0,20275.0,1796302900.0,True,12.0,ok,,opendota_api,1.0,0.0,,1.0
 9116105377,2026-12-03T12:54:00.000Z,2026,DreamLeague Season 30,10331139,DO KONCA,2586976,OG,dire,2306,0,23,33,3,9,0,1,0,5,20635.0,1796302440.0,True,24.0,ok,,opendota_api,0.0,1.0,0.0,1.0
 9116105377,2026-12-03T12:54:00.000Z,2026,DreamLeague Season 30,2586976,OG,10331139,DO KONCA,radiant,2306,1,33,23,9,3,1,0,5,0,20635.0,1796302440.0,True,24.0,ok,,opendota_api,1.0,0.0,1.0,1.0
 9116033215,2026-12-03T12:17:24.000Z,2026,护鼠宝,0,Dire,0,Radiant,dire,2051,1,42,28,7,3,1,0,4,0,18631.0,1796300244.0,True,21.0,partial,"missing_team_id,placeholder_radiant_name,placeholder_dire_name",opendota_api,1.0,0.0,1.0,1.0
