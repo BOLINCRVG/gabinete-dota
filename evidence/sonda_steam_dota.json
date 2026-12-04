@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-03T21:47:09+00:00",
+ "quando": "2026-12-04T11:14:58+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9116025278,
-  "data": "2026-12-03T12:15:06.000Z"
+  "match_id": 9117167485,
+  "data": "2026-12-03T20:40:21.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -28,20 +28,20 @@
  "GetMatchHistory_por_liga": {
   "20275": {
    "status": 200,
-   "partidas": 41,
-   "mais_novas_que_a_base": 6,
+   "partidas": 45,
+   "mais_novas_que_a_base": 7,
    "resultado": 1
   },
   "20635": {
    "status": 200,
-   "partidas": 56,
-   "mais_novas_que_a_base": 20,
+   "partidas": 57,
+   "mais_novas_que_a_base": 1,
    "resultado": 1
   },
   "20212": {
    "status": 200,
-   "partidas": 47,
-   "mais_novas_que_a_base": 5,
+   "partidas": 48,
+   "mais_novas_que_a_base": 1,
    "resultado": 1
   }
  },
@@ -68,8 +68,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 14,
-  "com_scoreboard": 14,
+  "jogos": 11,
+  "com_scoreboard": 10,
   "estrutura_jogo": {
    "players": [
     {
@@ -120,6 +120,9 @@
      "score": "int",
      "tower_state": "int",
      "barracks_state": "int",
+     "picks": [
+      "dict"
+     ],
      "bans": [
       "dict"
      ],
@@ -129,47 +132,47 @@
     }
    }
   },
-  "lidos_pelo_app": 8,
+  "lidos_pelo_app": 5,
   "exemplo_lido": {
-   "radiant": "Die Nachbarschaft",
-   "dire": "Unser Coach ist afk",
+   "radiant": "",
+   "dire": "",
    "picks": [
     [
-     "35",
-     "102",
-     "137",
+     "14",
+     "60",
+     "19",
      "121",
-     "31"
+     "38"
     ],
     [
-     "138",
-     "119",
-     "68",
-     "64",
-     "2"
+     "33",
+     "72",
+     "126",
+     "102",
+     "112"
     ]
    ],
    "bans": [
     [
-     "75",
-     "135",
-     "87",
      "12",
+     "81",
      "50",
-     "42",
-     "95"
+     "99",
+     "26",
+     "54",
+     "93"
     ],
     [
-     "112",
-     "57",
+     "78",
      "16",
-     "76",
-     "54",
-     "6",
-     "67"
+     "71",
+     "47",
+     "69",
+     "86",
+     "61"
     ]
    ],
-   "duracao": 4470.50048828125
+   "duracao": 288.13336181640625
   }
  }
 }

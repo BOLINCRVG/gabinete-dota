@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-03T22:14:40",
+ "gerado_em": "2026-12-04T12:07:30",
  "season": 2026,
  "nota_geral": 7.22,
  "min_n": 60,
@@ -44,10 +44,10 @@
    "liga": "The Games of the Future 2026",
    "tier": "",
    "n": 72,
-   "nota": 5.05,
-   "logloss": 0.6916,
+   "nota": 5.08,
+   "logloss": 0.6906,
    "acuracia": 0.611,
-   "ece": 0.168
+   "ece": 0.183
   },
   {
    "liga": "Ultras Dota Pro League  2025-26",
@@ -71,9 +71,18 @@
    "liga": "1win Essence III",
    "tier": "",
    "n": 120,
+   "nota": 5.85,
+   "logloss": 0.6662,
+   "acuracia": 0.617,
+   "ece": 0.071
+  },
+  {
+   "liga": "The International 2026",
+   "tier": "",
+   "n": 147,
    "nota": 5.87,
    "logloss": 0.6654,
-   "acuracia": 0.617,
+   "acuracia": 0.578,
    "ece": 0.07
   },
   {
@@ -84,15 +93,6 @@
    "logloss": 0.6637,
    "acuracia": 0.594,
    "ece": 0.081
-  },
-  {
-   "liga": "The International 2026",
-   "tier": "",
-   "n": 147,
-   "nota": 5.92,
-   "logloss": 0.6639,
-   "acuracia": 0.578,
-   "ece": 0.069
   },
   {
    "liga": "1win Streamers League #3",
@@ -152,10 +152,10 @@
    "liga": "EPL Masters 2026",
    "tier": "",
    "n": 510,
-   "nota": 6.56,
-   "logloss": 0.6435,
+   "nota": 6.53,
+   "logloss": 0.6443,
    "acuracia": 0.633,
-   "ece": 0.046
+   "ece": 0.047
   },
   {
    "liga": "1win Essence I",
@@ -224,10 +224,10 @@
    "liga": "Asgard Championship",
    "tier": "",
    "n": 223,
-   "nota": 7.67,
-   "logloss": 0.6081,
+   "nota": 7.69,
+   "logloss": 0.6077,
    "acuracia": 0.655,
-   "ece": 0.054
+   "ece": 0.053
   },
   {
    "liga": "PARI UNIVERSE by FISSURE",
@@ -251,10 +251,10 @@
    "liga": "DreamLeague Division 2 Series 5",
    "tier": "",
    "n": 175,
-   "nota": 8.41,
-   "logloss": 0.5847,
+   "nota": 8.42,
+   "logloss": 0.5844,
    "acuracia": 0.68,
-   "ece": 0.045
+   "ece": 0.056
   },
   {
    "liga": "Esports World Cup 2026",
@@ -305,10 +305,10 @@
    "liga": "DreamLeague Season 29 Qualifiers",
    "tier": "",
    "n": 253,
-   "nota": 9.36,
-   "logloss": 0.5543,
+   "nota": 9.38,
+   "logloss": 0.5538,
    "acuracia": 0.708,
-   "ece": 0.037
+   "ece": 0.034
   },
   {
    "liga": "European Pro League  2026-2027 Season",
@@ -323,10 +323,10 @@
    "liga": "DreamLeague Season 30 Qualifiers",
    "tier": "",
    "n": 226,
-   "nota": 9.74,
-   "logloss": 0.5423,
+   "nota": 9.72,
+   "logloss": 0.5429,
    "acuracia": 0.712,
-   "ece": 0.057
+   "ece": 0.052
   },
   {
    "liga": "DreamLeague Season 28 Qualifiers",

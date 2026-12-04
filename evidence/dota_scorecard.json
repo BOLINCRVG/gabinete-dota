@@ -1,23 +1,23 @@
 {
  "season": 2026,
  "geral": {
-  "n": 12527,
+  "n": 12528,
   "nota": 7.22,
-  "logloss": 0.6224,
+  "logloss": 0.6225,
   "acuracia": 0.641,
   "ece": 0.026
  },
  "conhecidos": {
-  "n": 7793,
+  "n": 7794,
   "nota": 6.06,
   "logloss": 0.6594,
   "acuracia": 0.604,
-  "ece": 0.04
+  "ece": 0.041
  },
  "pouco_conhecidos": {
   "n": 4734,
-  "nota": 9.14,
-  "logloss": 0.5615,
+  "nota": 9.13,
+  "logloss": 0.5616,
   "acuracia": 0.701,
   "ece": 0.047
  },
@@ -56,10 +56,10 @@
   },
   {
    "n": 72,
-   "nota": 5.05,
-   "logloss": 0.6916,
+   "nota": 5.08,
+   "logloss": 0.6906,
    "acuracia": 0.611,
-   "ece": 0.168,
+   "ece": 0.183,
    "torneio": "The Games of the Future 2026"
   },
   {
@@ -80,11 +80,19 @@
   },
   {
    "n": 120,
+   "nota": 5.85,
+   "logloss": 0.6662,
+   "acuracia": 0.617,
+   "ece": 0.071,
+   "torneio": "1win Essence III"
+  },
+  {
+   "n": 147,
    "nota": 5.87,
    "logloss": 0.6654,
-   "acuracia": 0.617,
+   "acuracia": 0.578,
    "ece": 0.07,
-   "torneio": "1win Essence III"
+   "torneio": "The International 2026"
   },
   {
    "n": 165,
@@ -93,14 +101,6 @@
    "acuracia": 0.594,
    "ece": 0.081,
    "torneio": "Premier Series"
-  },
-  {
-   "n": 147,
-   "nota": 5.92,
-   "logloss": 0.6639,
-   "acuracia": 0.578,
-   "ece": 0.069,
-   "torneio": "The International 2026"
   },
   {
    "n": 60,
@@ -152,10 +152,10 @@
   },
   {
    "n": 510,
-   "nota": 6.56,
-   "logloss": 0.6435,
+   "nota": 6.53,
+   "logloss": 0.6443,
    "acuracia": 0.633,
-   "ece": 0.046,
+   "ece": 0.047,
    "torneio": "EPL Masters 2026"
   },
   {
@@ -216,10 +216,10 @@
   },
   {
    "n": 223,
-   "nota": 7.67,
-   "logloss": 0.6081,
+   "nota": 7.69,
+   "logloss": 0.6077,
    "acuracia": 0.655,
-   "ece": 0.054,
+   "ece": 0.053,
    "torneio": "Asgard Championship"
   },
   {
@@ -240,10 +240,10 @@
   },
   {
    "n": 175,
-   "nota": 8.41,
-   "logloss": 0.5847,
+   "nota": 8.42,
+   "logloss": 0.5844,
    "acuracia": 0.68,
-   "ece": 0.045,
+   "ece": 0.056,
    "torneio": "DreamLeague Division 2 Series 5"
   },
   {
@@ -288,10 +288,10 @@
   },
   {
    "n": 253,
-   "nota": 9.36,
-   "logloss": 0.5543,
+   "nota": 9.38,
+   "logloss": 0.5538,
    "acuracia": 0.708,
-   "ece": 0.037,
+   "ece": 0.034,
    "torneio": "DreamLeague Season 29 Qualifiers"
   },
   {
@@ -304,10 +304,10 @@
   },
   {
    "n": 226,
-   "nota": 9.74,
-   "logloss": 0.5423,
+   "nota": 9.72,
+   "logloss": 0.5429,
    "acuracia": 0.712,
-   "ece": 0.057,
+   "ece": 0.052,
    "torneio": "DreamLeague Season 30 Qualifiers"
   },
   {

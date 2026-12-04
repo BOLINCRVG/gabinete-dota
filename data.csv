@@ -1,4 +1,8 @@
 match_id,date,year,league,team_id,teamname,opp_team_id,opp_teamname,side,duration,result,teamkills,oppkills,towers,opp_towers,roshans,opp_roshans,barracks,opp_barracks,league_id,start_time,has_objectives,objective_events,data_quality,quality_flags,source_mode,first_blood,first_tower,first_roshan,firsts_pass
+9117214905,2026-12-03T21:04:01.000Z,2026,Esportsprocircuit,10150267,Hokori,10340603,Old Blood,dire,3082,1,59,54,11,7,1,2,6,0,20212.0,1796331841.0,True,35.0,ok,,opendota_api,1.0,0.0,0.0,1.0
+9117214905,2026-12-03T21:04:01.000Z,2026,Esportsprocircuit,10340603,Old Blood,10150267,Hokori,radiant,3082,0,54,59,7,11,2,1,0,6,20212.0,1796331841.0,True,35.0,ok,,opendota_api,0.0,1.0,1.0,1.0
+9117197032,2026-12-03T20:51:23.000Z,2026,DreamLeague Season 30,10282069,CyberHero,5017210,Team Resilience,dire,3529,1,36,31,11,6,0,3,6,0,20635.0,1796331083.0,True,35.0,ok,,opendota_api,1.0,1.0,0.0,1.0
+9117197032,2026-12-03T20:51:23.000Z,2026,DreamLeague Season 30,5017210,Team Resilience,10282069,CyberHero,radiant,3529,0,31,36,6,11,3,0,0,6,20635.0,1796331083.0,True,35.0,ok,,opendota_api,0.0,0.0,1.0,1.0
 9117167485,2026-12-03T20:40:21.000Z,2026,DreamLeague Season 30,10291652,LEGION,9640842,Team Tidebound,dire,2870,1,33,28,0,0,0,0,0,0,20635.0,1796330421.0,False,0.0,partial,missing_objectives,opendota_api,,,,1.0
 9117167485,2026-12-03T20:40:21.000Z,2026,DreamLeague Season 30,9640842,Team Tidebound,10291652,LEGION,radiant,2870,0,28,33,0,0,0,0,0,0,20635.0,1796330421.0,False,0.0,partial,missing_objectives,opendota_api,,,,1.0
 9117123856,2026-12-03T20:17:01.000Z,2026,DreamLeague Season 30,10331884,Froglings,2576071,Yellow Submarine,dire,3663,0,42,40,0,0,0,0,0,0,20635.0,1796329021.0,False,0.0,partial,missing_objectives,opendota_api,,,,1.0
@@ -7,12 +11,16 @@ match_id,date,year,league,team_id,teamname,opp_team_id,opp_teamname,side,duratio
 9117066074,2026-12-03T19:48:00.000Z,2026,DreamLeague Season 30,9823272,Team Yandex,10020555,PlayTime,dire,2304,1,47,27,11,1,1,0,6,0,20635.0,1796327280.0,True,30.0,ok,,opendota_api,0.0,1.0,1.0,1.0
 9117047141,2026-12-03T19:39:00.000Z,2026,DreamLeague Season 30,10291652,LEGION,9640842,Team Tidebound,dire,1882,0,16,43,2,9,0,1,0,6,20635.0,1796326740.0,True,21.0,ok,,opendota_api,0.0,0.0,0.0,1.0
 9117047141,2026-12-03T19:39:00.000Z,2026,DreamLeague Season 30,9640842,Team Tidebound,10291652,LEGION,radiant,1882,1,43,16,9,2,1,0,6,0,20635.0,1796326740.0,True,21.0,ok,,opendota_api,1.0,1.0,1.0,1.0
+9117047548,2026-12-03T19:35:31.000Z,2026,Esportsprocircuit,10150267,Hokori,10340603,Old Blood,dire,2804,1,56,38,11,6,1,1,6,0,20212.0,1796326531.0,True,36.0,ok,,opendota_api,1.0,1.0,0.0,1.0
+9117047548,2026-12-03T19:35:31.000Z,2026,Esportsprocircuit,10340603,Old Blood,10150267,Hokori,radiant,2804,0,38,56,6,11,1,1,0,6,20212.0,1796326531.0,True,36.0,ok,,opendota_api,0.0,0.0,1.0,1.0
 9117009536,2026-12-03T19:30:01.000Z,2026,DreamLeague Season 30,10282069,CyberHero,5017210,Team Resilience,dire,2799,0,23,30,4,11,1,1,0,6,20635.0,1796326201.0,True,30.0,ok,,opendota_api,0.0,1.0,1.0,1.0
 9117009536,2026-12-03T19:30:01.000Z,2026,DreamLeague Season 30,5017210,Team Resilience,10282069,CyberHero,radiant,2799,1,30,23,11,4,1,1,6,0,20635.0,1796326201.0,True,30.0,ok,,opendota_api,1.0,0.0,0.0,1.0
 9116948542,2026-12-03T18:48:19.000Z,2026,DreamLeague Season 30,10331884,Froglings,2576071,Yellow Submarine,radiant,2642,0,21,41,4,11,0,2,0,6,20635.0,1796323699.0,True,29.0,ok,,opendota_api,1.0,1.0,0.0,1.0
 9116948542,2026-12-03T18:48:19.000Z,2026,DreamLeague Season 30,2576071,Yellow Submarine,10331884,Froglings,dire,2642,1,41,21,11,4,2,0,6,0,20635.0,1796323699.0,True,29.0,ok,,opendota_api,0.0,0.0,1.0,1.0
 9116908874,2026-12-03T18:33:56.000Z,2026,DreamLeague Season 30,10020555,PlayTime,9823272,Team Yandex,dire,2162,0,26,37,3,11,0,2,0,6,20635.0,1796322836.0,True,32.0,ok,,opendota_api,0.0,1.0,0.0,1.0
 9116908874,2026-12-03T18:33:56.000Z,2026,DreamLeague Season 30,9823272,Team Yandex,10020555,PlayTime,radiant,2162,1,37,26,11,3,2,0,6,0,20635.0,1796322836.0,True,32.0,ok,,opendota_api,1.0,0.0,1.0,1.0
+9116892151,2026-12-03T18:22:25.000Z,2026,Esportsprocircuit,10150267,Hokori,10340603,Old Blood,dire,2518,0,33,42,4,9,1,1,0,4,20212.0,1796322145.0,True,28.0,ok,,opendota_api,1.0,1.0,1.0,1.0
+9116892151,2026-12-03T18:22:25.000Z,2026,Esportsprocircuit,10340603,Old Blood,10150267,Hokori,radiant,2518,1,42,33,9,4,1,1,4,0,20212.0,1796322145.0,True,28.0,ok,,opendota_api,0.0,0.0,0.0,1.0
 9116847403,2026-12-03T18:07:51.000Z,2026,DreamLeague Season 30,10282069,CyberHero,5017210,Team Resilience,dire,3070,1,39,33,10,7,1,2,2,0,20635.0,1796321271.0,True,29.0,ok,,opendota_api,1.0,0.0,0.0,1.0
 9116847403,2026-12-03T18:07:51.000Z,2026,DreamLeague Season 30,5017210,Team Resilience,10282069,CyberHero,radiant,3070,0,33,39,7,10,2,1,0,2,20635.0,1796321271.0,True,29.0,ok,,opendota_api,0.0,1.0,1.0,1.0
 9116823610,2026-12-03T17:55:03.000Z,2026,DreamLeague Season 30,10291652,LEGION,9640842,Team Tidebound,dire,4035,1,32,23,11,6,4,1,6,0,20635.0,1796320503.0,True,41.0,ok,,opendota_api,0.0,0.0,1.0,1.0
@@ -21,6 +29,8 @@ match_id,date,year,league,team_id,teamname,opp_team_id,opp_teamname,side,duratio
 9116672064,2026-12-03T16:49:04.000Z,2026,DreamLeague Season 30,2163,Team Liquid,15,LGD Gaming,dire,3738,1,31,33,7,7,1,4,2,1,20635.0,1796316544.0,True,35.0,ok,,opendota_api,1.0,0.0,0.0,1.0
 9116669328,2026-12-03T16:48:00.000Z,2026,DreamLeague Season 30,10182357,1win,36,Natus Vincere,dire,2208,0,21,46,3,9,0,2,0,6,20635.0,1796316480.0,True,27.0,ok,,opendota_api,0.0,0.0,0.0,1.0
 9116669328,2026-12-03T16:48:00.000Z,2026,DreamLeague Season 30,36,Natus Vincere,10182357,1win,radiant,2208,1,46,21,9,3,2,0,6,0,20635.0,1796316480.0,True,27.0,ok,,opendota_api,1.0,1.0,1.0,1.0
+9116653202,2026-12-03T16:36:12.000Z,2026,Esportsprocircuit,10322407,4ikibamboni,10212329,Team Synapse,dire,2995,1,54,26,8,5,1,2,4,0,20212.0,1796315772.0,True,32.0,ok,,opendota_api,0.0,1.0,0.0,1.0
+9116653202,2026-12-03T16:36:12.000Z,2026,Esportsprocircuit,10212329,Team Synapse,10322407,4ikibamboni,radiant,2995,0,26,54,5,8,2,1,0,4,20212.0,1796315772.0,True,32.0,ok,,opendota_api,1.0,0.0,1.0,1.0
 9116529506,2026-12-03T15:51:29.000Z,2026,DreamLeague Season 30,9467224,Aurora Gaming,10149530,HULIGANI,radiant,2813,1,41,24,11,2,3,0,6,0,20635.0,1796313089.0,True,33.0,ok,,opendota_api,0.0,1.0,1.0,1.0
 9116529506,2026-12-03T15:51:29.000Z,2026,DreamLeague Season 30,10149530,HULIGANI,9467224,Aurora Gaming,dire,2813,0,24,41,2,11,0,3,0,6,20635.0,1796313089.0,True,33.0,ok,,opendota_api,1.0,0.0,0.0,1.0
 9116517626,2026-12-03T15:45:00.000Z,2026,DreamLeague Season 30,9964962,GamerLegion,9928636,Team Lynx,dire,2435,1,34,16,9,3,2,0,6,0,20635.0,1796312700.0,True,28.0,ok,,opendota_api,1.0,1.0,1.0,1.0
@@ -29,6 +39,8 @@ match_id,date,year,league,team_id,teamname,opp_team_id,opp_teamname,side,duratio
 9116500587,2026-12-03T15:38:04.000Z,2026,DreamLeague Season 30,2163,Team Liquid,15,LGD Gaming,dire,2216,1,37,11,8,2,1,0,4,0,20635.0,1796312284.0,True,20.0,ok,,opendota_api,1.0,0.0,1.0,1.0
 9116474734,2026-12-03T15:37:01.000Z,2026,DreamLeague Season 30,10182357,1win,36,Natus Vincere,radiant,2407,1,43,26,8,3,2,0,4,0,20635.0,1796312221.0,True,30.0,ok,,opendota_api,1.0,0.0,1.0,1.0
 9116474734,2026-12-03T15:37:01.000Z,2026,DreamLeague Season 30,36,Natus Vincere,10182357,1win,dire,2407,0,26,43,3,8,0,2,0,4,20635.0,1796312221.0,True,30.0,ok,,opendota_api,0.0,1.0,0.0,1.0
+9116429832,2026-12-03T15:10:04.000Z,2026,Esportsprocircuit,10322407,4ikibamboni,10212329,Team Synapse,radiant,2542,1,53,30,10,3,1,0,4,0,20212.0,1796310604.0,True,23.0,ok,,opendota_api,1.0,0.0,1.0,1.0
+9116429832,2026-12-03T15:10:04.000Z,2026,Esportsprocircuit,10212329,Team Synapse,10322407,4ikibamboni,dire,2542,0,30,53,3,10,0,1,0,4,20212.0,1796310604.0,True,23.0,ok,,opendota_api,0.0,1.0,0.0,1.0
 9116321057,2026-12-03T14:26:43.000Z,2026,DreamLeague Season 30,9467224,Aurora Gaming,10149530,HULIGANI,dire,3098,1,24,16,11,3,3,0,6,0,20635.0,1796308003.0,True,32.0,ok,,opendota_api,0.0,1.0,1.0,1.0
 9116321057,2026-12-03T14:26:43.000Z,2026,DreamLeague Season 30,10149530,HULIGANI,9467224,Aurora Gaming,radiant,3098,0,16,24,3,11,0,3,0,6,20635.0,1796308003.0,True,32.0,ok,,opendota_api,1.0,0.0,0.0,1.0
 9116321226,2026-12-03T14:25:02.000Z,2026,DreamLeague Season 30,10182357,1win,36,Natus Vincere,radiant,2440,0,15,35,3,6,0,2,0,2,20635.0,1796307902.0,True,19.0,ok,,opendota_api,0.0,0.0,0.0,1.0
@@ -37,6 +49,8 @@ match_id,date,year,league,team_id,teamname,opp_team_id,opp_teamname,side,duratio
 9116319521,2026-12-03T14:25:00.000Z,2026,DreamLeague Season 30,9928636,Team Lynx,9964962,GamerLegion,dire,2846,0,19,30,3,11,0,2,0,6,20635.0,1796307900.0,True,31.0,ok,,opendota_api,0.0,0.0,0.0,1.0
 9116267992,2026-12-03T14:03:00.000Z,2026,DreamLeague Season 30,10331139,DO KONCA,2586976,OG,dire,3467,0,28,37,3,11,0,4,0,6,20635.0,1796306580.0,True,35.0,ok,,opendota_api,1.0,0.0,0.0,1.0
 9116267992,2026-12-03T14:03:00.000Z,2026,DreamLeague Season 30,2586976,OG,10331139,DO KONCA,radiant,3467,1,37,28,11,3,4,0,6,0,20635.0,1796306580.0,True,35.0,ok,,opendota_api,0.0,1.0,1.0,1.0
+9116144842,2026-12-03T13:07:54.000Z,2026,Esportsprocircuit,10212329,Team Synapse,10341062,V,radiant,2400,0,21,37,5,11,0,2,0,6,20212.0,1796303274.0,True,29.0,ok,,opendota_api,0.0,1.0,0.0,1.0
+9116144842,2026-12-03T13:07:54.000Z,2026,Esportsprocircuit,10341062,V,10212329,Team Synapse,dire,2400,1,37,21,11,5,2,0,6,0,20212.0,1796303274.0,True,29.0,ok,,opendota_api,1.0,0.0,1.0,1.0
 9116142340,2026-12-03T13:05:25.000Z,2026,护鼠宝,0,Dire,0,Radiant,dire,2949,0,37,46,5,11,1,0,0,6,18631.0,1796303125.0,True,34.0,partial,"missing_team_id,placeholder_radiant_name,placeholder_dire_name",opendota_api,1.0,0.0,1.0,1.0
 9116142340,2026-12-03T13:05:25.000Z,2026,护鼠宝,0,Radiant,0,Dire,radiant,2949,1,46,37,11,5,0,1,6,0,18631.0,1796303125.0,True,34.0,partial,"missing_team_id,placeholder_radiant_name,placeholder_dire_name",opendota_api,0.0,1.0,0.0,1.0
 9116105377,2026-12-03T12:54:00.000Z,2026,DreamLeague Season 30,10331139,DO KONCA,2586976,OG,dire,2306,0,23,33,3,9,0,1,0,5,20635.0,1796302440.0,True,24.0,ok,,opendota_api,0.0,1.0,0.0,1.0
