@@ -38,7 +38,10 @@ SAIDA = RAIZ / "nota_jogadores_dota.json"
 K_TIME, KJ = 24, 32            # escolhidos no ajuste (iguais aos do CS)
 # Escolhidos no AJUSTE por cima de um modelo JA CALIBRADO (a estrutura de producao:
 # o ML do app ja sai calibrado); prova cega 27/10/2026: 0,6345 -> 0,6218 (+0,0127).
-W_JOGADOR, TEMPERATURA = 0.5, 1.1
+# 04/12/2026 (aprovado por ele): 0,5/1,1 -> 0,4/1,05. No PRECO DO APP honesto (_medicoes/afinar_temp_nota_dota.py,
+# escolha jan-jun, teste jul-dez): logloss igual (-0,0002 n.s.), mas o favorito com justa 1,50-1,72 prometia 62% e
+# entregava 59%; agora 62/62 -- retorno na justa das series < 1,72: -3,1% -> -0,2%.
+W_JOGADOR, TEMPERATURA = 0.4, 1.05
 TUNE = (pd.Timestamp("2026-02-15", tz="UTC"), pd.Timestamp("2026-05-01", tz="UTC"))
 BLIND = (pd.Timestamp("2026-05-01", tz="UTC"), pd.Timestamp("2026-08-16", tz="UTC"))
 

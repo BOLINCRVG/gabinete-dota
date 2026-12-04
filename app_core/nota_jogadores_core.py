@@ -47,7 +47,7 @@ def p_com_jogadores(time_a: str, time_b: str, p_modelo: float, dados: Optional[d
     if not a or not b:
         return None
     par = d.get("parametros") or {}
-    w, c = float(par.get("w_jogador", 0.5)), float(par.get("temperatura", 1.1))
+    w, c = float(par.get("w_jogador", 0.4)), float(par.get("temperatura", 1.05))   # 04/12/2026
     p_j = 1.0 / (1.0 + 10 ** (-(float(a["forca"]) - float(b["forca"])) / 400.0))
     z = c * ((1 - w) * _lg(p_modelo) + w * _lg(p_j))
     return {"p_jogador": p_j, "p_final": 1.0 / (1.0 + math.exp(-z)), "w": w, "c": c,
