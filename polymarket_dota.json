@@ -1,15 +1,15 @@
 {
- "coletado_em": "2026-12-05T22:52:17+00:00",
+ "coletado_em": "2026-12-05T23:27:53+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=102366",
  "partidas": [
   {
    "time_a": "Team Synapse",
    "time_b": "Hokori",
-   "p_a": 0.735,
-   "p_b": 0.265,
+   "p_a": 0.775,
+   "p_b": 0.225,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.15,
-   "liquidez": 405.6218,
+   "spread": 0.13,
+   "liquidez": 408.6544,
    "volume": 28.931073,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Decider",
@@ -24,10 +24,10 @@
       "Team Synapse",
       "Hokori"
      ],
-     "p1": 0.705,
+     "p1": 0.71,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.45,
-     "liquidez": 101.9987
+     "spread": 0.46,
+     "liquidez": 99.8895
     },
     {
      "tipo": "child_moneyline",
@@ -37,10 +37,10 @@
       "Team Synapse",
       "Hokori"
      ],
-     "p1": 0.705,
+     "p1": 0.71,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.45,
-     "liquidez": 101.9996
+     "spread": 0.46,
+     "liquidez": 95.9793
     },
     {
      "tipo": "totals",
@@ -50,21 +50,21 @@
       "Over",
       "Under"
      ],
-     "p1": 0.5,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.98,
-     "liquidez": 2.4
+     "p1": 0.505,
+     "fonte_preco": "ultimo_preco",
+     "spread": null,
+     "liquidez": 1.2
     }
    ]
   },
   {
    "time_a": "4ikibamboni",
    "time_b": "old blood",
-   "p_a": 0.615,
-   "p_b": 0.385,
+   "p_a": 0.62,
+   "p_b": 0.38,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.15,
-   "liquidez": 613.4583,
+   "spread": 0.14,
+   "liquidez": 719.9383,
    "volume": null,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Decider",
@@ -82,7 +82,7 @@
      "p1": 0.54,
      "fonte_preco": "meio_do_livro",
      "spread": 0.46,
-     "liquidez": 93.1195
+     "liquidez": 92.7578
     },
     {
      "tipo": "child_moneyline",
@@ -95,7 +95,7 @@
      "p1": 0.54,
      "fonte_preco": "meio_do_livro",
      "spread": 0.46,
-     "liquidez": 98.4735
+     "liquidez": 98.7898
     },
     {
      "tipo": "totals",
@@ -119,7 +119,7 @@
    "p_b": 0.605,
    "fonte_preco": "meio_do_livro",
    "spread": 0.15,
-   "liquidez": 412.473,
+   "liquidez": 412.273,
    "volume": 183.225807,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Decider",
@@ -137,7 +137,7 @@
      "p1": 0.345,
      "fonte_preco": "meio_do_livro",
      "spread": 0.45,
-     "liquidez": 113.7681
+     "liquidez": 111.1282
     },
     {
      "tipo": "child_moneyline",
@@ -150,7 +150,7 @@
      "p1": 0.345,
      "fonte_preco": "meio_do_livro",
      "spread": 0.45,
-     "liquidez": 107.1383
+     "liquidez": 109.1894
     },
     {
      "tipo": "totals",
