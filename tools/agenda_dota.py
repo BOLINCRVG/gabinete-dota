@@ -79,7 +79,9 @@ def _ler_cartoes(html_txt: str) -> list:
         bo = _BO.search(b)
         tn = _TORNEIO_N.search(b)
         ini = datetime.fromtimestamp(int(ts.group(1)), tz=timezone.utc)
-        pl = [re.findall(r"<div>(\d+)</div>", o) for o in ops[:2]]
+        # 05/12/2026: desde ~30/11 o placar vem em <div class="match-ticker-card__opponent-score">2</div>; o leitor so
+        # conhecia <div>2</div> e 109 de 163 series terminadas ficaram SEM placar (e a conferencia as tratava como W.O.)
+        pl = [re.findall(r'opponent-score">(\d+)</div>', o) or re.findall(r"<div>(\d+)</div>", o) for o in ops[:2]]
         out.append({"time_a": a, "time_b": c, "inicio_utc": ini.strftime("%Y-%m-%d %H:%M:%S+00"),
                     "bo": int(bo.group(1)) if bo else None,
                     "torneio": _html.unescape(tn.group(2)).strip() if tn else "",
@@ -160,10 +162,15 @@ def main() -> int:
         velhos = json.loads(ARQ_TERM.read_text(encoding="utf-8")).get("series") or []
     except (OSError, ValueError):
         velhos = []
-    novos = [j for j in ler(txt) if j.get("terminado")]
+    # 05/12/2026: "leitor": 2 = lido pelo leitor que entende o placar novo; um placar ja lido nunca vira vazio
+    novos = [{**j, "leitor": 2} for j in ler(txt) if j.get("terminado")]
     chave = lambda j: (j["time_a"], j["time_b"], j["inicio_utc"])  # noqa: E731
     juntos = {chave(j): j for j in velhos}
-    juntos.update({chave(j): j for j in novos})
+    for j in novos:
+        antigo = juntos.get(chave(j))
+        if antigo and antigo.get("placar") and not j.get("placar"):
+            j = {**j, "placar": antigo["placar"]}
+        juntos[chave(j)] = j
     limite = (agora - timedelta(days=21)).strftime("%Y-%m-%d")
     series = sorted([j for j in juntos.values() if j["inicio_utc"][:10] >= limite], key=lambda j: j["inicio_utc"])
     ARQ_TERM.write_text(json.dumps({"atualizado_em": agora.isoformat(timespec="seconds"),

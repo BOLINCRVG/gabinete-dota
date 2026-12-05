@@ -43,8 +43,12 @@ def conferir(series: list, base: pd.DataFrame, resolver) -> list:
         if not any(par == {a, b} and ini - pd.Timedelta(days=1) <= dt <= ini + pd.Timedelta(days=2) for dt, par in jogos):
             # 25/11/2026: as unicas series "faltando" eram justamente as SEM placar na Liquipedia (terminadas sem
             # resultado): nao houve jogo para coletar -- W.O. ou adiada. O motivo diz isso, nao culpa a coleta.
-            faltam.append({**item, "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)" if item["placar"]
-                           else "a Liquipedia não tem placar desta série (provável W.O. ou adiada) — sem jogo para coletar"})
+            # 05/12/2026: "sem placar" so conta como W.O. se a serie foi lida pelo leitor consertado (leitor 2) --
+            # entre 30/11 e 05/12 o leitor perdia o placar de jogos REAIS
+            sem_placar_de_verdade = not item["placar"] and s.get("leitor") == 2
+            faltam.append({**item, "motivo": "a Liquipedia não tem placar desta série (provável W.O. ou adiada) — sem "
+                           "jogo para coletar" if sem_placar_de_verdade else
+                           "não está na base (a coleta da OpenDota ainda não trouxe)"})
     return faltam
 
 

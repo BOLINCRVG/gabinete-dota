@@ -65,3 +65,17 @@ class TestAgendaDota(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestPlacarNovo(unittest.TestCase):
+    """05/12/2026: placar em <div class="match-ticker-card__opponent-score">."""
+
+    def test_le_placar_no_formato_novo(self):
+        import agenda_dota as AD
+        op = ('<div class="match-ticker-card&#95;&#95;opponent{w}"><div class="block-team"><span class="name"><a href="/dota2/{t}" '
+              'title="{t}">{t}</a></span></div><div class="match-ticker-card&#95;&#95;opponent-score">{s}</div></div>')
+        html = ('<div class="match-ticker-card" data-x="1"><span data-timestamp="1764849600" data-finished="finished"></span>'
+                '<div>Round 4 - Bo3</div><div class="match-ticker-card&#95;&#95;opponents">'
+                + op.format(w=" winner", t="Team Liquid", s=2) + op.format(w="", t="LEGION", s=0) + '</div></div>')
+        L = AD._ler_cartoes(html)
+        self.assertEqual(L[0]["placar"], "2-0")

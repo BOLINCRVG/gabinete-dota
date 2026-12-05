@@ -29,9 +29,16 @@ class TestCompletudeDota(unittest.TestCase):
         self.assertIn("Time Novo", f[1]["motivo"])
 
     def test_sem_placar_e_wo_ou_adiada(self):
-        series = [{"time_a": "Aurora Gaming", "time_b": "LGD Gaming", "inicio_utc": "2026-11-23 16:50:00+00", "placar": ""}]
+        series = [{"time_a": "Aurora Gaming", "time_b": "LGD Gaming", "inicio_utc": "2026-11-23 16:50:00+00", "placar": "",
+                   "leitor": 2}]
         f = CD.conferir(series, BASE, lambda n: RES(n) or "")
         self.assertIn("W.O. ou adiada", f[0]["motivo"])
+
+    def test_sem_placar_do_leitor_antigo_nao_vira_wo(self):
+        # 05/12/2026: entre 30/11 e 05/12 o leitor perdia o placar de jogo REAL
+        series = [{"time_a": "Aurora Gaming", "time_b": "LGD Gaming", "inicio_utc": "2026-11-23 16:50:00+00", "placar": ""}]
+        f = CD.conferir(series, BASE, lambda n: RES(n) or "")
+        self.assertIn("ainda não trouxe", f[0]["motivo"])
 
 
 if __name__ == "__main__":
