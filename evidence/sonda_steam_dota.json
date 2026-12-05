@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-04T19:26:30+00:00",
+ "quando": "2026-12-05T03:47:53+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9117214905,
-  "data": "2026-12-03T21:04:01.000Z"
+  "match_id": 9119307492,
+  "data": "2026-12-04T18:26:56.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -29,18 +29,18 @@
   "20275": {
    "status": 200,
    "partidas": 42,
-   "mais_novas_que_a_base": 15,
+   "mais_novas_que_a_base": 0,
    "resultado": 1
   },
   "20635": {
    "status": 200,
-   "partidas": 53,
-   "mais_novas_que_a_base": 22,
+   "partidas": 60,
+   "mais_novas_que_a_base": 7,
    "resultado": 1
   },
-  "20212": {
+  "18631": {
    "status": 200,
-   "partidas": 48,
+   "partidas": 25,
    "mais_novas_que_a_base": 0,
    "resultado": 1
   }
@@ -68,8 +68,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 19,
-  "com_scoreboard": 14,
+  "jogos": 12,
+  "com_scoreboard": 11,
   "estrutura_jogo": {
    "players": [
     {
@@ -138,39 +138,47 @@
     }
    }
   },
-  "lidos_pelo_app": 10,
+  "lidos_pelo_app": 7,
   "exemplo_lido": {
-   "radiant": "Architect ",
-   "dire": "DOTADATING ",
+   "radiant": "This Cowboy Wasn't Made For Modern Love",
+   "dire": "Costco Hotdog",
    "picks": [
     [
-     "7",
-     "32",
+     "48",
      "55",
-     "37",
-     "136"
+     "107",
+     "123",
+     "79"
     ],
     [
-     "70",
+     "63",
+     "120",
      "77",
-     "137",
-     "105",
-     "121"
+     "112",
+     "20"
     ]
    ],
    "bans": [
     [
-     "119",
-     "12",
-     "79"
+     "34",
+     "102",
+     "16",
+     "110",
+     "54",
+     "93",
+     "41"
     ],
     [
-     "3",
-     "71",
-     "102"
+     "74",
+     "135",
+     "78",
+     "36",
+     "98",
+     "129",
+     "69"
     ]
    ],
-   "duracao": 931.1000366210938
+   "duracao": 1971.5001220703125
   }
  }
 }
