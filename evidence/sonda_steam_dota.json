@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-05T03:47:53+00:00",
+ "quando": "2026-12-05T18:57:00+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9119307492,
-  "data": "2026-12-04T18:26:56.000Z"
+  "match_id": 9119576104,
+  "data": "2026-12-04T20:23:02.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -28,14 +28,14 @@
  "GetMatchHistory_por_liga": {
   "20275": {
    "status": 200,
-   "partidas": 42,
-   "mais_novas_que_a_base": 0,
+   "partidas": 44,
+   "mais_novas_que_a_base": 13,
    "resultado": 1
   },
   "20635": {
    "status": 200,
-   "partidas": 60,
-   "mais_novas_que_a_base": 7,
+   "partidas": 55,
+   "mais_novas_que_a_base": 20,
    "resultado": 1
   },
   "18631": {
@@ -68,8 +68,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 12,
-  "com_scoreboard": 11,
+  "jogos": 21,
+  "com_scoreboard": 18,
   "estrutura_jogo": {
    "players": [
     {
@@ -78,18 +78,6 @@
      "team": "int"
     }
    ],
-   "radiant_team": {
-    "team_name": "str",
-    "team_id": "int",
-    "team_logo": "int",
-    "complete": "bool"
-   },
-   "dire_team": {
-    "team_name": "str",
-    "team_id": "int",
-    "team_logo": "int",
-    "complete": "bool"
-   },
    "lobby_id": "int",
    "match_id": "int",
    "spectators": "int",
@@ -100,7 +88,7 @@
    "dire_series_wins": "int",
    "series_type": "int",
    "scoreboard": {
-    "duration": "float",
+    "duration": "int",
     "roshan_respawn_timer": "int",
     "radiant": {
      "score": "int",
@@ -138,47 +126,47 @@
     }
    }
   },
-  "lidos_pelo_app": 7,
+  "lidos_pelo_app": 9,
   "exemplo_lido": {
-   "radiant": "This Cowboy Wasn't Made For Modern Love",
-   "dire": "Costco Hotdog",
+   "radiant": "",
+   "dire": "",
    "picks": [
     [
-     "48",
-     "55",
-     "107",
-     "123",
-     "79"
+     "136",
+     "102",
+     "87",
+     "86",
+     "7"
     ],
     [
-     "63",
-     "120",
-     "77",
-     "112",
-     "20"
+     "121",
+     "78",
+     "26",
+     "145",
+     "31"
     ]
    ],
    "bans": [
     [
-     "34",
-     "102",
-     "16",
-     "110",
-     "54",
-     "93",
-     "41"
+     "65",
+     "50",
+     "47",
+     "39",
+     "69",
+     "12",
+     "1"
     ],
     [
      "74",
-     "135",
-     "78",
-     "36",
-     "98",
-     "129",
-     "69"
+     "79",
+     "21",
+     "32",
+     "71",
+     "38",
+     "126"
     ]
    ],
-   "duracao": 1971.5001220703125
+   "duracao": 0.0
   }
  }
 }
