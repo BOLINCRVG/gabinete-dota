@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-12-05T17:29:25+00:00",
+ "coletado_em": "2026-12-05T18:55:40+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=102366",
  "partidas": [
   {
@@ -9,7 +9,7 @@
    "p_b": 0.25,
    "fonte_preco": "meio_do_livro",
    "spread": 0.14,
-   "liquidez": 665.5347,
+   "liquidez": 473.3734,
    "volume": 23.931073,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Decider",
@@ -24,10 +24,10 @@
       "Team Synapse",
       "Hokori"
      ],
-     "p1": 0.645,
+     "p1": 0.705,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.33,
-     "liquidez": 112.2545
+     "spread": 0.45,
+     "liquidez": 86.4291
     },
     {
      "tipo": "child_moneyline",
@@ -37,10 +37,10 @@
       "Team Synapse",
       "Hokori"
      ],
-     "p1": 0.645,
+     "p1": 0.705,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.33,
-     "liquidez": 112.9063
+     "spread": 0.45,
+     "liquidez": 94.6821
     },
     {
      "tipo": "totals",
@@ -60,11 +60,11 @@
   {
    "time_a": "4ikibamboni",
    "time_b": "old blood",
-   "p_a": 0.61,
-   "p_b": 0.39,
+   "p_a": 0.585,
+   "p_b": 0.415,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.14,
-   "liquidez": 633.2085,
+   "spread": 0.17,
+   "liquidez": 751.0285,
    "volume": null,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Decider",
@@ -79,10 +79,10 @@
       "4ikibamboni",
       "old blood"
      ],
-     "p1": 0.535,
+     "p1": 0.54,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.45,
-     "liquidez": 111.9677
+     "spread": 0.46,
+     "liquidez": 87.3828
     },
     {
      "tipo": "child_moneyline",
@@ -92,10 +92,10 @@
       "4ikibamboni",
       "old blood"
      ],
-     "p1": 0.535,
+     "p1": 0.54,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.45,
-     "liquidez": 117.0487
+     "spread": 0.46,
+     "liquidez": 93.2192
     },
     {
      "tipo": "totals",
@@ -115,11 +115,11 @@
   {
    "time_a": "Amaru Gaming",
    "time_b": "Team Synapse",
-   "p_a": 0.41,
-   "p_b": 0.59,
+   "p_a": 0.42,
+   "p_b": 0.58,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.16,
-   "liquidez": 585.5954,
+   "spread": 0.18,
+   "liquidez": 576.4944,
    "volume": 183.225807,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Decider",
@@ -137,7 +137,7 @@
      "p1": 0.345,
      "fonte_preco": "meio_do_livro",
      "spread": 0.45,
-     "liquidez": 106.8824
+     "liquidez": 104.7728
     },
     {
      "tipo": "child_moneyline",
@@ -147,391 +147,15 @@
       "Amaru Gaming",
       "Team Synapse"
      ],
-     "p1": 0.415,
+     "p1": 0.345,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.29,
-     "liquidez": 110.6791
+     "spread": 0.45,
+     "liquidez": 108.0281
     },
     {
      "tipo": "totals",
      "mapa": 0,
      "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.5,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.98,
-     "liquidez": 2.4
-    }
-   ]
-  },
-  {
-   "time_a": "PARIVISION",
-   "time_b": "1win",
-   "p_a": 0.655,
-   "p_b": 0.345,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 82943.4383,
-   "volume": 57127.28156500001,
-   "bo": 3,
-   "torneio": "DreamLeague Group Stage",
-   "inicio_utc": "2026-12-05 18:00:00+00",
-   "evento": "dota2-pari-1win-2026-12-05",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "mapa": 1,
-     "linha": null,
-     "lados": [
-      "PARIVISION",
-      "1win"
-     ],
-     "p1": 0.605,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.01,
-     "liquidez": 27500.4311
-    },
-    {
-     "tipo": "child_moneyline",
-     "mapa": 2,
-     "linha": null,
-     "lados": [
-      "PARIVISION",
-      "1win"
-     ],
-     "p1": 0.615,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.01,
-     "liquidez": 23997.2348
-    },
-    {
-     "tipo": "totals",
-     "mapa": 0,
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.475,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.03,
-     "liquidez": 24233.9388
-    },
-    {
-     "tipo": "map_handicap",
-     "mapa": 0,
-     "linha": -1.5,
-     "lados": [
-      "PARIVISION",
-      "1win"
-     ],
-     "p1": 0.375,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.01,
-     "liquidez": 33822.356
-    },
-    {
-     "tipo": "kill_over_under_game",
-     "mapa": 1,
-     "linha": 55.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.48,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.88,
-     "liquidez": 14.3991
-    },
-    {
-     "tipo": "kill_over_under_game",
-     "mapa": 2,
-     "linha": 55.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.485,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.91,
-     "liquidez": 10.3997
-    }
-   ]
-  },
-  {
-   "time_a": "DO KONCA",
-   "time_b": "Inner Circle",
-   "p_a": 0.715,
-   "p_b": 0.285,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 40986.3295,
-   "volume": 709.042108,
-   "bo": 3,
-   "torneio": "DreamLeague Group Stage",
-   "inicio_utc": "2026-12-05 18:00:00+00",
-   "evento": "dota2-konca-ic-2026-12-05",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "mapa": 1,
-     "linha": null,
-     "lados": [
-      "DO KONCA",
-      "Inner Circle"
-     ],
-     "p1": 0.635,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.01,
-     "liquidez": 23338.5594
-    },
-    {
-     "tipo": "child_moneyline",
-     "mapa": 2,
-     "linha": null,
-     "lados": [
-      "DO KONCA",
-      "Inner Circle"
-     ],
-     "p1": 0.65,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.02,
-     "liquidez": 21150.7572
-    },
-    {
-     "tipo": "totals",
-     "mapa": 0,
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.45,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.02,
-     "liquidez": 22905.2896
-    },
-    {
-     "tipo": "map_handicap",
-     "mapa": 0,
-     "linha": -1.5,
-     "lados": [
-      "DO KONCA",
-      "Inner Circle"
-     ],
-     "p1": 0.445,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.01,
-     "liquidez": 31621.2652
-    },
-    {
-     "tipo": "kill_over_under_game",
-     "mapa": 2,
-     "linha": 55.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.5,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.06,
-     "liquidez": 277.1
-    },
-    {
-     "tipo": "kill_over_under_game",
-     "mapa": 1,
-     "linha": 55.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.505,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.05,
-     "liquidez": 378.3797
-    }
-   ]
-  },
-  {
-   "time_a": "Yellow Submarine",
-   "time_b": "CyberHero",
-   "p_a": 0.565,
-   "p_b": 0.435,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 82339.7623,
-   "volume": 14157.616188000002,
-   "bo": 3,
-   "torneio": "DreamLeague Group Stage",
-   "inicio_utc": "2026-12-05 18:00:00+00",
-   "evento": "dota2-yes-ch1-2026-12-05",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "mapa": 1,
-     "linha": null,
-     "lados": [
-      "Yellow Submarine",
-      "CyberHero"
-     ],
-     "p1": 0.53,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.02,
-     "liquidez": 23274.8674
-    },
-    {
-     "tipo": "child_moneyline",
-     "mapa": 2,
-     "linha": null,
-     "lados": [
-      "Yellow Submarine",
-      "CyberHero"
-     ],
-     "p1": 0.535,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.03,
-     "liquidez": 21292.7478
-    },
-    {
-     "tipo": "totals",
-     "mapa": 0,
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.48,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.04,
-     "liquidez": 22701.2448
-    },
-    {
-     "tipo": "map_handicap",
-     "mapa": 0,
-     "linha": -1.5,
-     "lados": [
-      "Yellow Submarine",
-      "CyberHero"
-     ],
-     "p1": 0.285,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.03,
-     "liquidez": 42201.9659
-    },
-    {
-     "tipo": "kill_over_under_game",
-     "mapa": 2,
-     "linha": 55.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.525,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.07,
-     "liquidez": 304.2597
-    },
-    {
-     "tipo": "kill_over_under_game",
-     "mapa": 1,
-     "linha": 55.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.525,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.07,
-     "liquidez": 304.2597
-    }
-   ]
-  },
-  {
-   "time_a": "GamerLegion",
-   "time_b": "Froglings",
-   "p_a": 0.62,
-   "p_b": 0.38,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.02,
-   "liquidez": 70825.4231,
-   "volume": 5130.625941999999,
-   "bo": 3,
-   "torneio": "DreamLeague Group Stage",
-   "inicio_utc": "2026-12-05 18:00:00+00",
-   "evento": "dota2-gl-frogli-2026-12-05",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "mapa": 1,
-     "linha": null,
-     "lados": [
-      "GamerLegion",
-      "Froglings"
-     ],
-     "p1": 0.545,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.01,
-     "liquidez": 39520.0899
-    },
-    {
-     "tipo": "child_moneyline",
-     "mapa": 2,
-     "linha": null,
-     "lados": [
-      "GamerLegion",
-      "Froglings"
-     ],
-     "p1": 0.545,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.01,
-     "liquidez": 14745.3369
-    },
-    {
-     "tipo": "totals",
-     "mapa": 0,
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.485,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.01,
-     "liquidez": 9123.119
-    },
-    {
-     "tipo": "map_handicap",
-     "mapa": 0,
-     "linha": -1.5,
-     "lados": [
-      "GamerLegion",
-      "Froglings"
-     ],
-     "p1": 0.315,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.01,
-     "liquidez": 15267.4962
-    },
-    {
-     "tipo": "kill_over_under_game",
-     "mapa": 1,
-     "linha": 55.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.5,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.98,
-     "liquidez": 2.4
-    },
-    {
-     "tipo": "kill_over_under_game",
-     "mapa": 2,
-     "linha": 55.5,
      "lados": [
       "Over",
       "Under"
