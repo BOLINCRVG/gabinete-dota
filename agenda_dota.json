@@ -1,26 +1,16 @@
 {
- "coletado_em": "2026-12-06T04:16:56+00:00",
+ "coletado_em": "2026-12-06T09:25:50+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "partidas": [
   {
-   "time_a": "Cloud Dawning",
-   "time_b": "Novus Gaming",
-   "inicio_utc": "2026-12-06 05:00:00+00",
-   "bo": 3,
-   "torneio": "ESL Challenger CN S4 OQ1",
-   "pagina": "ESL/Challenger China/4/Open Qualifier 1",
-   "terminado": false,
-   "placar": ""
-  },
-  {
-   "time_a": "Yakult Brothers.QuestionMark",
+   "time_a": "Novus Gaming",
    "time_b": "Resp Gaming",
-   "inicio_utc": "2026-12-06 05:00:00+00",
-   "bo": 3,
+   "inicio_utc": "2026-12-06 09:00:00+00",
+   "bo": 1,
    "torneio": "ESL Challenger CN S4 OQ1",
    "pagina": "ESL/Challenger China/4/Open Qualifier 1",
    "terminado": false,
-   "placar": ""
+   "placar": "0-0"
   },
   {
    "time_a": "Natus Vincere",
@@ -291,6 +281,26 @@
    "pagina": "Esports Pro Circuit/4",
    "terminado": false,
    "placar": ""
+  },
+  {
+   "time_a": "Cloud Dawning",
+   "time_b": "Novus Gaming",
+   "inicio_utc": "2026-12-06 05:00:00+00",
+   "bo": 3,
+   "torneio": "ESL Challenger CN S4 OQ1",
+   "pagina": "ESL/Challenger China/4/Open Qualifier 1",
+   "terminado": true,
+   "placar": "1-2"
+  },
+  {
+   "time_a": "Yakult Brothers.QuestionMark",
+   "time_b": "Resp Gaming",
+   "inicio_utc": "2026-12-06 05:00:00+00",
+   "bo": 3,
+   "torneio": "ESL Challenger CN S4 OQ1",
+   "pagina": "ESL/Challenger China/4/Open Qualifier 1",
+   "terminado": true,
+   "placar": "0-2"
   }
  ],
  "jogos_na_pagina": 100
