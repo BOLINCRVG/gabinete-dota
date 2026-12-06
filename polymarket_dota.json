@@ -1,15 +1,15 @@
 {
- "coletado_em": "2026-12-05T23:27:53+00:00",
+ "coletado_em": "2026-12-06T01:11:31+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=102366",
  "partidas": [
   {
    "time_a": "Team Synapse",
    "time_b": "Hokori",
-   "p_a": 0.775,
-   "p_b": 0.225,
+   "p_a": 0.8,
+   "p_b": 0.2,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.13,
-   "liquidez": 408.6544,
+   "spread": 0.2,
+   "liquidez": 345.2856,
    "volume": 28.931073,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Decider",
@@ -24,10 +24,10 @@
       "Team Synapse",
       "Hokori"
      ],
-     "p1": 0.71,
+     "p1": 0.5,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.46,
-     "liquidez": 99.8895
+     "spread": 0.88,
+     "liquidez": 87.1198
     },
     {
      "tipo": "child_moneyline",
@@ -37,10 +37,10 @@
       "Team Synapse",
       "Hokori"
      ],
-     "p1": 0.71,
+     "p1": 0.5,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.46,
-     "liquidez": 95.9793
+     "spread": 0.88,
+     "liquidez": 87.1197
     },
     {
      "tipo": "totals",
@@ -50,21 +50,21 @@
       "Over",
       "Under"
      ],
-     "p1": 0.505,
-     "fonte_preco": "ultimo_preco",
-     "spread": null,
-     "liquidez": 1.2
+     "p1": 0.495,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.91,
+     "liquidez": 11.9198
     }
    ]
   },
   {
    "time_a": "4ikibamboni",
    "time_b": "old blood",
-   "p_a": 0.62,
-   "p_b": 0.38,
+   "p_a": 0.59,
+   "p_b": 0.41,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.14,
-   "liquidez": 719.9383,
+   "spread": 0.18,
+   "liquidez": 447.8278,
    "volume": null,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Decider",
@@ -79,10 +79,10 @@
       "4ikibamboni",
       "old blood"
      ],
-     "p1": 0.54,
+     "p1": 0.5,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.46,
-     "liquidez": 92.7578
+     "spread": 0.88,
+     "liquidez": 82.4198
     },
     {
      "tipo": "child_moneyline",
@@ -92,10 +92,10 @@
       "4ikibamboni",
       "old blood"
      ],
-     "p1": 0.54,
+     "p1": 0.5,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.46,
-     "liquidez": 98.7898
+     "spread": 0.88,
+     "liquidez": 93.199
     },
     {
      "tipo": "totals",
@@ -115,11 +115,11 @@
   {
    "time_a": "Amaru Gaming",
    "time_b": "Team Synapse",
-   "p_a": 0.395,
-   "p_b": 0.605,
+   "p_a": 0.38,
+   "p_b": 0.62,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.15,
-   "liquidez": 412.273,
+   "spread": 0.12,
+   "liquidez": 425.5613,
    "volume": 183.225807,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Decider",
@@ -134,10 +134,10 @@
       "Amaru Gaming",
       "Team Synapse"
      ],
-     "p1": 0.345,
+     "p1": 0.495,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.45,
-     "liquidez": 111.1282
+     "spread": 0.87,
+     "liquidez": 107.9451
     },
     {
      "tipo": "child_moneyline",
@@ -147,10 +147,10 @@
       "Amaru Gaming",
       "Team Synapse"
      ],
-     "p1": 0.345,
+     "p1": 0.51,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.45,
-     "liquidez": 109.1894
+     "spread": 0.86,
+     "liquidez": 114.6484
     },
     {
      "tipo": "totals",
