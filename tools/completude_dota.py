@@ -8,6 +8,7 @@ Uso: python tools/completude_dota.py
 from __future__ import annotations
 
 import json
+import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -25,11 +26,31 @@ SAIDA = RAIZ / "evidence" / "completude_dota.json"
 CSV = RAIZ / "CSV_DIARIO" / "2026_Dota_match_data_oe_like.csv"
 
 
-def conferir(series: list, base: pd.DataFrame, resolver) -> list:
-    """Pura: as series sem jogo na base (mesmos dois times, de 1 dia antes a 2 dias depois)."""
+def _chave_nome(n: str) -> str:
+    """Pura. Nome para comparar com a coleta bruta: sem '#id', sem 'team', so letras e numeros."""
+    n = re.sub(r"\s*#\d+$", "", str(n or "")).lower()
+    n = re.sub(r"[^a-z0-9]+", "", n)
+    return n[4:] if n.startswith("team") and len(n) > 6 else n
+
+
+def conferir(series: list, base: pd.DataFrame, resolver, bruto=None, ligas=None) -> list:
+    """Pura: as series sem jogo na base (mesmos dois times, de 1 dia antes a 2 dias depois).
+    06/12/2026: bruto = [(dt, {nomes}, league_id)] da COLETA BRUTA (data.csv). Jogo que esta la mas nao no modelo
+    (liga de nivel baixo, ex.: EPC Season 4 com 32% de times profissionais) ganha o motivo certo -- antes a faixa
+    dizia "a coleta da OpenDota ainda nao trouxe"."""
     t = base[base["position"] == "team"].copy()
     t["dt"] = pd.to_datetime(t["date"], errors="coerce", utc=True)
     jogos = [(g["dt"].min(), frozenset(str(x) for x in g["teamname"])) for _, g in t.groupby("gameid")]
+    def _fora_do_modelo(s, item):
+        """O jogo esta na COLETA BRUTA numa liga marcada como excluida? -> o motivo; senao None."""
+        ini0 = pd.Timestamp(item["inicio"])
+        alvo = {_chave_nome(s["time_a"]), _chave_nome(s["time_b"])}
+        for dt, nomes, lg in (bruto or []):
+            if nomes == alvo and ini0 - pd.Timedelta(days=1) <= dt <= ini0 + pd.Timedelta(days=2):
+                info = (ligas or {}).get(str(int(lg)))
+                if info and not info.get("promovida"):
+                    return "coletado, mas a liga está FORA DO MODELO por regra: " + (info.get("motivo") or "liga excluída")
+        return None
     faltam = []
     for s in series:
         a, b = resolver(s["time_a"]) or "", resolver(s["time_b"]) or ""
@@ -37,7 +58,7 @@ def conferir(series: list, base: pd.DataFrame, resolver) -> list:
                 "b": s["time_b"], "liga": s.get("torneio") or s.get("pagina"), "placar": s.get("placar", "")}
         if not a or not b:
             nao = [x for x, r in ((s["time_a"], a), (s["time_b"], b)) if not r]
-            faltam.append({**item, "motivo": "time não reconhecido na base: " + ", ".join(nao)})
+            faltam.append({**item, "motivo": _fora_do_modelo(s, item) or "time não reconhecido na base: " + ", ".join(nao)})
             continue
         ini = pd.Timestamp(item["inicio"])
         if not any(par == {a, b} and ini - pd.Timedelta(days=1) <= dt <= ini + pd.Timedelta(days=2) for dt, par in jogos):
@@ -46,6 +67,10 @@ def conferir(series: list, base: pd.DataFrame, resolver) -> list:
             # 05/12/2026: "sem placar" so conta como W.O. se a serie foi lida pelo leitor consertado (leitor 2) --
             # entre 30/11 e 05/12 o leitor perdia o placar de jogos REAIS
             sem_placar_de_verdade = not item["placar"] and s.get("leitor") == 2
+            fora = _fora_do_modelo(s, item)
+            if fora:
+                faltam.append({**item, "motivo": fora})
+                continue
             faltam.append({**item, "motivo": "a Liquipedia não tem placar desta série (provável W.O. ou adiada) — sem "
                            "jogo para coletar" if sem_placar_de_verdade else
                            "não está na base (a coleta da OpenDota ainda não trouxe)"})
@@ -61,7 +86,18 @@ def main() -> int:
     base = pd.read_csv(CSV, usecols=["gameid", "date", "teamname", "position"], low_memory=False)
     times = sorted(set(base.loc[base["position"] == "team", "teamname"].astype(str)))
     from app_core.gaveta_jogos_core import resolver_padrao
-    faltam = conferir(series, base, resolver_padrao(times, RAIZ))
+    # a coleta bruta (data.csv) e a classificacao de ligas, para dizer o motivo certo do que nao entrou no modelo
+    try:
+        b = pd.read_csv(RAIZ / "data.csv", usecols=["match_id", "date", "teamname", "opp_teamname", "league_id"],
+                        low_memory=False).drop_duplicates("match_id")
+        b["dt"] = pd.to_datetime(b["date"], errors="coerce", utc=True)
+        b = b[b["dt"] >= pd.Timestamp.now(tz="UTC") - pd.Timedelta(days=30)]
+        bruto = [(r.dt, {_chave_nome(r.teamname), _chave_nome(r.opp_teamname)}, r.league_id)
+                 for r in b.itertuples(index=False) if pd.notna(r.league_id)]
+        ligas = json.loads((RAIZ / "ligas_promovidas_dota.json").read_text(encoding="utf-8")).get("ligas") or {}
+    except (OSError, ValueError, KeyError):
+        bruto, ligas = [], {}
+    faltam = conferir(series, base, resolver_padrao(times, RAIZ), bruto, ligas)
     doc = {"quando": datetime.now(timezone.utc).isoformat(timespec="seconds"), "fonte": "Liquipedia:Matches",
            "janela_dias": 21, "series_conferidas": len(series), "faltando": faltam}
     SAIDA.parent.mkdir(exist_ok=True)
