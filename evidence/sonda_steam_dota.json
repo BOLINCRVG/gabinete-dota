@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-06T03:28:12+00:00",
+ "quando": "2026-12-06T18:51:43+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
   "match_id": 9121895344,
@@ -28,14 +28,14 @@
  "GetMatchHistory_por_liga": {
   "20275": {
    "status": 200,
-   "partidas": 44,
-   "mais_novas_que_a_base": 0,
+   "partidas": 43,
+   "mais_novas_que_a_base": 15,
    "resultado": 1
   },
   "20635": {
    "status": 200,
-   "partidas": 60,
-   "mais_novas_que_a_base": 9,
+   "partidas": 59,
+   "mais_novas_que_a_base": 29,
    "resultado": 1
   }
  },
@@ -62,8 +62,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 7,
-  "com_scoreboard": 5,
+  "jogos": 24,
+  "com_scoreboard": 22,
   "estrutura_jogo": {
    "players": [
     {
@@ -72,6 +72,18 @@
      "team": "int"
     }
    ],
+   "radiant_team": {
+    "team_name": "str",
+    "team_id": "int",
+    "team_logo": "int",
+    "complete": "bool"
+   },
+   "dire_team": {
+    "team_name": "str",
+    "team_id": "int",
+    "team_logo": "int",
+    "complete": "bool"
+   },
    "lobby_id": "int",
    "match_id": "int",
    "spectators": "int",
@@ -88,6 +100,12 @@
      "score": "int",
      "tower_state": "int",
      "barracks_state": "int",
+     "picks": [
+      "dict"
+     ],
+     "bans": [
+      "dict"
+     ],
      "players": [
       "dict"
      ],
@@ -99,6 +117,12 @@
      "score": "int",
      "tower_state": "int",
      "barracks_state": "int",
+     "picks": [
+      "dict"
+     ],
+     "bans": [
+      "dict"
+     ],
      "players": [
       "dict"
      ],
@@ -108,47 +132,39 @@
     }
    }
   },
-  "lidos_pelo_app": 2,
+  "lidos_pelo_app": 19,
   "exemplo_lido": {
-   "radiant": "crow",
-   "dire": "THE TURTLES",
+   "radiant": "loodowolfs",
+   "dire": "TATARSTAN",
    "picks": [
     [
-     "35",
-     "93",
-     "19",
-     "105",
-     "112"
+     "88",
+     "20",
+     "82",
+     "79",
+     "21"
     ],
     [
-     "145",
-     "17",
-     "137",
-     "86",
-     "31"
+     "76",
+     "19",
+     "9",
+     "42",
+     "121"
     ]
    ],
    "bans": [
     [
-     "107",
-     "100",
-     "135",
-     "54",
-     "2",
-     "4",
-     "67"
+     "60",
+     "57",
+     "33"
     ],
     [
-     "95",
-     "129",
-     "70",
-     "76",
-     "104",
-     "32",
-     "16"
+     "131",
+     "86",
+     "72"
     ]
    ],
-   "duracao": 1012.3668212890625
+   "duracao": 234.53338623046875
   }
  }
 }
