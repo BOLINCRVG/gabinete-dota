@@ -530,9 +530,25 @@ def roster_identity_map(m: pd.DataFrame, *, raw_path: Path | None = None,
     return {i: raiz(i) for i in jogos}
 
 
+FANTASMA_MIN_SEGUNDOS = 600
+
+
+def salas_fantasma(m: pd.DataFrame) -> pd.Series:
+    """07/12/2026 (regra dele: informacao errada nao e aceitavel). SALA FANTASMA = partida com 10+ minutos e ZERO
+    abates dos dois lados. Nao e jogo: e a sala aberta que ninguem jogou (medido: 9 jogadores, 0 abates, 0 creeps em
+    58 min; as torres caem so pelas ondas de creeps) e a Dota ainda registra um 'vencedor'. Em 07/12 havia 156 na
+    coleta, 110 dentro do modelo (Ultras, EPL, CCT...), quase todas no MESMO horario de um jogo real dos mesmos times.
+    Abate vazio (NaN) nao conta: so o zero registrado."""
+    k1 = pd.to_numeric(m.get("teamkills"), errors="coerce")
+    k2 = pd.to_numeric(m.get("oppkills"), errors="coerce")
+    dur = pd.to_numeric(m.get("duration"), errors="coerce")
+    return (k1 == 0) & (k2 == 0) & (dur >= FANTASMA_MIN_SEGUNDOS)
+
+
 def load_matches() -> pd.DataFrame:
     df = pd.read_csv(Path(__file__).with_name("data.csv"), low_memory=False)
     m = df[df["side"] == "radiant"].drop_duplicates("match_id").copy()
+    m = m[~salas_fantasma(m)]
     m["dt"] = pd.to_datetime(m["date"], errors="coerce", utc=True)
     m["st"] = pd.to_numeric(m["start_time"], errors="coerce")
     # ordena por start_time quando existe (ordem real do dia); senao pela data

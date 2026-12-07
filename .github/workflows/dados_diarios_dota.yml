@@ -57,6 +57,18 @@ jobs:
           OPENDOTA_API_KEY: ${{ secrets.OPENDOTA_API_KEY }}
         run: python daily_sync.py
 
+      # CONFERENTE DE LIGAS (07/12/2026, "API da Valve como segunda fonte? COM CERTEZA"): a lista de cada liga
+      # ativa vem da OpenDota E da Valve; o que falta na base e buscado na OpenDota, salas fantasma (0 abates)
+      # ficam fora com motivo. Achou o mapa 3 de Spirit 1x2 Xtreme (BLAST SLAM IX) que o /proMatches perdeu.
+      # Registro partida a partida: evidence/indice_valve_dota.json. Falhar aqui nao derruba a esteira.
+      - name: Conferente de ligas (OpenDota + Valve)
+        continue-on-error: true
+        timeout-minutes: 15
+        env:
+          STEAM_API_KEY: ${{ secrets.STEAM_API_KEY }}
+          OPENDOTA_API_KEY: ${{ secrets.OPENDOTA_API_KEY }}
+        run: python tools/indice_valve_dota.py --dias 60 --max-partidas 120
+
       # FOTOS POR MINUTO para a aba "Durante o mapa (estado -> vitoria)", que
       # NUNCA funcionou no Dota por falta desse dado (achado 16/08/2026). Sao
       # ~23 mil partidas contra cota de ~2k/dia: colhe um pedaco por rodada,
@@ -248,6 +260,7 @@ jobs:
           fi
           git add data.csv CSV_DIARIO CSV_HISTORICO CSV_DOTA ligas_promovidas_dota.json picks_dota.jsonl camada_draft_dota.json nomes_jogadores_dota.json posicoes_jogadores_dota.json uniao_ids_dota.json forma_recente_dota.json ml_artifact.json team_api_cache.json league_tiers.csv timeline_snapshots.csv elencos_times_dota.json escalacoes_dota.json nota_jogadores_dota.json evidence
           git add -f evidence/contrato_dados_dota.json
+          git add -f evidence/indice_valve_dota.json 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "nada novo hoje — sem commit"
           else

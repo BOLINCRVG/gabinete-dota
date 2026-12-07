@@ -61,7 +61,16 @@ def conferir(series: list, base: pd.DataFrame, resolver, bruto=None, ligas=None)
             faltam.append({**item, "motivo": _fora_do_modelo(s, item) or "time não reconhecido na base: " + ", ".join(nao)})
             continue
         ini = pd.Timestamp(item["inicio"])
-        if not any(par == {a, b} and ini - pd.Timedelta(days=1) <= dt <= ini + pd.Timedelta(days=2) for dt, par in jogos):
+        achados = sum(1 for dt, par in jogos if par == {a, b} and ini - pd.Timedelta(days=1) <= dt <= ini + pd.Timedelta(days=2))
+        # 07/12/2026: a serie estar na base nao basta -- Spirit 1x2 Xtreme (BLAST SLAM IX) tinha so 2 mapas e o
+        # modelo via 1x1. Conta os mapas contra o placar da Liquipedia.
+        placar = [int(x) for x in re.findall(r"\d+", str(item["placar"] or ""))]
+        esperados = sum(placar) if len(placar) == 2 else 0
+        if 0 < achados < esperados:
+            faltam.append({**item, "motivo": f"faltam {esperados - achados} de {esperados} mapas na base (placar "
+                           f"{item['placar']}) — o conferente de ligas (OpenDota + Valve) busca na próxima rodada"})
+            continue
+        if not achados:
             # 25/11/2026: as unicas series "faltando" eram justamente as SEM placar na Liquipedia (terminadas sem
             # resultado): nao houve jogo para coletar -- W.O. ou adiada. O motivo diz isso, nao culpa a coleta.
             # 05/12/2026: "sem placar" so conta como W.O. se a serie foi lida pelo leitor consertado (leitor 2) --
