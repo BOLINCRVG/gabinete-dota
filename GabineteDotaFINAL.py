@@ -123,7 +123,7 @@ def _load_dataset() -> DotaDataset:
     source = csv_path()
     mtime = source.stat().st_mtime
 
-    @st.cache_resource(show_spinner=False)
+    @st.cache_resource(show_spinner=False, max_entries=2)
     def _cached(_mtime: float) -> DotaDataset:
         return DotaDataset(source)
 
@@ -1283,32 +1283,32 @@ def _render_summary(year: Optional[int], league: str, team1: str, team2: str, su
             )
 
 
-@st.cache_data(ttl=1800, show_spinner=False)
+@st.cache_data(ttl=1800, show_spinner=False, max_entries=64)
 def _od_team_summary_cached(team_id: int) -> dict:
     return get_team_summary(team_id)
 
 
-@st.cache_data(ttl=1800, show_spinner=False)
+@st.cache_data(ttl=1800, show_spinner=False, max_entries=64)
 def _od_team_heroes_cached(team_id: int) -> List[dict]:
     return get_team_heroes(team_id)
 
 
-@st.cache_data(ttl=1800, show_spinner=False)
+@st.cache_data(ttl=1800, show_spinner=False, max_entries=64)
 def _od_team_players_cached(team_id: int) -> List[dict]:
     return get_team_players(team_id)
 
 
-@st.cache_data(ttl=1800, show_spinner=False)
+@st.cache_data(ttl=1800, show_spinner=False, max_entries=64)
 def _od_team_matches_cached(team_id: int) -> List[dict]:
     return get_team_matches(team_id)
 
 
-@st.cache_data(ttl=1800, show_spinner=False)
+@st.cache_data(ttl=1800, show_spinner=False, max_entries=64)
 def _od_player_heroes_cached(account_id: int) -> List[dict]:
     return get_player_heroes(account_id)
 
 
-@st.cache_data(ttl=21600, show_spinner=False)
+@st.cache_data(ttl=21600, show_spinner=False, max_entries=2)
 def _od_hero_stats_cached() -> List[dict]:
     return get_hero_stats()
 
@@ -2408,12 +2408,12 @@ def _render_opendota(dataset: DotaDataset, team1: str, team2: str) -> None:
                     st.dataframe(hero_df, hide_index=True, use_container_width=True)
 
 
-@st.cache_data(ttl=300, show_spinner=False)
+@st.cache_data(ttl=300, show_spinner=False, max_entries=2)
 def _od_pro_matches_cached() -> List[dict]:
     return get_pro_matches(100)
 
 
-@st.cache_data(ttl=300, show_spinner=False)
+@st.cache_data(ttl=300, show_spinner=False, max_entries=64)
 def _od_match_cached(match_id: int) -> dict:
     return get_match(match_id)
 

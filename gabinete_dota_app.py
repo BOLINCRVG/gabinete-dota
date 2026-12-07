@@ -892,7 +892,7 @@ def _file_sig(path: str) -> Tuple[str, int, int]:
 
 
 
-@st.cache_data(show_spinner=False)
+@st.cache_data(show_spinner=False, max_entries=2)
 def _csv_header_check(csv_sig: Tuple[str, int, int]) -> Dict[str, Any]:
     csv_path, _size, _mtime = csv_sig
     return core_csv_header_check_path(csv_path)
@@ -911,14 +911,14 @@ def _csv_bootstrap_gate(
 
 
 
-@st.cache_data(show_spinner=False)
+@st.cache_data(show_spinner=False, max_entries=2)
 def _csv_diag(csv_sig: Tuple[str, int, int]) -> Dict[str, Any]:
     csv_path, _size, _mtime = csv_sig
     return core_csv_diag_path(csv_path)
 
 
 
-@st.cache_data(show_spinner=False)
+@st.cache_data(show_spinner=False, max_entries=2)
 def _load_team_games(csv_sig: Tuple[str, int, int]) -> pd.DataFrame:
     csv_path, _size, _mtime = csv_sig
     rows = load_team_rows(csv_path)
@@ -963,12 +963,12 @@ def _load_team_games(csv_sig: Tuple[str, int, int]) -> pd.DataFrame:
 # _canon_team_key imported from app_core.matchup_selection_core
 
 
-@st.cache_data(show_spinner=False)
+@st.cache_data(show_spinner=False, max_entries=2)
 
 
 
 
-@st.cache_data(show_spinner=False)
+@st.cache_data(show_spinner=False, max_entries=2)
 def _list_teams(csv_sig: Tuple[str, int, int]) -> List[str]:
     maps = _team_canon_maps(csv_sig)
     teams = maps.get("best_list") if isinstance(maps, dict) else None
@@ -986,7 +986,7 @@ def _list_teams(csv_sig: Tuple[str, int, int]) -> List[str]:
     return teams
 
 
-@st.cache_data(show_spinner=False)
+@st.cache_data(show_spinner=False, max_entries=2)
 def _load_player_rows(csv_sig: Tuple[str, int, int]) -> pd.DataFrame:
     """Carrega rows de players (participantid 1..10) do OracleElixir."""
     csv_path, _size, _mtime = csv_sig
@@ -1001,7 +1001,7 @@ def _load_player_rows(csv_sig: Tuple[str, int, int]) -> pd.DataFrame:
 # _stable_seed_from_parts, _ml_consistency_signature imported from app_core.analysis_runtime_state_core
 
 
-@st.cache_data(show_spinner=False)
+@st.cache_data(show_spinner=False, max_entries=64)
 def _series_sims_cached(
     bo: int,
     p_blue_map: float,
@@ -1035,13 +1035,13 @@ def _artifact_sig(path: str) -> Tuple[str, int, int]:
     return _file_sig(path)
 
 
-@st.cache_resource(show_spinner=False)
+@st.cache_resource(show_spinner=False, max_entries=2)
 def _load_artifact_cached(art_sig: Tuple[str, int, int]) -> MLArtifact:
     art_path, _size, _mtime = art_sig
     return MLArtifact.load_json(art_path)
 
 
-@st.cache_data(show_spinner=False)
+@st.cache_data(show_spinner=False, max_entries=2)
 def _load_achievements_cached(ach_sig: Tuple[str, int, int]) -> Dict[str, Any]:
     """Carrega achievements.json com tolerância a erros.
 
@@ -1058,12 +1058,12 @@ def _load_achievements_cached(ach_sig: Tuple[str, int, int]) -> Dict[str, Any]:
         }
 
 
-@st.cache_data(show_spinner=False)
+@st.cache_data(show_spinner=False, max_entries=2)
 def _load_players_artifact_cached(p_sig: Tuple[str, int, int]) -> PlayersArtifact:
     p_path, _size, _mtime = p_sig
     return PlayersArtifact.load_json(p_path)
 
-@st.cache_data(show_spinner=False)
+@st.cache_data(show_spinner=False, max_entries=2)
 def _load_fitted_params_cached(cfg_sig: Tuple[str, int, int]) -> Dict[str, Any]:
     cfg_path, _size, _mtime = cfg_sig
     try:
@@ -1076,7 +1076,7 @@ def _load_fitted_params_cached(cfg_sig: Tuple[str, int, int]) -> Dict[str, Any]:
     return {}
 
 
-@st.cache_data(show_spinner=False)
+@st.cache_data(show_spinner=False, max_entries=2)
 def _load_ml_confidence_baseline_cached(cfg_sig: Tuple[str, int, int]) -> Dict[str, Any]:
     cfg_path, _size, _mtime = cfg_sig
     try:
@@ -1089,14 +1089,14 @@ def _load_ml_confidence_baseline_cached(cfg_sig: Tuple[str, int, int]) -> Dict[s
     return {}
 
 
-@st.cache_data(show_spinner=False)
+@st.cache_data(show_spinner=False, max_entries=2)
 def _load_team_state_artifact_cached(cfg_sig: Tuple[str, int, int]) -> Dict[str, Any]:
     cfg_path, _size, _mtime = cfg_sig
     d = core_load_team_state_artifact(cfg_path)
     return d if isinstance(d, dict) else {}
 
 
-@st.cache_data(show_spinner=False)
+@st.cache_data(show_spinner=False, max_entries=2)
 def _load_league_transfer_features_cached(cfg_sig: Tuple[str, int, int]) -> Dict[str, Any]:
     cfg_path, _size, _mtime = cfg_sig
     d = core_load_league_transfer_features(cfg_path)
@@ -1104,7 +1104,7 @@ def _load_league_transfer_features_cached(cfg_sig: Tuple[str, int, int]) -> Dict
 
 
 
-@st.cache_data(show_spinner=False)
+@st.cache_data(show_spinner=False, max_entries=2)
 def _patch_meta_guard_payload(
     csv_sig: Tuple[str, int, int],
     fit_sig: Tuple[str, int, int],
@@ -1135,7 +1135,7 @@ _MAJOR_LEAGUES = {
 }
 
 
-@st.cache_data(show_spinner=False)
+@st.cache_data(show_spinner=False, max_entries=2)
 def _load_identity_registry_cached(sig: Tuple[str, int, int]) -> Dict[str, Any]:
     path = APP_ROOT / "identity_registry.json"
     return dict(core_load_identity_registry(path))
@@ -1166,7 +1166,7 @@ def _identity_team_league_candidates(team: str) -> list[str]:
     return out
 
 
-@st.cache_data(show_spinner=False)
+@st.cache_data(show_spinner=False, max_entries=64)
 def _league_inference_csv_sigs(
     _primary_sig: Tuple[str, int, int],
     year: Optional[int],
@@ -1210,7 +1210,7 @@ def _league_inference_csv_sigs(
     return out
 
 
-@st.cache_data(show_spinner=False)
+@st.cache_data(show_spinner=False, max_entries=64)
 def _infer_team_league_from_csv(csv_sig: Tuple[str, int, int], team: str, year: Optional[int]) -> str:
     aliases = _identity_team_name_candidates(team)
     for _sig in _league_inference_csv_sigs(csv_sig, year):
@@ -1231,7 +1231,7 @@ def _infer_team_league_from_csv(csv_sig: Tuple[str, int, int], team: str, year: 
     return ""
 
 
-@st.cache_data(show_spinner=False)
+@st.cache_data(show_spinner=False, max_entries=64)
 def _infer_match_league_from_csv(csv_sig: Tuple[str, int, int], teamA: str, teamB: str, year: Optional[int]) -> str:
     aliases_a = _identity_team_name_candidates(teamA)
     aliases_b = _identity_team_name_candidates(teamB)
@@ -1322,7 +1322,7 @@ def _mlcore_p_map_v2(
 
 
 
-@st.cache_data(show_spinner=False)
+@st.cache_data(show_spinner=False, max_entries=4)
 def _build_ml_microseg_table(
     csv_sig: Tuple[str, int, int],
     art_sig: Tuple[str, int, int],
@@ -1438,7 +1438,7 @@ def _apply_ml_marginal_trust_adjust(
 # -----------------------------
 
 
-@st.cache_data(show_spinner=False)
+@st.cache_data(show_spinner=False, max_entries=2)
 def _load_player_rows_multi_cached(sig_list: Tuple[Tuple[str, int, int], ...]) -> pd.DataFrame:
     return core_load_player_rows_multi(
         sig_list=sig_list,
@@ -1447,7 +1447,7 @@ def _load_player_rows_multi_cached(sig_list: Tuple[Tuple[str, int, int], ...]) -
 
 
 
-@st.cache_data(show_spinner=False)
+@st.cache_data(show_spinner=False, max_entries=4)
 def _compute_player_elo_global_cached(
     sig_list: Tuple[Tuple[str, int, int], ...],
     *,
@@ -1581,7 +1581,7 @@ def _get_lineup_selected(side: str, *, mode: str = "manual") -> dict:
     return _get_lineup_selected_impl(st.session_state, side, mode=mode)
 
 
-@st.cache_data(show_spinner=False)
+@st.cache_data(show_spinner=False, max_entries=2)
 def _load_players_impact(players_sig: tuple) -> pd.DataFrame:
     csv_path = str(players_sig[0])
     return core_load_players_impact(
@@ -2083,7 +2083,7 @@ def _enrich_params_with_ml_marginal_band_coeffs(params_obj: Any, *, root: Path) 
 def _backup_file_if_exists(path_like, *, tag: str = "manual") -> str:
     return _backup_file_if_exists_core(path_like, tag=tag, app_root=APP_ROOT)
 
-@st.cache_data(show_spinner=False, ttl=1800)
+@st.cache_data(show_spinner=False, ttl=1800, max_entries=64)
 def _run_walkforward_cached(
     csv_paths: tuple[str, ...],
     min_train_games: int,
@@ -2113,7 +2113,7 @@ def _run_walkforward_cached(
     )
 
 
-@st.cache_data(show_spinner=False, ttl=1800)
+@st.cache_data(show_spinner=False, ttl=1800, max_entries=64)
 def _run_layer_validation_cached(
     csv_paths: tuple[str, ...],
     artifact_path: str,
@@ -2135,7 +2135,7 @@ def _run_layer_validation_cached(
     )
 
 
-@st.cache_data(show_spinner=False, ttl=1800)
+@st.cache_data(show_spinner=False, ttl=1800, max_entries=64)
 def _run_calibration_diag_cached(
     csv_paths: tuple[str, ...],
     artifact_path: str,
@@ -3582,7 +3582,7 @@ _active_tabs = _canonicalize_tab_labels(_active_tabs, _TAB_ALL)
 # NADA SOME CALADO (16/11/2026, regra dele: "os jogos tem que ser explicado o porque nao estarem
 # ali"). Para os dois times do confronto: as partidas recentes que estao na base bruta e NAO entram
 # na analise (liga fora do universo profissional), com o motivo; e o alerta de time parado.
-@st.cache_data(show_spinner=False, ttl=900)
+@st.cache_data(show_spinner=False, ttl=900, max_entries=64)
 def _jogos_fora_da_analise(nome: str, _assinatura: float) -> str:
     import ligas_dota as _ld
     _d = _ld._linhas()

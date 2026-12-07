@@ -37,7 +37,7 @@ st.markdown(
 )
 
 
-@st.cache_resource(show_spinner="Treinando WHR (roda 1x por atualizacao do CSV)...")
+@st.cache_resource(show_spinner="Treinando WHR (roda 1x por atualizacao do CSV)...", max_entries=2)
 def get_engine(_csv_mtime: float):
     from dota_engine import DotaEngine
     return DotaEngine.build()
@@ -151,7 +151,7 @@ def _totais_metrics(a_id: int, b_id: int) -> None:
 if nav_page == "Diária":
     red_section_header(st, "Diária — jogos das próximas 36h (T1/T2)")
 
-    @st.cache_data(ttl=600, show_spinner="Buscando agenda (PandaScore)...")
+    @st.cache_data(ttl=600, show_spinner="Buscando agenda (PandaScore)...", max_entries=2)
     def _agenda():
         from pandascore_client import upcoming_matches
         return upcoming_matches(hours_ahead=36)
