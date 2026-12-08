@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07T04:36:19",
+ "gerado_em": "2026-12-08T00:52:21",
  "reguas": [
   {
    "arquivo": "dota_scorecard.json",
@@ -19,28 +19,28 @@
    "arquivo": "regua_pinnacle_vencedor_dota.json",
    "rotulo": "(nao declarada)",
    "cadencia_dias": null,
-   "idade_dias": 12.7,
-   "estado": "frequencia nao declarada"
-  },
-  {
-   "arquivo": "desempenho.json",
-   "rotulo": "(nao declarada)",
-   "cadencia_dias": null,
-   "idade_dias": 0.4,
+   "idade_dias": 13.5,
    "estado": "frequencia nao declarada"
   },
   {
    "arquivo": "regua_28.json",
    "rotulo": "(nao declarada)",
    "cadencia_dias": null,
-   "idade_dias": 0.4,
+   "idade_dias": 0.8,
+   "estado": "frequencia nao declarada"
+  },
+  {
+   "arquivo": "desempenho.json",
+   "rotulo": "(nao declarada)",
+   "cadencia_dias": null,
+   "idade_dias": 0.3,
    "estado": "frequencia nao declarada"
   },
   {
    "arquivo": "suite_esteira.json",
    "rotulo": "(nao declarada)",
    "cadencia_dias": null,
-   "idade_dias": 0.4,
+   "idade_dias": 0.3,
    "estado": "frequencia nao declarada"
   },
   {
@@ -93,6 +93,13 @@
    "estado": "frequencia nao declarada"
   },
   {
+   "arquivo": "indice_valve_dota.json",
+   "rotulo": "(nao declarada)",
+   "cadencia_dias": null,
+   "idade_dias": null,
+   "estado": "frequencia nao declarada"
+  },
+  {
    "arquivo": "regua_28_declaracoes.json",
    "rotulo": "(nao declarada)",
    "cadencia_dias": null,
@@ -110,7 +117,7 @@
    "arquivo": "frescor.json",
    "rotulo": "esta propria varredura",
    "cadencia_dias": 1.0,
-   "idade_dias": 0.4,
+   "idade_dias": 0.8,
    "estado": "ok"
   },
   {
