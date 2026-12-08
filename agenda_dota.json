@@ -1,36 +1,26 @@
 {
- "coletado_em": "2026-12-08T06:55:19+00:00",
+ "coletado_em": "2026-12-08T12:19:48+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "partidas": [
   {
-   "time_a": "Su4 Gaming",
-   "time_b": "Yangon Galacticos",
-   "inicio_utc": "2026-12-08 04:00:00+00",
-   "bo": 3,
-   "torneio": "EPL World SEA S21",
-   "pagina": "EPL/World Series/Southeast Asia/21",
-   "terminado": false,
-   "placar": ""
-  },
-  {
    "time_a": "Team Synapse",
    "time_b": "4ikibamboni",
-   "inicio_utc": "2026-12-08 09:00:00+00",
+   "inicio_utc": "2026-12-08 09:10:00+00",
    "bo": 3,
    "torneio": "EPC Season 4",
    "pagina": "Esports Pro Circuit/4",
    "terminado": false,
-   "placar": ""
+   "placar": "0-1"
   },
   {
    "time_a": "Team Spirit Academy",
    "time_b": "PuckChamp",
-   "inicio_utc": "2026-12-08 09:00:00+00",
+   "inicio_utc": "2026-12-08 10:10:00+00",
    "bo": 3,
    "torneio": "EPL Masters IV: Play-In",
    "pagina": "EPL/Masters/4/Play-In",
    "terminado": false,
-   "placar": ""
+   "placar": "1-0"
   },
   {
    "time_a": "Old blood",
@@ -45,7 +35,7 @@
   {
    "time_a": "Team Lynx",
    "time_b": "Team Synapse",
-   "inicio_utc": "2026-12-08 12:00:00+00",
+   "inicio_utc": "2026-12-08 13:00:00+00",
    "bo": 3,
    "torneio": "EPL Masters IV: Play-In",
    "pagina": "EPL/Masters/4/Play-In",
@@ -65,7 +55,7 @@
   {
    "time_a": "Zero Tenacity",
    "time_b": "V",
-   "inicio_utc": "2026-12-08 15:00:00+00",
+   "inicio_utc": "2026-12-08 16:00:00+00",
    "bo": 3,
    "torneio": "EPL Masters IV: Play-In",
    "pagina": "EPL/Masters/4/Play-In",
@@ -85,17 +75,7 @@
   {
    "time_a": "Zero Tenacity",
    "time_b": "Red John",
-   "inicio_utc": "2026-12-08 18:00:00+00",
-   "bo": 3,
-   "torneio": "EPL Masters IV: Play-In",
-   "pagina": "EPL/Masters/4/Play-In",
-   "terminado": false,
-   "placar": ""
-  },
-  {
-   "time_a": "Kalmychata",
-   "time_b": "InterActive Philippines",
-   "inicio_utc": "2026-12-09 09:00:00+00",
+   "inicio_utc": "2026-12-08 19:00:00+00",
    "bo": 3,
    "torneio": "EPL Masters IV: Play-In",
    "pagina": "EPL/Masters/4/Play-In",
@@ -109,6 +89,16 @@
    "bo": 3,
    "torneio": "EPC Season 4",
    "pagina": "Esports Pro Circuit/4",
+   "terminado": false,
+   "placar": ""
+  },
+  {
+   "time_a": "Kalmychata",
+   "time_b": "InterActive Philippines",
+   "inicio_utc": "2026-12-09 10:00:00+00",
+   "bo": 3,
+   "torneio": "EPL Masters IV: Play-In",
+   "pagina": "EPL/Masters/4/Play-In",
    "terminado": false,
    "placar": ""
   },
@@ -133,22 +123,22 @@
    "placar": ""
   },
   {
-   "time_a": "Legends Gaming",
-   "time_b": "Team Spirit Academy",
-   "inicio_utc": "2026-12-09 12:00:00+00",
-   "bo": 3,
-   "torneio": "EPL Masters IV: Play-In",
-   "pagina": "EPL/Masters/4/Play-In",
-   "terminado": false,
-   "placar": ""
-  },
-  {
    "time_a": "Team Synapse",
    "time_b": "Old blood",
    "inicio_utc": "2026-12-09 12:00:00+00",
    "bo": 3,
    "torneio": "EPC Season 4",
    "pagina": "Esports Pro Circuit/4",
+   "terminado": false,
+   "placar": ""
+  },
+  {
+   "time_a": "Legends Gaming",
+   "time_b": "Team Spirit Academy",
+   "inicio_utc": "2026-12-09 13:00:00+00",
+   "bo": 3,
+   "torneio": "EPL Masters IV: Play-In",
+   "pagina": "EPL/Masters/4/Play-In",
    "terminado": false,
    "placar": ""
   },
@@ -163,16 +153,6 @@
    "placar": ""
   },
   {
-   "time_a": "PuckChamp",
-   "time_b": "Team Lynx",
-   "inicio_utc": "2026-12-09 15:00:00+00",
-   "bo": 3,
-   "torneio": "EPL Masters IV: Play-In",
-   "pagina": "EPL/Masters/4/Play-In",
-   "terminado": false,
-   "placar": ""
-  },
-  {
    "time_a": "4ikibamboni",
    "time_b": "Hokori",
    "inicio_utc": "2026-12-09 15:00:00+00",
@@ -183,9 +163,9 @@
    "placar": ""
   },
   {
-   "time_a": "MODUS",
-   "time_b": "Team Synapse",
-   "inicio_utc": "2026-12-09 18:00:00+00",
+   "time_a": "PuckChamp",
+   "time_b": "Team Lynx",
+   "inicio_utc": "2026-12-09 16:00:00+00",
    "bo": 3,
    "torneio": "EPL Masters IV: Play-In",
    "pagina": "EPL/Masters/4/Play-In",
@@ -213,6 +193,16 @@
    "placar": ""
   },
   {
+   "time_a": "MODUS",
+   "time_b": "Team Synapse",
+   "inicio_utc": "2026-12-09 19:00:00+00",
+   "bo": 3,
+   "torneio": "EPL Masters IV: Play-In",
+   "pagina": "EPL/Masters/4/Play-In",
+   "terminado": false,
+   "placar": ""
+  },
+  {
    "time_a": "Su4 Gaming",
    "time_b": "Direborn Esports",
    "inicio_utc": "2026-12-10 07:00:00+00",
@@ -235,7 +225,7 @@
   {
    "time_a": "InterActive Philippines",
    "time_b": "V",
-   "inicio_utc": "2026-12-10 09:00:00+00",
+   "inicio_utc": "2026-12-10 10:00:00+00",
    "bo": 3,
    "torneio": "EPL Masters IV: Play-In",
    "pagina": "EPL/Masters/4/Play-In",
@@ -275,7 +265,7 @@
   {
    "time_a": "MODUS",
    "time_b": "Legends Gaming",
-   "inicio_utc": "2026-12-10 12:00:00+00",
+   "inicio_utc": "2026-12-10 13:00:00+00",
    "bo": 3,
    "torneio": "EPL Masters IV: Play-In",
    "pagina": "EPL/Masters/4/Play-In",
@@ -295,7 +285,7 @@
   {
    "time_a": "Team Spirit Academy",
    "time_b": "Team Lynx",
-   "inicio_utc": "2026-12-10 15:00:00+00",
+   "inicio_utc": "2026-12-10 16:00:00+00",
    "bo": 3,
    "torneio": "EPL Masters IV: Play-In",
    "pagina": "EPL/Masters/4/Play-In",
@@ -315,7 +305,7 @@
   {
    "time_a": "Red John",
    "time_b": "Kalmychata",
-   "inicio_utc": "2026-12-10 18:00:00+00",
+   "inicio_utc": "2026-12-10 19:00:00+00",
    "bo": 3,
    "torneio": "EPL Masters IV: Play-In",
    "pagina": "EPL/Masters/4/Play-In",
@@ -365,7 +355,7 @@
   {
    "time_a": "Team Lynx",
    "time_b": "MODUS",
-   "inicio_utc": "2026-12-11 09:00:00+00",
+   "inicio_utc": "2026-12-11 10:00:00+00",
    "bo": 3,
    "torneio": "EPL Masters IV: Play-In",
    "pagina": "EPL/Masters/4/Play-In",
@@ -375,7 +365,7 @@
   {
    "time_a": "Inner Circle x Insanity",
    "time_b": "Kalmychata",
-   "inicio_utc": "2026-12-11 12:00:00+00",
+   "inicio_utc": "2026-12-11 13:00:00+00",
    "bo": 3,
    "torneio": "EPL Masters IV: Play-In",
    "pagina": "EPL/Masters/4/Play-In",
@@ -385,7 +375,7 @@
   {
    "time_a": "Team Synapse",
    "time_b": "Team Spirit Academy",
-   "inicio_utc": "2026-12-11 15:00:00+00",
+   "inicio_utc": "2026-12-11 16:00:00+00",
    "bo": 3,
    "torneio": "EPL Masters IV: Play-In",
    "pagina": "EPL/Masters/4/Play-In",
@@ -395,7 +385,7 @@
   {
    "time_a": "Inner Circle x Insanity",
    "time_b": "Red John",
-   "inicio_utc": "2026-12-11 18:00:00+00",
+   "inicio_utc": "2026-12-11 19:00:00+00",
    "bo": 3,
    "torneio": "EPL Masters IV: Play-In",
    "pagina": "EPL/Masters/4/Play-In",
