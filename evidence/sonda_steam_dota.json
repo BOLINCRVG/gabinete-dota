@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-08T00:01:54+00:00",
+ "quando": "2026-12-08T07:51:57+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9124853730,
-  "data": "2026-12-06T20:02:00.000Z"
+  "match_id": 9127029492,
+  "data": "2026-12-07T20:49:39.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -28,14 +28,20 @@
  "GetMatchHistory_por_liga": {
   "20275": {
    "status": 200,
-   "partidas": 42,
-   "mais_novas_que_a_base": 17,
+   "partidas": 41,
+   "mais_novas_que_a_base": 4,
    "resultado": 1
   },
   "20635": {
    "status": 200,
    "partidas": 58,
-   "mais_novas_que_a_base": 28,
+   "mais_novas_que_a_base": 0,
+   "resultado": 1
+  },
+  "20212": {
+   "status": 200,
+   "partidas": 52,
+   "mais_novas_que_a_base": 0,
    "resultado": 1
   }
  },
@@ -63,7 +69,7 @@
  "GetLiveLeagueGames": {
   "status": 200,
   "jogos": 13,
-  "com_scoreboard": 13,
+  "com_scoreboard": 12,
   "estrutura_jogo": {
    "players": [
     {
@@ -132,47 +138,47 @@
     }
    }
   },
-  "lidos_pelo_app": 13,
+  "lidos_pelo_app": 9,
   "exemplo_lido": {
-   "radiant": "Pleaze Gaming",
-   "dire": "Team Antares",
+   "radiant": "The Last Titan",
+   "dire": "Wild Bats",
    "picks": [
     [
-     "32",
-     "37",
-     "97",
-     "131",
-     "48"
+     "11",
+     "23",
+     "119",
+     "145",
+     "64"
     ],
     [
-     "114",
-     "76",
-     "64",
-     "26",
-     "135"
+     "73",
+     "43",
+     "17",
+     "72",
+     "123"
     ]
    ],
    "bans": [
     [
-     "30",
-     "50",
-     "85",
-     "74",
-     "56",
-     "39",
-     "49"
+     "126",
+     "92",
+     "21",
+     "128",
+     "105",
+     "27",
+     "22"
     ],
     [
-     "77",
-     "90",
-     "7",
-     "112",
-     "16",
-     "93",
-     "43"
+     "13",
+     "45",
+     "109",
+     "101",
+     "89",
+     "44",
+     "30"
     ]
    ],
-   "duracao": 201.60003662109375
+   "duracao": 397.23333740234375
   }
  }
 }
