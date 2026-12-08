@@ -36,7 +36,10 @@ from pathlib import Path
 import pandas as pd
 
 RAIZ = Path(__file__).resolve().parent.parent
-CSV_PADRAO = RAIZ / "CSV_DIARIO" / "2026_Dota_match_data_oe_like.csv"
+import sys as _sys  # noqa: E402
+_sys.path.insert(0, str(RAIZ))
+from app_core.virada_ano_core import csv_atual  # noqa: E402  (virada do ano: era "2026_..." a mao)
+CSV_PADRAO = csv_atual(RAIZ, "dota")
 EVIDENCIA = RAIZ / "evidence" / "contrato_dados_dota.json"
 OBRIGATORIAS = ("gameid", "date", "league", "side", "position", "teamname", "result", "gamelength")
 MAX_BRANCO = 0.02
@@ -86,18 +89,51 @@ def conferir(df: pd.DataFrame, jogos_antes: int | None = None, agora: datetime |
     return {"ok": not falhas, "jogos": jogos, "falhas": falhas}
 
 
+def _jogos_do_arquivo(caminho: Path) -> int:
+    t = pd.read_csv(caminho, usecols=["gameid", "position"], low_memory=False)
+    return int(t.loc[t["position"] == "team", "gameid"].nunique())
+
+
+def referencia_da_virada(antes: int | None, arquivo_antes: str | None, arquivo_atual: str,
+                         historico: Path) -> tuple[int | None, list, str]:
+    """Contra quem comparar a contagem de jogos. Devolve (antes_efetivo, falhas, nota).
+
+    Mesmo arquivo (ou evidencia antiga sem 'arquivo'): compara como sempre.
+    Arquivo de ano novo: o CSV do ano recomeca do zero, entao 616 contra 12.551
+    nao e queda -- e virada (ensaio 2027, 08/12). A guarda passa a ser: o ano
+    que saiu tem que estar INTEIRO no CSV_HISTORICO; a contagem do ano novo
+    vira a nova referencia."""
+    if not arquivo_antes or arquivo_antes == arquivo_atual or antes is None:
+        return antes, [], ""
+    velho = historico / arquivo_antes
+    if not velho.exists():
+        return antes, [f"virada do ano: {arquivo_antes} nao esta no CSV_HISTORICO"], ""
+    n = _jogos_do_arquivo(velho)
+    if n < antes * (1 - QUEDA_MAX):
+        return antes, [f"virada do ano: {arquivo_antes} no CSV_HISTORICO tem {n} jogos, aprovado tinha {antes}"], ""
+    return None, [], f"virada do ano: {arquivo_antes} guardado inteiro ({n} jogos); {arquivo_atual} e a base nova"
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--csv", default=str(CSV_PADRAO))
     a = ap.parse_args()
-    antes = None
+    antes = arquivo_antes = None
     try:
-        antes = json.loads(EVIDENCIA.read_text(encoding="utf-8")).get("jogos_aprovados")
+        ev = json.loads(EVIDENCIA.read_text(encoding="utf-8"))
+        antes, arquivo_antes = ev.get("jogos_aprovados"), ev.get("arquivo")
     except (OSError, ValueError):
         pass
-    res = conferir(pd.read_csv(a.csv, low_memory=False), antes)
+    arquivo = Path(a.csv).name
+    ref, falhas_virada, nota = referencia_da_virada(antes, arquivo_antes, arquivo, RAIZ / "CSV_HISTORICO")
+    res = conferir(pd.read_csv(a.csv, low_memory=False), ref)
+    if falhas_virada:
+        res = {**res, "ok": False, "falhas": falhas_virada + res["falhas"]}
+    if nota:
+        print("[contrato_dados_dota]", nota)
     saida = {"quando": datetime.now().isoformat(timespec="seconds"), **res,
-             "jogos_aprovados": res["jogos"] if res["ok"] else antes}
+             "jogos_aprovados": res["jogos"] if res["ok"] else antes,
+             "arquivo": arquivo if res["ok"] else arquivo_antes}
     EVIDENCIA.parent.mkdir(exist_ok=True)
     EVIDENCIA.write_text(json.dumps(saida, ensure_ascii=False, indent=2), encoding="utf-8")
     for f in res["falhas"]:

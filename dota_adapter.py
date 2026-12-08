@@ -203,6 +203,10 @@ def main() -> int:
         _os.replace(tmp, target)
         print(f"OK: {target}  linhas={len(sub)} partidas={sub['gameid'].nunique()} "
               f"times={sub['teamname'].nunique()}")
+    # VIRADA DO ANO (08/12/2026): o ano que acabou de ir para o CSV_HISTORICO deixava a copia velha no
+    # CSV_DIARIO (dois arquivos do mesmo ano; o app e a completude liam o velho). Fica o de mais jogos.
+    from app_core.virada_ano_core import virar
+    virar(HERE, "dota")
     tmp_all = OUT_DIR / "all_years_oe_like.csv.tmp"
     df.to_csv(tmp_all, index=False)
     _os.replace(tmp_all, OUT_DIR / "all_years_oe_like.csv")

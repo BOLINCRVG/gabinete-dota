@@ -63,3 +63,34 @@ class TestContrato(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+# --- virada do ano (ensaio 2027, 08/12) ---
+def _csv_jogos(caminho, n):
+    linhas = []
+    for i in range(n):
+        for lado in ("Blue", "Red"):
+            linhas.append({"gameid": f"g{i}", "position": "team", "side": lado})
+    pd.DataFrame(linhas).to_csv(caminho, index=False)
+
+
+def test_virada_mesmo_arquivo_compara_como_sempre(tmp_path):
+    from tools.contrato_dados_dota import referencia_da_virada
+    assert referencia_da_virada(100, "2026_x.csv", "2026_x.csv", tmp_path) == (100, [], "")
+    assert referencia_da_virada(100, None, "2027_x.csv", tmp_path) == (100, [], "")
+
+
+def test_virada_ano_novo_com_velho_inteiro_libera(tmp_path):
+    from tools.contrato_dados_dota import referencia_da_virada
+    _csv_jogos(tmp_path / "2026_x.csv", 100)
+    ref, falhas, nota = referencia_da_virada(100, "2026_x.csv", "2027_x.csv", tmp_path)
+    assert ref is None and falhas == [] and "virada" in nota
+
+
+def test_virada_ano_velho_sumido_ou_cortado_reprova(tmp_path):
+    from tools.contrato_dados_dota import referencia_da_virada
+    _, falhas, _ = referencia_da_virada(100, "2026_x.csv", "2027_x.csv", tmp_path)
+    assert falhas and "nao esta" in falhas[0]
+    _csv_jogos(tmp_path / "2026_x.csv", 50)
+    _, falhas, _ = referencia_da_virada(100, "2026_x.csv", "2027_x.csv", tmp_path)
+    assert falhas and "50 jogos" in falhas[0]

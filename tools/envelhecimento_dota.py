@@ -46,8 +46,8 @@ from mlcore.artifact import MLArtifact  # noqa: E402
 from mlcore.io_oracle import load_oracle_elixir_games  # noqa: E402
 from mlcore.tiers import tier_for_league  # noqa: E402
 
-CSVS = ("CSV_HISTORICO/2025_Dota_match_data_oe_like.csv",
-        "CSV_DIARIO/2026_Dota_match_data_oe_like.csv")
+from app_core.virada_ano_core import csvs_recentes  # noqa: E402  (virada do ano: era "2025 + 2026" a mao)
+CSVS = tuple(p.relative_to(RAIZ).as_posix() for p in csvs_recentes(RAIZ, "dota", 2))
 HOLDOUT = 30
 EVIDENCIA = RAIZ / "evidence" / "envelhecimento_dota.json"
 

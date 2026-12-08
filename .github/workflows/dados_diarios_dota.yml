@@ -141,8 +141,7 @@ jobs:
             --out ml_artifact.json \
             --holdout-days 30 \
             --whr-mov gd15 --whr-mov-lambda 0.35 --whr-mov-folga 0.15 \
-            --csv CSV_HISTORICO/2025_Dota_match_data_oe_like.csv \
-            --csv CSV_DIARIO/2026_Dota_match_data_oe_like.csv
+            $(python -m app_core.virada_ano_core dota --recentes 2)   # virada do ano: era 2025 + 2026 a mao
 
       # O train_offline ajusta os ratings só até o corte do holdout. Como esta
       # esteira retreina do ZERO todo dia, sem este passo o modelo publicado
@@ -153,7 +152,7 @@ jobs:
         run: |
           python -m mlcore.update_incremental \
             --artifact ml_artifact.json \
-            --csv CSV_DIARIO/2026_Dota_match_data_oe_like.csv
+            --csv $(python -m app_core.virada_ano_core dota --atual)
 
       - name: Guarda — o artifact carrega e prevê? (nunca publicar quebrado)
         run: |

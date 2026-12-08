@@ -23,7 +23,8 @@ except (AttributeError, OSError, ValueError):
 RAIZ = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(RAIZ))
 SAIDA = RAIZ / "evidence" / "completude_dota.json"
-CSV = RAIZ / "CSV_DIARIO" / "2026_Dota_match_data_oe_like.csv"
+from app_core.virada_ano_core import csv_atual  # noqa: E402  (virada do ano: era "2026_..." a mao)
+CSV = csv_atual(RAIZ, "dota")
 
 
 def _chave_nome(n: str) -> str:

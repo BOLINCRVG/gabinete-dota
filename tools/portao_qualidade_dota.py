@@ -44,6 +44,11 @@ from pathlib import Path
 MOEDA = math.log(2.0)          # 0,6931: logloss de cara ou coroa
 FAIL_DELTA = 0.020
 QUEDA_N = 0.10
+# Temporada nova (virada do ano, ensaio 2027 de 08/12): a nota publicada e da
+# temporada anterior, entao nao ha "mesmos torneios" nem "queda" -- a temporada
+# recomeca com poucos jogos. Abaixo deste n nem o "pior que moeda" diz algo
+# (com 20 jogos o logloss oscila +-0,1 so de sorte); o canario segue valendo.
+N_MIN_TEMPORADA_NOVA = 200
 ARQ = "evidence/dota_scorecard.json"
 
 
@@ -64,7 +69,7 @@ def comuns(novo_t: list | None, antigo_t: list | None) -> tuple[dict, dict] | No
 
 
 def decidir(novo: dict | None, antigo: dict | None, novo_t: list | None = None,
-            antigo_t: list | None = None) -> tuple[bool, str]:
+            antigo_t: list | None = None, temporada_nova: bool = False) -> tuple[bool, str]:
     """Pura (testavel). novo/antigo = o bloco 'geral' do dota_scorecard; novo_t/antigo_t = a lista
     'torneios' (quando vem, a piora e medida nos torneios comuns)."""
     if not novo:
@@ -75,6 +80,11 @@ def decidir(novo: dict | None, antigo: dict | None, novo_t: list | None = None,
         return False, f"nota ilegivel: {novo}"
     if not math.isfinite(ll):
         return False, f"logloss nao e numero ({ll})"
+    if temporada_nova and n < N_MIN_TEMPORADA_NOVA:
+        return True, (f"temporada nova: {n} jogos ainda (< {N_MIN_TEMPORADA_NOVA}), a nota nao "
+                      f"diz nada; logloss {ll:.4f} so informativo")
+    if temporada_nova:
+        antigo = antigo_t = None
     if ll >= MOEDA:
         return False, f"logloss {ll:.4f} e pior que moeda ({MOEDA:.4f})"
     par = comuns(novo_t, antigo_t)
@@ -114,6 +124,7 @@ def _publicado() -> dict | None:
 
 def main() -> int:
     novo_t = None
+    atual: dict = {}
     try:
         atual = json.loads(Path(ARQ).read_text(encoding="utf-8"))
         novo, novo_t = atual.get("geral"), atual.get("torneios")
@@ -124,7 +135,9 @@ def main() -> int:
     if "--nao-medida" in sys.argv:
         novo = None
     pub = _publicado_doc()
-    ok, motivo = decidir(novo, pub.get("geral"), novo_t, pub.get("torneios"))
+    nova = bool(atual.get("season") and pub.get("season")
+                and int(atual["season"]) != int(pub["season"])) if novo else False
+    ok, motivo = decidir(novo, pub.get("geral"), novo_t, pub.get("torneios"), temporada_nova=nova)
     print(f"[portao_qualidade_dota] {'APROVADO' if ok else 'REPROVADO'} -- {motivo}")
     return 0 if ok else 1
 

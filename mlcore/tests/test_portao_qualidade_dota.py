@@ -67,3 +67,15 @@ class TestEsteira(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_temporada_nova_nao_compara_com_a_anterior():
+    """Virada do ano (ensaio 2027, 08/12): 390 jogos da temporada nova nao e 'CSV truncado'."""
+    antigo = {"n": 12000, "logloss": 0.60}
+    assert decidir({"n": 390, "logloss": 0.62}, antigo, temporada_nova=True)[0]
+    assert not decidir({"n": 390, "logloss": 0.62}, antigo)[0]
+
+
+def test_temporada_nova_poucos_jogos_passa_e_muitos_ainda_exigem_moeda():
+    assert decidir({"n": 20, "logloss": MOEDA + 0.1}, {"n": 12000, "logloss": 0.6}, temporada_nova=True)[0]
+    assert not decidir({"n": 500, "logloss": MOEDA + 0.01}, {"n": 12000, "logloss": 0.6}, temporada_nova=True)[0]
