@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T08:26:23",
+ "gerado_em": "2026-12-08T22:48:20",
  "itens": [
   {
    "familia": "continue_on_error",
@@ -12,7 +12,7 @@
   {
    "familia": "continue_on_error",
    "item": "dados_diarios_dota.yml: Recalcular a nota por torneio (o aviso da tela)",
-   "onde": ".github/workflows/dados_diarios_dota.yml:180",
+   "onde": ".github/workflows/dados_diarios_dota.yml:179",
    "chave": "continue_on_error|dados_diarios_dota.yml: Recalcular a nota por torneio (o aviso da tela)",
    "visto_em": "2026-08-26",
    "idade_dias": 104
@@ -20,7 +20,7 @@
   {
    "familia": "continue_on_error",
    "item": "dados_diarios_dota.yml: Livro-caixa do silencio (so reporta)",
-   "onde": ".github/workflows/dados_diarios_dota.yml:217",
+   "onde": ".github/workflows/dados_diarios_dota.yml:216",
    "chave": "continue_on_error|dados_diarios_dota.yml: Livro-caixa do silencio (so reporta)",
    "visto_em": "2026-08-27",
    "idade_dias": 103
@@ -28,7 +28,7 @@
   {
    "familia": "continue_on_error",
    "item": "dados_diarios_dota.yml: Canario (modelo novo x modelo no ar)",
-   "onde": ".github/workflows/dados_diarios_dota.yml:209",
+   "onde": ".github/workflows/dados_diarios_dota.yml:208",
    "chave": "continue_on_error|dados_diarios_dota.yml: Canario (modelo novo x modelo no ar)",
    "visto_em": "2026-10-24",
    "idade_dias": 45
@@ -36,7 +36,7 @@
   {
    "familia": "continue_on_error",
    "item": "dados_diarios_dota.yml: Escalar declaracao vencida (abre issue)",
-   "onde": ".github/workflows/dados_diarios_dota.yml:236",
+   "onde": ".github/workflows/dados_diarios_dota.yml:235",
    "chave": "continue_on_error|dados_diarios_dota.yml: Escalar declaracao vencida (abre issue)",
    "visto_em": "2026-10-24",
    "idade_dias": 45
@@ -44,7 +44,7 @@
   {
    "familia": "continue_on_error",
    "item": "dados_diarios_dota.yml: Frescor das reguas (so reporta)",
-   "onde": ".github/workflows/dados_diarios_dota.yml:224",
+   "onde": ".github/workflows/dados_diarios_dota.yml:223",
    "chave": "continue_on_error|dados_diarios_dota.yml: Frescor das reguas (so reporta)",
    "visto_em": "2026-10-24",
    "idade_dias": 45
@@ -52,7 +52,7 @@
   {
    "familia": "continue_on_error",
    "item": "dados_diarios_dota.yml: Guardas pós-retreino (qualidade antes de publicar o modelo)",
-   "onde": ".github/workflows/dados_diarios_dota.yml:196",
+   "onde": ".github/workflows/dados_diarios_dota.yml:195",
    "chave": "continue_on_error|dados_diarios_dota.yml: Guardas pós-retreino (qualidade antes de publicar o modelo)",
    "visto_em": "2026-10-24",
    "idade_dias": 45
@@ -60,7 +60,7 @@
   {
    "familia": "continue_on_error",
    "item": "dados_diarios_dota.yml: Regua das 28 (so reporta)",
-   "onde": ".github/workflows/dados_diarios_dota.yml:228",
+   "onde": ".github/workflows/dados_diarios_dota.yml:227",
    "chave": "continue_on_error|dados_diarios_dota.yml: Regua das 28 (so reporta)",
    "visto_em": "2026-10-24",
    "idade_dias": 45
@@ -92,7 +92,7 @@
   {
    "familia": "continue_on_error",
    "item": "dados_diarios_dota.yml: Nota por jogador",
-   "onde": ".github/workflows/dados_diarios_dota.yml:186",
+   "onde": ".github/workflows/dados_diarios_dota.yml:185",
    "chave": "continue_on_error|dados_diarios_dota.yml: Nota por jogador",
    "visto_em": "2026-10-28",
    "idade_dias": 41
