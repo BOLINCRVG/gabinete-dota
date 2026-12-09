@@ -1,4 +1,12 @@
 match_id,date,year,league,team_id,teamname,opp_team_id,opp_teamname,side,duration,result,teamkills,oppkills,towers,opp_towers,roshans,opp_roshans,barracks,opp_barracks,league_id,start_time,has_objectives,objective_events,data_quality,quality_flags,source_mode,first_blood,first_tower,first_roshan,firsts_pass
+9129602677,2026-12-09T06:05:19.000Z,2026,Ultras Dota Pro League  2026-2027,9397016,Elite Eclipse,9906210,Teiko,dire,2442,1,50,25,11,5,1,1,6,0,20275.0,1796796319.0,True,37.0,ok,,opendota_api,1.0,0.0,0.0,1.0
+9129602677,2026-12-09T06:05:19.000Z,2026,Ultras Dota Pro League  2026-2027,9906210,Teiko,9397016,Elite Eclipse,radiant,2442,0,25,50,5,11,1,1,0,6,20275.0,1796796319.0,True,37.0,ok,,opendota_api,0.0,1.0,1.0,1.0
+9129552823,2026-12-09T05:04:43.000Z,2026,Ultras Dota Pro League  2026-2027,9397016,Elite Eclipse,9906210,Teiko,dire,2407,1,45,29,11,4,2,0,6,0,20275.0,1796792683.0,True,32.0,ok,,opendota_api,0.0,1.0,1.0,1.0
+9129552823,2026-12-09T05:04:43.000Z,2026,Ultras Dota Pro League  2026-2027,9906210,Teiko,9397016,Elite Eclipse,radiant,2407,0,29,45,4,11,0,2,0,6,20275.0,1796792683.0,True,32.0,ok,,opendota_api,1.0,0.0,0.0,1.0
+9129505048,2026-12-09T04:08:11.000Z,2026,Ultras Dota Pro League  2026-2027,9397016,Elite Eclipse,9906210,Teiko,radiant,2376,0,25,56,5,8,0,2,1,4,20275.0,1796789291.0,True,26.0,ok,,opendota_api,1.0,1.0,0.0,1.0
+9129505048,2026-12-09T04:08:11.000Z,2026,Ultras Dota Pro League  2026-2027,9906210,Teiko,9397016,Elite Eclipse,dire,2376,1,56,25,8,5,2,0,4,1,20275.0,1796789291.0,True,26.0,ok,,opendota_api,0.0,0.0,1.0,1.0
+9129203675,2026-12-08T22:20:12.000Z,2026,Esportsprocircuit,10322407,4ikibamboni,10108655,Amaru Gaming,radiant,1801,0,12,42,1,7,0,1,0,2,20212.0,1796768412.0,True,19.0,ok,,opendota_api,1.0,0.0,0.0,1.0
+9129203675,2026-12-08T22:20:12.000Z,2026,Esportsprocircuit,10108655,Amaru Gaming,10322407,4ikibamboni,dire,1801,1,42,12,7,1,1,0,2,0,20212.0,1796768412.0,True,19.0,ok,,opendota_api,0.0,1.0,1.0,1.0
 9129124476,2026-12-08T21:16:39.000Z,2026,Esportsprocircuit,10322407,4ikibamboni,10108655,Amaru Gaming,radiant,2207,0,28,52,0,0,0,0,0,0,20212.0,1796764599.0,False,0.0,partial,missing_objectives,opendota_api,,,,1.0
 9129124476,2026-12-08T21:16:39.000Z,2026,Esportsprocircuit,10108655,Amaru Gaming,10322407,4ikibamboni,dire,2207,1,52,28,0,0,0,0,0,0,20212.0,1796764599.0,False,0.0,partial,missing_objectives,opendota_api,,,,1.0
 9129053431,2026-12-08T20:29:06.000Z,2026,EPL Masters 2026,10323249,Red John,9600141,Zero Tenacity,dire,1663,0,11,45,1,8,0,1,0,4,19944.0,1796761746.0,True,18.0,ok,,opendota_api,0.0,0.0,0.0,1.0
@@ -79,6 +87,8 @@ match_id,date,year,league,team_id,teamname,opp_team_id,opp_teamname,side,duratio
 9127511877,2026-12-08T05:01:48.000Z,2026,EPL World Series: Southeast Asia 2026-2027 Season,9546449,Yangon Galacticos,10363978,Su4 Gaming,dire,1238,1,20,8,2,3,0,0,0,0,20277.0,1796706108.0,True,11.0,ok,,opendota_api,1.0,0.0,,1.0
 9127510467,2026-12-08T05:00:16.000Z,2026,Ultras Dota Pro League  2026-2027,9545682,Dominion,9471435,Teiko,radiant,1572,1,53,26,6,2,1,0,1,0,20275.0,1796706016.0,True,16.0,ok,,opendota_api,1.0,0.0,1.0,1.0
 9127510467,2026-12-08T05:00:16.000Z,2026,Ultras Dota Pro League  2026-2027,9471435,Teiko,9545682,Dominion,dire,1572,0,26,53,2,6,0,1,0,1,20275.0,1796706016.0,True,16.0,ok,,opendota_api,0.0,1.0,0.0,1.0
+9127477467,2026-12-08T04:24:17.000Z,2026,EPL World Series: Southeast Asia 2026-2027 Season,10363978,Su4 Gaming,9546449,Yangon Galacticos,dire,3394,0,0,0,6,8,0,0,0,2,20277.0,1796703857.0,True,17.0,ok,,opendota_api,,1.0,,1.0
+9127477467,2026-12-08T04:24:17.000Z,2026,EPL World Series: Southeast Asia 2026-2027 Season,9546449,Yangon Galacticos,10363978,Su4 Gaming,radiant,3394,1,0,0,8,6,0,0,2,0,20277.0,1796703857.0,True,17.0,ok,,opendota_api,,0.0,,1.0
 9127455438,2026-12-08T04:02:05.000Z,2026,Ultras Dota Pro League  2026-2027,9545682,Dominion,9471435,Teiko,dire,2454,0,28,44,2,9,0,2,0,5,20275.0,1796702525.0,True,24.0,ok,,opendota_api,1.0,1.0,0.0,1.0
 9127455438,2026-12-08T04:02:05.000Z,2026,Ultras Dota Pro League  2026-2027,9471435,Teiko,9545682,Dominion,radiant,2454,1,44,28,9,2,2,0,5,0,20275.0,1796702525.0,True,24.0,ok,,opendota_api,0.0,0.0,1.0,1.0
 9127029492,2026-12-07T20:49:39.000Z,2026,Esportsprocircuit,10108655,Amaru Gaming,10212329,Team Synapse,dire,1483,0,15,36,1,9,0,1,0,4,20212.0,1796676579.0,True,24.0,ok,,opendota_api,0.0,0.0,0.0,1.0

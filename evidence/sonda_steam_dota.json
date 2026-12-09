@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-08T22:03:52+00:00",
+ "quando": "2026-12-09T07:06:05+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9127609287,
-  "data": "2026-12-08T06:49:41.000Z"
+  "match_id": 9129124476,
+  "data": "2026-12-08T21:16:39.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -28,14 +28,20 @@
  "GetMatchHistory_por_liga": {
   "20275": {
    "status": 200,
-   "partidas": 44,
-   "mais_novas_que_a_base": 12,
+   "partidas": 46,
+   "mais_novas_que_a_base": 3,
    "resultado": 1
   },
   "20277": {
    "status": 200,
    "partidas": 56,
    "mais_novas_que_a_base": 0,
+   "resultado": 1
+  },
+  "20212": {
+   "status": 200,
+   "partidas": 54,
+   "mais_novas_que_a_base": 1,
    "resultado": 1
   }
  },
@@ -62,8 +68,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 15,
-  "com_scoreboard": 14,
+  "jogos": 12,
+  "com_scoreboard": 11,
   "estrutura_jogo": {
    "players": [
     {
@@ -94,7 +100,7 @@
    "dire_series_wins": "int",
    "series_type": "int",
    "scoreboard": {
-    "duration": "float",
+    "duration": "int",
     "roshan_respawn_timer": "int",
     "radiant": {
      "score": "int",
@@ -107,9 +113,6 @@
       "dict"
      ],
      "players": [
-      "dict"
-     ],
-     "abilities": [
       "dict"
      ]
     },
@@ -125,54 +128,51 @@
      ],
      "players": [
       "dict"
-     ],
-     "abilities": [
-      "dict"
      ]
     }
    }
   },
-  "lidos_pelo_app": 12,
+  "lidos_pelo_app": 6,
   "exemplo_lido": {
-   "radiant": "Vitality Warriors",
-   "dire": "CrimsonSky",
+   "radiant": "ВГУВT(А)",
+   "dire": "Финансовый Университет (Б)",
    "picks": [
     [
-     "80",
-     "23",
-     "35",
-     "9",
-     "5"
+     "50",
+     "30",
+     "60",
+     "90",
+     "138"
     ],
     [
-     "11",
-     "1",
+     "59",
+     "123",
+     "145",
      "21",
-     "136",
-     "112"
+     "107"
     ]
    ],
    "bans": [
     [
      "75",
-     "30",
-     "22",
-     "39",
-     "138",
-     "81",
-     "12"
+     "34",
+     "2",
+     "77",
+     "111",
+     "104",
+     "16"
     ],
     [
-     "19",
-     "83",
-     "100",
-     "108",
-     "85",
-     "42",
-     "70"
+     "68",
+     "102",
+     "62",
+     "69",
+     "47",
+     "109",
+     "36"
     ]
    ],
-   "duracao": 1301.6334228515625
+   "duracao": 0.0
   }
  }
 }

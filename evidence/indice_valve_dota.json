@@ -1,10 +1,17 @@
 {
- "quando": "2026-12-08T22:19:17+00:00",
+ "quando": "2026-12-09T07:20:17+00:00",
  "janela_dias": 60,
  "fantasmas_fora_do_modelo": {
   "motivo": "sala sem jogo: 10+ min e 0 abates dos dois lados",
-  "total": 157,
+  "total": 158,
   "partidas": [
+   {
+    "match_id": 9127477467,
+    "data": "2026-12-08T04:24",
+    "liga": "EPL World Series: Southeast Asia 2026-2027 Season",
+    "times": "Yangon Galacticos x Su4 Gaming",
+    "minutos": 56
+   },
    {
     "match_id": 9126475842,
     "data": "2026-12-07T16:09",
@@ -1112,88 +1119,88 @@
   "so_opendota": 0,
   "so_valve": 55,
   "liga_sem_resposta": [],
-  "ok": 1,
+  "ok": 0,
   "fantasma": 0,
   "sem_dados": 66,
   "adiadas_cota": 0,
-  "conferidas": 67,
-  "trazidas": 1
+  "conferidas": 66,
+  "trazidas": 0
  },
  "partidas": {
   "9116081889": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9115955380": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9114504272": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9114454454": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9114392098": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9114389438": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9114334807": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
@@ -1212,12 +1219,12 @@
   "9104879041": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "opendota",
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "partida sem os dois times identificados na OpenDota"
   },
@@ -1272,69 +1279,69 @@
   "9084406200": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9084344002": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9084287880": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9080117821": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "opendota",
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "partida sem os dois times identificados na OpenDota"
   },
   "9080041510": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "opendota",
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "partida sem os dois times identificados na OpenDota"
   },
   "9079911997": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "opendota",
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "partida sem os dois times identificados na OpenDota"
   },
@@ -1365,66 +1372,66 @@
   "9067047504": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9067043534": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9066996387": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9066944023": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9066925825": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9066811423": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
@@ -1443,237 +1450,237 @@
   "9061001208": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9060949831": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9060876487": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9059220402": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9059159466": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9058122019": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9058041018": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9058031550": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9057936408": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "opendota",
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "partida sem os dois times identificados na OpenDota"
   },
   "9057877432": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "opendota",
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "partida sem os dois times identificados na OpenDota"
   },
   "9056743969": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "opendota",
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "partida sem os dois times identificados na OpenDota"
   },
   "9056665620": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "opendota",
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "partida sem os dois times identificados na OpenDota"
   },
   "9056571277": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "opendota",
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "partida sem os dois times identificados na OpenDota"
   },
   "9056448994": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "opendota",
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "partida sem os dois times identificados na OpenDota"
   },
   "9052535141": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9052528307": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9052410835": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9052352730": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9051070407": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9048971161": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9048923034": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
@@ -1704,22 +1711,22 @@
   "9046014676": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9045949231": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
@@ -1738,11 +1745,11 @@
   "9044510558": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
@@ -1761,154 +1768,154 @@
   "9043406056": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9043321157": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9043313895": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9043238306": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9043149122": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9042997261": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9042874481": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9041819576": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9041723541": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9041717453": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9041639432": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9041548619": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9041545342": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9041475142": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
@@ -1926,78 +1933,78 @@
   "9040251955": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9040138653": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9040131877": {
    "liga": 20359,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "opendota",
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "partida sem os dois times identificados na OpenDota"
   },
   "9039842503": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9039735053": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9039676289": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9039374855": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
@@ -2028,11 +2035,11 @@
   "9127911531": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T22:19:17+00:00",
-   "tentativas": 1,
+   "tentativas": 2,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "ultima_vez": "2026-12-09T07:20:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
