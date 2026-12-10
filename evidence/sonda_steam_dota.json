@@ -1,48 +1,16 @@
 {
- "quando": "2026-12-09T07:06:05+00:00",
+ "quando": "2026-12-10T01:05:24+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9129124476,
-  "data": "2026-12-08T21:16:39.000Z"
- },
- "estrutura_history": {
-  "series_id": "int",
-  "series_type": "int",
-  "match_id": "int",
-  "match_seq_num": "int",
-  "start_time": "int",
-  "lobby_type": "int",
-  "radiant_team_id": "int",
-  "dire_team_id": "int",
-  "players": [
-   {
-    "account_id": "int",
-    "player_slot": "int",
-    "team_number": "int",
-    "team_slot": "int",
-    "hero_id": "int",
-    "hero_variant": "int"
-   }
-  ]
+  "match_id": 9129602677,
+  "data": "2026-12-09T06:05:19.000Z"
  },
  "GetMatchHistory_por_liga": {
   "20275": {
-   "status": 200,
-   "partidas": 46,
-   "mais_novas_que_a_base": 3,
-   "resultado": 1
-  },
-  "20277": {
-   "status": 200,
-   "partidas": 56,
+   "status": 503,
+   "partidas": 0,
    "mais_novas_que_a_base": 0,
-   "resultado": 1
-  },
-  "20212": {
-   "status": 200,
-   "partidas": 54,
-   "mais_novas_que_a_base": 1,
-   "resultado": 1
+   "resultado": null
   }
  },
  "GetMatchDetails": {
@@ -68,8 +36,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 12,
-  "com_scoreboard": 11,
+  "jogos": 9,
+  "com_scoreboard": 0,
   "estrutura_jogo": {
    "players": [
     {
@@ -98,81 +66,9 @@
    "stream_delay_s": "int",
    "radiant_series_wins": "int",
    "dire_series_wins": "int",
-   "series_type": "int",
-   "scoreboard": {
-    "duration": "int",
-    "roshan_respawn_timer": "int",
-    "radiant": {
-     "score": "int",
-     "tower_state": "int",
-     "barracks_state": "int",
-     "picks": [
-      "dict"
-     ],
-     "bans": [
-      "dict"
-     ],
-     "players": [
-      "dict"
-     ]
-    },
-    "dire": {
-     "score": "int",
-     "tower_state": "int",
-     "barracks_state": "int",
-     "picks": [
-      "dict"
-     ],
-     "bans": [
-      "dict"
-     ],
-     "players": [
-      "dict"
-     ]
-    }
-   }
+   "series_type": "int"
   },
-  "lidos_pelo_app": 6,
-  "exemplo_lido": {
-   "radiant": "ВГУВT(А)",
-   "dire": "Финансовый Университет (Б)",
-   "picks": [
-    [
-     "50",
-     "30",
-     "60",
-     "90",
-     "138"
-    ],
-    [
-     "59",
-     "123",
-     "145",
-     "21",
-     "107"
-    ]
-   ],
-   "bans": [
-    [
-     "75",
-     "34",
-     "2",
-     "77",
-     "111",
-     "104",
-     "16"
-    ],
-    [
-     "68",
-     "102",
-     "62",
-     "69",
-     "47",
-     "109",
-     "36"
-    ]
-   ],
-   "duracao": 0.0
-  }
+  "lidos_pelo_app": 0,
+  "exemplo_lido": null
  }
 }

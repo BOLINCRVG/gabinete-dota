@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-09T07:20:17+00:00",
+ "quando": "2026-12-10T01:14:15+00:00",
  "janela_dias": 60,
  "fantasmas_fora_do_modelo": {
   "motivo": "sala sem jogo: 10+ min e 0 abates dos dois lados",
@@ -1119,90 +1119,90 @@
   "so_opendota": 0,
   "so_valve": 55,
   "liga_sem_resposta": [],
-  "ok": 0,
-  "fantasma": 0,
+  "ok": 22,
+  "fantasma": 1,
   "sem_dados": 66,
   "adiadas_cota": 0,
-  "conferidas": 66,
-  "trazidas": 0
+  "conferidas": 89,
+  "trazidas": 22
  },
  "partidas": {
   "9116081889": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9115955380": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9114504272": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9114454454": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9114392098": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9114389438": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9114334807": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9107613832": {
    "liga": 20208,
@@ -1219,14 +1219,14 @@
   "9104879041": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "opendota",
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "partida sem os dois times identificados na OpenDota"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "partida sem os dois times identificados na OpenDota — desisti depois de 5 rodadas"
   },
   "9100301435": {
    "liga": 20208,
@@ -1279,71 +1279,71 @@
   "9084406200": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9084344002": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9084287880": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9080117821": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "opendota",
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "partida sem os dois times identificados na OpenDota"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "partida sem os dois times identificados na OpenDota — desisti depois de 5 rodadas"
   },
   "9080041510": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "opendota",
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "partida sem os dois times identificados na OpenDota"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "partida sem os dois times identificados na OpenDota — desisti depois de 5 rodadas"
   },
   "9079911997": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "opendota",
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "partida sem os dois times identificados na OpenDota"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "partida sem os dois times identificados na OpenDota — desisti depois de 5 rodadas"
   },
   "9075936153": {
    "liga": 18631,
@@ -1372,68 +1372,68 @@
   "9067047504": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9067043534": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9066996387": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9066944023": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9066925825": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9066811423": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9063021372": {
    "liga": 17508,
@@ -1450,239 +1450,239 @@
   "9061001208": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9060949831": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9060876487": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9059220402": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9059159466": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9058122019": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9058041018": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9058031550": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9057936408": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "opendota",
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "partida sem os dois times identificados na OpenDota"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "partida sem os dois times identificados na OpenDota — desisti depois de 5 rodadas"
   },
   "9057877432": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "opendota",
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "partida sem os dois times identificados na OpenDota"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "partida sem os dois times identificados na OpenDota — desisti depois de 5 rodadas"
   },
   "9056743969": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "opendota",
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "partida sem os dois times identificados na OpenDota"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "partida sem os dois times identificados na OpenDota — desisti depois de 5 rodadas"
   },
   "9056665620": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "opendota",
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "partida sem os dois times identificados na OpenDota"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "partida sem os dois times identificados na OpenDota — desisti depois de 5 rodadas"
   },
   "9056571277": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "opendota",
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "partida sem os dois times identificados na OpenDota"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "partida sem os dois times identificados na OpenDota — desisti depois de 5 rodadas"
   },
   "9056448994": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "opendota",
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "partida sem os dois times identificados na OpenDota"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "partida sem os dois times identificados na OpenDota — desisti depois de 5 rodadas"
   },
   "9052535141": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9052528307": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9052410835": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9052352730": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9051070407": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9048971161": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9048923034": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9047697078": {
    "liga": 20406,
@@ -1711,24 +1711,24 @@
   "9046014676": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9045949231": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9044675257": {
    "liga": 20411,
@@ -1745,13 +1745,13 @@
   "9044510558": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9043963625": {
    "liga": 20359,
@@ -1768,156 +1768,156 @@
   "9043406056": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9043321157": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9043313895": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9043238306": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9043149122": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9042997261": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9042874481": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9041819576": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9041723541": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9041717453": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9041639432": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9041548619": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9041545342": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9041475142": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9040442692": {
    "liga": 19102,
@@ -1933,80 +1933,80 @@
   "9040251955": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9040138653": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9040131877": {
    "liga": 20359,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "opendota",
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "partida sem os dois times identificados na OpenDota"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "partida sem os dois times identificados na OpenDota — desisti depois de 5 rodadas"
   },
   "9039842503": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9039735053": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9039676289": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9039374855": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T00:16:24+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9127511877": {
    "liga": 20277,
@@ -2035,11 +2035,11 @@
   "9127911531": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T22:19:17+00:00",
-   "tentativas": 2,
+   "tentativas": 3,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-09T07:20:17+00:00",
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
@@ -2052,6 +2052,282 @@
     "valve"
    ],
    "ultima_vez": "2026-12-08T22:19:17+00:00",
+   "situacao": "ok",
+   "motivo": "jogo de verdade que faltava na base"
+  },
+  "9130946865": {
+   "liga": 20275,
+   "primeira_vez": "2026-12-10T01:14:15+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "opendota",
+    "valve"
+   ],
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "ok",
+   "motivo": "jogo de verdade que faltava na base"
+  },
+  "9130925148": {
+   "liga": 20212,
+   "primeira_vez": "2026-12-10T01:14:15+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "opendota",
+    "valve"
+   ],
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "ok",
+   "motivo": "jogo de verdade que faltava na base"
+  },
+  "9130861850": {
+   "liga": 20275,
+   "primeira_vez": "2026-12-10T01:14:15+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "opendota",
+    "valve"
+   ],
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "ok",
+   "motivo": "jogo de verdade que faltava na base"
+  },
+  "9130788258": {
+   "liga": 20212,
+   "primeira_vez": "2026-12-10T01:14:15+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "opendota",
+    "valve"
+   ],
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "ok",
+   "motivo": "jogo de verdade que faltava na base"
+  },
+  "9130749212": {
+   "liga": 20212,
+   "primeira_vez": "2026-12-10T01:14:15+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "opendota",
+    "valve"
+   ],
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "fantasma",
+   "motivo": "sala sem jogo: 53 min e 0 abates dos dois lados (não é partida)"
+  },
+  "9130652189": {
+   "liga": 20275,
+   "primeira_vez": "2026-12-10T01:14:15+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "opendota",
+    "valve"
+   ],
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "ok",
+   "motivo": "jogo de verdade que faltava na base"
+  },
+  "9130554031": {
+   "liga": 20212,
+   "primeira_vez": "2026-12-10T01:14:15+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "opendota",
+    "valve"
+   ],
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "ok",
+   "motivo": "jogo de verdade que faltava na base"
+  },
+  "9130489683": {
+   "liga": 20275,
+   "primeira_vez": "2026-12-10T01:14:15+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "opendota",
+    "valve"
+   ],
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "ok",
+   "motivo": "jogo de verdade que faltava na base"
+  },
+  "9130400788": {
+   "liga": 20212,
+   "primeira_vez": "2026-12-10T01:14:15+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "opendota",
+    "valve"
+   ],
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "ok",
+   "motivo": "jogo de verdade que faltava na base"
+  },
+  "9130339338": {
+   "liga": 20275,
+   "primeira_vez": "2026-12-10T01:14:15+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "opendota",
+    "valve"
+   ],
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "ok",
+   "motivo": "jogo de verdade que faltava na base"
+  },
+  "9130192350": {
+   "liga": 20212,
+   "primeira_vez": "2026-12-10T01:14:15+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "opendota",
+    "valve"
+   ],
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "ok",
+   "motivo": "jogo de verdade que faltava na base"
+  },
+  "9130177335": {
+   "liga": 20275,
+   "primeira_vez": "2026-12-10T01:14:15+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "opendota",
+    "valve"
+   ],
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "ok",
+   "motivo": "jogo de verdade que faltava na base"
+  },
+  "9130041470": {
+   "liga": 20275,
+   "primeira_vez": "2026-12-10T01:14:15+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "opendota",
+    "valve"
+   ],
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "ok",
+   "motivo": "jogo de verdade que faltava na base"
+  },
+  "9130015906": {
+   "liga": 20212,
+   "primeira_vez": "2026-12-10T01:14:15+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "opendota",
+    "valve"
+   ],
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "ok",
+   "motivo": "jogo de verdade que faltava na base"
+  },
+  "9129941079": {
+   "liga": 20277,
+   "primeira_vez": "2026-12-10T01:14:15+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "opendota",
+    "valve"
+   ],
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "ok",
+   "motivo": "jogo de verdade que faltava na base"
+  },
+  "9129918607": {
+   "liga": 20275,
+   "primeira_vez": "2026-12-10T01:14:15+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "opendota",
+    "valve"
+   ],
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "ok",
+   "motivo": "jogo de verdade que faltava na base"
+  },
+  "9129850937": {
+   "liga": 20275,
+   "primeira_vez": "2026-12-10T01:14:15+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "opendota",
+    "valve"
+   ],
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "ok",
+   "motivo": "jogo de verdade que faltava na base"
+  },
+  "9129847176": {
+   "liga": 20212,
+   "primeira_vez": "2026-12-10T01:14:15+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "opendota",
+    "valve"
+   ],
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "ok",
+   "motivo": "jogo de verdade que faltava na base"
+  },
+  "9129837769": {
+   "liga": 20277,
+   "primeira_vez": "2026-12-10T01:14:15+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "opendota",
+    "valve"
+   ],
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "ok",
+   "motivo": "jogo de verdade que faltava na base"
+  },
+  "9129780088": {
+   "liga": 20275,
+   "primeira_vez": "2026-12-10T01:14:15+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "opendota",
+    "valve"
+   ],
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "ok",
+   "motivo": "jogo de verdade que faltava na base"
+  },
+  "9129778645": {
+   "liga": 20212,
+   "primeira_vez": "2026-12-10T01:14:15+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "opendota",
+    "valve"
+   ],
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "ok",
+   "motivo": "jogo de verdade que faltava na base"
+  },
+  "9129710981": {
+   "liga": 20275,
+   "primeira_vez": "2026-12-10T01:14:15+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "opendota",
+    "valve"
+   ],
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "situacao": "ok",
+   "motivo": "jogo de verdade que faltava na base"
+  },
+  "9129657387": {
+   "liga": 20275,
+   "primeira_vez": "2026-12-10T01:14:15+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "opendota",
+    "valve"
+   ],
+   "ultima_vez": "2026-12-10T01:14:15+00:00",
    "situacao": "ok",
    "motivo": "jogo de verdade que faltava na base"
   }
