@@ -1,10 +1,17 @@
 {
- "quando": "2026-12-10T01:14:15+00:00",
+ "quando": "2026-12-10T11:01:17+00:00",
  "janela_dias": 60,
  "fantasmas_fora_do_modelo": {
   "motivo": "sala sem jogo: 10+ min e 0 abates dos dois lados",
-  "total": 158,
+  "total": 159,
   "partidas": [
+   {
+    "match_id": 9130749212,
+    "data": "2026-12-09T18:00",
+    "liga": "Esportsprocircuit",
+    "times": "Amaru Gaming x Hokori",
+    "minutos": 53
+   },
    {
     "match_id": 9127477467,
     "data": "2026-12-08T04:24",
@@ -1117,14 +1124,14 @@
  "ultima_rodada": {
   "ligas": 27,
   "so_opendota": 0,
-  "so_valve": 55,
+  "so_valve": 1,
   "liga_sem_resposta": [],
-  "ok": 22,
-  "fantasma": 1,
-  "sem_dados": 66,
+  "ok": 0,
+  "fantasma": 0,
+  "sem_dados": 1,
   "adiadas_cota": 0,
-  "conferidas": 89,
-  "trazidas": 22
+  "conferidas": 2,
+  "trazidas": 0
  },
  "partidas": {
   "9116081889": {
@@ -2035,11 +2042,11 @@
   "9127911531": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T22:19:17+00:00",
-   "tentativas": 3,
+   "tentativas": 4,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-10T01:14:15+00:00",
+   "ultima_vez": "2026-12-10T11:01:17+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },

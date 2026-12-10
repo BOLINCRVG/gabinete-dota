@@ -1,16 +1,48 @@
 {
- "quando": "2026-12-10T01:05:24+00:00",
+ "quando": "2026-12-10T10:46:43+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9129602677,
-  "data": "2026-12-09T06:05:19.000Z"
+  "match_id": 9131096384,
+  "data": "2026-12-09T21:21:44.000Z"
+ },
+ "estrutura_history": {
+  "series_id": "int",
+  "series_type": "int",
+  "match_id": "int",
+  "match_seq_num": "int",
+  "start_time": "int",
+  "lobby_type": "int",
+  "radiant_team_id": "int",
+  "dire_team_id": "int",
+  "players": [
+   {
+    "account_id": "int",
+    "player_slot": "int",
+    "team_number": "int",
+    "team_slot": "int",
+    "hero_id": "int",
+    "hero_variant": "int"
+   }
+  ]
  },
  "GetMatchHistory_por_liga": {
   "20275": {
-   "status": 503,
-   "partidas": 0,
+   "status": 200,
+   "partidas": 49,
+   "mais_novas_que_a_base": 6,
+   "resultado": 1
+  },
+  "20212": {
+   "status": 200,
+   "partidas": 56,
+   "mais_novas_que_a_base": 1,
+   "resultado": 1
+  },
+  "19944": {
+   "status": 200,
+   "partidas": 59,
    "mais_novas_que_a_base": 0,
-   "resultado": null
+   "resultado": 1
   }
  },
  "GetMatchDetails": {
@@ -36,8 +68,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 9,
-  "com_scoreboard": 0,
+  "jogos": 10,
+  "com_scoreboard": 8,
   "estrutura_jogo": {
    "players": [
     {
@@ -66,9 +98,87 @@
    "stream_delay_s": "int",
    "radiant_series_wins": "int",
    "dire_series_wins": "int",
-   "series_type": "int"
+   "series_type": "int",
+   "scoreboard": {
+    "duration": "float",
+    "roshan_respawn_timer": "int",
+    "radiant": {
+     "score": "int",
+     "tower_state": "int",
+     "barracks_state": "int",
+     "picks": [
+      "dict"
+     ],
+     "bans": [
+      "dict"
+     ],
+     "players": [
+      "dict"
+     ],
+     "abilities": [
+      "dict"
+     ]
+    },
+    "dire": {
+     "score": "int",
+     "tower_state": "int",
+     "barracks_state": "int",
+     "picks": [
+      "dict"
+     ],
+     "bans": [
+      "dict"
+     ],
+     "players": [
+      "dict"
+     ],
+     "abilities": [
+      "dict"
+     ]
+    }
+   }
   },
-  "lidos_pelo_app": 0,
-  "exemplo_lido": null
+  "lidos_pelo_app": 5,
+  "exemplo_lido": {
+   "radiant": "4ikibamboni",
+   "dire": "Troll division",
+   "picks": [
+    [
+     "145",
+     "126",
+     "38",
+     "21",
+     "37"
+    ],
+    [
+     "105",
+     "63",
+     "50",
+     "135",
+     "49"
+    ]
+   ],
+   "bans": [
+    [
+     "65",
+     "102",
+     "16",
+     "77",
+     "56",
+     "19",
+     "7"
+    ],
+    [
+     "79",
+     "114",
+     "66",
+     "119",
+     "62",
+     "97",
+     "78"
+    ]
+   ],
+   "duracao": 154.066650390625
+  }
  }
 }

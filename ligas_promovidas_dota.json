@@ -1,6 +1,6 @@
 {
  "_como": "ligas que a OpenDota marca fora de professional/premium; promovida = entra no produto como professional (ligas_dota.classificar). acompanhar = ligas cujas partidas o robo traz pelo /leagues/{id}/matchIds. julgadas = ligas ja olhadas pela varredura.",
- "gerado_em": "2026-12-09T07:18:10",
+ "gerado_em": "2026-12-10T10:59:22",
  "ligas": {
   "16110": {
    "nome": "Dota 2 Space League",
@@ -402,9 +402,9 @@
   "20212": {
    "nome": "Esportsprocircuit",
    "tier": "excluded",
-   "partidas": 288,
-   "pct_pro": 31.9,
-   "ate": "2026-12-08",
+   "partidas": 298,
+   "pct_pro": 32.0,
+   "ate": "2026-12-10",
    "promovida": false,
    "motivo": "liga de nível mais baixo: 32% de times profissionais (corte: 50%)",
    "nivel_baixo": true
@@ -422,11 +422,11 @@
   "20275": {
    "nome": "Ultras Dota Pro League  2026-2027",
    "tier": "excluded",
-   "partidas": 558,
-   "pct_pro": 51.8,
-   "ate": "2026-12-09",
+   "partidas": 576,
+   "pct_pro": 51.6,
+   "ate": "2026-12-10",
    "promovida": true,
-   "motivo": "52% das participacoes sao de times do universo profissional (558 partidas; rodada 2)"
+   "motivo": "52% das participacoes sao de times do universo profissional (576 partidas; rodada 2)"
   },
   "20276": {
    "nome": "European Pro League  2026-2027 Season",
@@ -440,11 +440,11 @@
   "20277": {
    "nome": "EPL World Series: Southeast Asia 2026-2027 Season",
    "tier": "excluded",
-   "partidas": 107,
-   "pct_pro": 57.5,
-   "ate": "2026-12-08",
+   "partidas": 111,
+   "pct_pro": 57.2,
+   "ate": "2026-12-10",
    "promovida": true,
-   "motivo": "58% das participacoes sao de times do universo profissional (107 partidas; rodada 2)"
+   "motivo": "57% das participacoes sao de times do universo profissional (111 partidas; rodada 2)"
   },
   "20334": {
    "nome": "NEXUS SERIES II",
@@ -880,7 +880,7 @@
   },
   "20424": {
    "nome": "Narod streamers",
-   "ids": 1,
+   "ids": 6,
    "time_pro": false
   },
   "20423": {
@@ -995,7 +995,7 @@
   },
   "20396": {
    "nome": "新和电竞 DOTA2 联赛 Xinhe League",
-   "ids": 2,
+   "ids": 4,
    "time_pro": false
   },
   "20394": {
