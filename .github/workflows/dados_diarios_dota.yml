@@ -264,6 +264,7 @@ jobs:
           fi
           git add data.csv CSV_DIARIO CSV_HISTORICO CSV_DOTA ligas_promovidas_dota.json picks_dota.jsonl camada_draft_dota.json nomes_jogadores_dota.json posicoes_jogadores_dota.json uniao_ids_dota.json forma_recente_dota.json ml_artifact.json team_api_cache.json league_tiers.csv timeline_snapshots.csv elencos_times_dota.json escalacoes_dota.json nota_jogadores_dota.json evidence
           git add -f evidence/contrato_dados_dota.json
+          git add -f evidence/canario_candidato.json 2>/dev/null || true   # evidence/* e ignorado
           git add -f evidence/indice_valve_dota.json 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "nada novo hoje — sem commit"
