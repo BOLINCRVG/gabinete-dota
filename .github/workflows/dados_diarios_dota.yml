@@ -249,6 +249,11 @@ jobs:
         run: |
           git config user.name "Robo Gabinete Dota"
           git config user.email "robo@gabinete.local"
+          # CATRACA (10/12/2026): o modelo de hoje que passou na trava de qualidade vira o "candidato de
+          # ontem" da proxima rodada -- mesmo se o canario o barrou (ver tools/canario_modelo.py).
+          if [ "${{ steps.portao.outcome }}" = "success" ]; then
+            cp ml_artifact.json evidence/canario_candidato.json
+          fi
           if [ "${{ steps.canario.outcome }}" != "success" ]; then
             echo "::warning::Canario BARROU: o modelo novo mudou demais as previsoes; os dados saem, o modelo publicado continua o anterior."
             git checkout HEAD -- ml_artifact.json

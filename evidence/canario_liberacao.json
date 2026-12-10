@@ -1,6 +1,6 @@
 {
- "ate": "2026-11-17",
- "autorizado_por": "ele, no chat em 16/11/2026 ('Sim', a pergunta: liberar o canario por 2 dias)",
- "motivo": "Entraram as ligas reais que a OpenDota marca excluded (European Pro League, Ultras, CCT, Asgard...): milhares de jogos que faltavam. Nos 500 jogos do canario, 452 tem time que ganhou 5+ partidas dessas ligas: mudanca grande em 20,1% deles; nos outros 48, 6,2% (abaixo do teto de 10%). Cego (holdout de 30 dias, mesmos jogos das ligas que ja eram profissionais): modelo com as ligas +0,0008 IC95 [-0,0027; +0,0042], sem piora. O portao de qualidade (mesmos torneios) aprovou.",
- "medicao": "scratchpad canario_explicar.py e medir_modelo_promovidas.py (16/11/2026)"
+ "ate": "2026-12-12",
+ "autorizado_por": "ele, no chat em 10/12/2026 ('e sobre o canario do Dota, pode liberar e corrigir')",
+ "motivo": "O canario barrou o modelo todo dia de 28/11 a 10/12 (catraca: a referencia era o publicado de 27/11, congelado). Diagnostico 08/12: publicado x hoje mediana |dp| 0,085, 29,8% > 0,15; mesma data de corte 0,013 (a diferenca vem dos dados corrigidos depois: salas fantasma, IDs unidos, conferente) + 12 dias de DreamLeague/BLAST. A trava de qualidade aprovou o modelo novo (mesmos torneios 0,6304 -> 0,6285). A partir de 13/12 vale a correcao: perto do candidato de ontem tambem passa.",
+ "medicao": "scratchpad canario_diag.sh (08/12/2026)"
 }
