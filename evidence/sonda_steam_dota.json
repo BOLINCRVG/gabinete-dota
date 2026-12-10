@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-10T10:46:43+00:00",
+ "quando": "2026-12-10T21:52:04+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9131096384,
-  "data": "2026-12-09T21:21:44.000Z"
+  "match_id": 9131941339,
+  "data": "2026-12-10T09:46:07.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -28,20 +28,20 @@
  "GetMatchHistory_por_liga": {
   "20275": {
    "status": 200,
-   "partidas": 49,
-   "mais_novas_que_a_base": 6,
+   "partidas": 48,
+   "mais_novas_que_a_base": 10,
+   "resultado": 1
+  },
+  "20277": {
+   "status": 200,
+   "partidas": 55,
+   "mais_novas_que_a_base": 2,
    "resultado": 1
   },
   "20212": {
    "status": 200,
-   "partidas": 56,
-   "mais_novas_que_a_base": 1,
-   "resultado": 1
-  },
-  "19944": {
-   "status": 200,
    "partidas": 59,
-   "mais_novas_que_a_base": 0,
+   "mais_novas_que_a_base": 9,
    "resultado": 1
   }
  },
@@ -68,8 +68,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 10,
-  "com_scoreboard": 8,
+  "jogos": 9,
+  "com_scoreboard": 9,
   "estrutura_jogo": {
    "players": [
     {
@@ -138,47 +138,47 @@
     }
    }
   },
-  "lidos_pelo_app": 5,
+  "lidos_pelo_app": 7,
   "exemplo_lido": {
-   "radiant": "4ikibamboni",
-   "dire": "Troll division",
+   "radiant": "Team hunzy",
+   "dire": "Team Rеmember",
    "picks": [
     [
-     "145",
-     "126",
-     "38",
-     "21",
-     "37"
+     "57",
+     "42",
+     "13",
+     "101",
+     "79"
     ],
     [
-     "105",
-     "63",
-     "50",
-     "135",
-     "49"
+     "114",
+     "128",
+     "65",
+     "112",
+     "119"
     ]
    ],
    "bans": [
     [
-     "65",
+     "137",
+     "49",
      "102",
-     "16",
-     "77",
-     "56",
-     "19",
-     "7"
+     "7",
+     "30",
+     "93",
+     "1"
     ],
     [
-     "79",
-     "114",
-     "66",
-     "119",
+     "16",
+     "38",
      "62",
      "97",
-     "78"
+     "77",
+     "126",
+     "90"
     ]
    ],
-   "duracao": 154.066650390625
+   "duracao": 1420.16650390625
   }
  }
 }

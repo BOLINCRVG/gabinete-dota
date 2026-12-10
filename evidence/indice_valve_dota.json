@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-10T11:01:17+00:00",
+ "quando": "2026-12-10T22:09:09+00:00",
  "janela_dias": 60,
  "fantasmas_fora_do_modelo": {
   "motivo": "sala sem jogo: 10+ min e 0 abates dos dois lados",
@@ -1124,13 +1124,13 @@
  "ultima_rodada": {
   "ligas": 27,
   "so_opendota": 0,
-  "so_valve": 1,
+  "so_valve": 2,
   "liga_sem_resposta": [],
   "ok": 0,
   "fantasma": 0,
-  "sem_dados": 1,
+  "sem_dados": 4,
   "adiadas_cota": 0,
-  "conferidas": 2,
+  "conferidas": 4,
   "trazidas": 0
  },
  "partidas": {
@@ -2042,13 +2042,13 @@
   "9127911531": {
    "liga": 20411,
    "primeira_vez": "2026-12-08T22:19:17+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-10T11:01:17+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-10T22:09:09+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9127556357": {
    "liga": 20277,
@@ -2337,6 +2337,41 @@
    "ultima_vez": "2026-12-10T01:14:15+00:00",
    "situacao": "ok",
    "motivo": "jogo de verdade que faltava na base"
+  },
+  "9132816971": {
+   "liga": 20411,
+   "primeira_vez": "2026-12-10T22:09:09+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "valve"
+   ],
+   "ultima_vez": "2026-12-10T22:09:09+00:00",
+   "situacao": "sem_dados",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+  },
+  "9132666660": {
+   "liga": 20411,
+   "primeira_vez": "2026-12-10T22:09:09+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "opendota",
+    "valve"
+   ],
+   "ultima_vez": "2026-12-10T22:09:09+00:00",
+   "situacao": "sem_dados",
+   "motivo": "partida sem os dois times identificados na OpenDota"
+  },
+  "9132477688": {
+   "liga": 20411,
+   "primeira_vez": "2026-12-10T22:09:09+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "opendota",
+    "valve"
+   ],
+   "ultima_vez": "2026-12-10T22:09:09+00:00",
+   "situacao": "sem_dados",
+   "motivo": "partida sem os dois times identificados na OpenDota"
   }
  }
 }
