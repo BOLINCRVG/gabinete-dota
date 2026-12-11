@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-10T21:52:04+00:00",
+ "quando": "2026-12-11T03:49:41+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9131941339,
-  "data": "2026-12-10T09:46:07.000Z"
+  "match_id": 9133563308,
+  "data": "2026-12-10T20:51:36.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -29,19 +29,19 @@
   "20275": {
    "status": 200,
    "partidas": 48,
-   "mais_novas_que_a_base": 10,
+   "mais_novas_que_a_base": 1,
    "resultado": 1
   },
   "20277": {
    "status": 200,
    "partidas": 55,
-   "mais_novas_que_a_base": 2,
+   "mais_novas_que_a_base": 0,
    "resultado": 1
   },
   "20212": {
    "status": 200,
    "partidas": 59,
-   "mais_novas_que_a_base": 9,
+   "mais_novas_que_a_base": 0,
    "resultado": 1
   }
  },
@@ -68,8 +68,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 9,
-  "com_scoreboard": 9,
+  "jogos": 17,
+  "com_scoreboard": 17,
   "estrutura_jogo": {
    "players": [
     {
@@ -138,47 +138,47 @@
     }
    }
   },
-  "lidos_pelo_app": 7,
+  "lidos_pelo_app": 8,
   "exemplo_lido": {
-   "radiant": "Team hunzy",
-   "dire": "Team Rеmember",
+   "radiant": "Team eva",
+   "dire": "Team Fedlike",
    "picks": [
     [
-     "57",
-     "42",
-     "13",
-     "101",
-     "79"
+     "38",
+     "145",
+     "126",
+     "62",
+     "121"
     ],
     [
-     "114",
-     "128",
-     "65",
-     "112",
-     "119"
+     "44",
+     "21",
+     "16",
+     "131",
+     "5"
     ]
    ],
    "bans": [
     [
-     "137",
-     "49",
      "102",
+     "79",
+     "74",
+     "50",
+     "37",
      "7",
-     "30",
-     "93",
-     "1"
+     "19"
     ],
     [
-     "16",
-     "38",
-     "62",
-     "97",
+     "65",
      "77",
-     "126",
-     "90"
+     "114",
+     "68",
+     "97",
+     "54",
+     "1"
     ]
    ],
-   "duracao": 1420.16650390625
+   "duracao": 786.066650390625
   }
  }
 }
