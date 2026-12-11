@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-11T04:41:24",
+ "gerado_em": "2026-12-11T12:36:25",
  "reguas": [
   {
    "arquivo": "dota_scorecard.json",
@@ -19,32 +19,39 @@
    "arquivo": "regua_pinnacle_vencedor_dota.json",
    "rotulo": "(nao declarada)",
    "cadencia_dias": null,
-   "idade_dias": 16.7,
+   "idade_dias": 17.0,
    "estado": "frequencia nao declarada"
   },
   {
    "arquivo": "desempenho.json",
    "rotulo": "(nao declarada)",
    "cadencia_dias": null,
-   "idade_dias": 0.2,
-   "estado": "frequencia nao declarada"
-  },
-  {
-   "arquivo": "regua_28.json",
-   "rotulo": "(nao declarada)",
-   "cadencia_dias": null,
-   "idade_dias": 0.2,
+   "idade_dias": 0.5,
    "estado": "frequencia nao declarada"
   },
   {
    "arquivo": "suite_esteira.json",
    "rotulo": "(nao declarada)",
    "cadencia_dias": null,
-   "idade_dias": 0.2,
+   "idade_dias": 0.5,
+   "estado": "frequencia nao declarada"
+  },
+  {
+   "arquivo": "regua_28.json",
+   "rotulo": "(nao declarada)",
+   "cadencia_dias": null,
+   "idade_dias": 0.3,
    "estado": "frequencia nao declarada"
   },
   {
    "arquivo": "ao_vivo_feed.json",
+   "rotulo": "(nao declarada)",
+   "cadencia_dias": null,
+   "idade_dias": null,
+   "estado": "frequencia nao declarada"
+  },
+  {
+   "arquivo": "canario_candidato.json",
    "rotulo": "(nao declarada)",
    "cadencia_dias": null,
    "idade_dias": null,
@@ -117,7 +124,7 @@
    "arquivo": "frescor.json",
    "rotulo": "esta propria varredura",
    "cadencia_dias": 1.0,
-   "idade_dias": 0.2,
+   "idade_dias": 0.3,
    "estado": "ok"
   },
   {
