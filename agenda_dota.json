@@ -1,21 +1,21 @@
 {
- "coletado_em": "2026-12-11T11:45:42+00:00",
+ "coletado_em": "2026-12-11T15:47:51+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "partidas": [
   {
-   "time_a": "Team Lynx",
-   "time_b": "MODUS",
-   "inicio_utc": "2026-12-11 10:00:00+00",
+   "time_a": "Inner Circle x Insanity",
+   "time_b": "Kalmychata",
+   "inicio_utc": "2026-12-11 13:30:00+00",
    "bo": 3,
    "torneio": "EPL Masters IV: Play-In",
    "pagina": "EPL/Masters/4/Play-In",
    "terminado": false,
-   "placar": "0-1"
+   "placar": "1-1"
   },
   {
-   "time_a": "DO KONCA",
-   "time_b": "Xtreme Gaming",
-   "inicio_utc": "2026-12-11 10:55:00+00",
+   "time_a": "Team Spirit",
+   "time_b": "LGD Gaming",
+   "inicio_utc": "2026-12-11 14:25:00+00",
    "bo": 3,
    "torneio": "DreamLeague S30",
    "pagina": "DreamLeague/30",
@@ -23,9 +23,9 @@
    "placar": "0-0"
   },
   {
-   "time_a": "Inner Circle x Insanity",
-   "time_b": "Kalmychata",
-   "inicio_utc": "2026-12-11 13:00:00+00",
+   "time_a": "Team Synapse",
+   "time_b": "Team Spirit Academy",
+   "inicio_utc": "2026-12-11 16:45:00+00",
    "bo": 3,
    "torneio": "EPL Masters IV: Play-In",
    "pagina": "EPL/Masters/4/Play-In",
@@ -33,22 +33,12 @@
    "placar": ""
   },
   {
-   "time_a": "Team Spirit",
-   "time_b": "LGD Gaming",
-   "inicio_utc": "2026-12-11 14:30:00+00",
+   "time_a": "Natus Vincere",
+   "time_b": "DO KONCA",
+   "inicio_utc": "2026-12-11 18:00:00+00",
    "bo": 3,
    "torneio": "DreamLeague S30",
    "pagina": "DreamLeague/30",
-   "terminado": false,
-   "placar": ""
-  },
-  {
-   "time_a": "Team Synapse",
-   "time_b": "Team Spirit Academy",
-   "inicio_utc": "2026-12-11 16:00:00+00",
-   "bo": 3,
-   "torneio": "EPL Masters IV: Play-In",
-   "pagina": "EPL/Masters/4/Play-In",
    "terminado": false,
    "placar": ""
   },
@@ -413,24 +403,44 @@
    "placar": ""
   },
   {
-   "time_a": "Team Frost",
-   "time_b": "Cloud of Hope",
-   "inicio_utc": "2026-12-11 07:55:00+00",
+   "time_a": "Mongolia",
+   "time_b": "North Macedonia",
+   "inicio_utc": "2026-12-16 04:30:00+00",
    "bo": 1,
-   "torneio": "ESL Challenger CN S4 OQ2",
-   "pagina": "ESL/Challenger China/4/Open Qualifier 2",
-   "terminado": true,
-   "placar": "0-1"
+   "torneio": "IESF WEC 2026",
+   "pagina": "IESF World Championship/2026",
+   "terminado": false,
+   "placar": ""
   },
   {
-   "time_a": "Cloud Rising",
-   "time_b": "CNZS",
-   "inicio_utc": "2026-12-11 06:30:00+00",
-   "bo": null,
-   "torneio": "ESL Challenger CN S4 OQ2",
-   "pagina": "ESL/Challenger China/4/Open Qualifier 2",
-   "terminado": true,
+   "time_a": "Venezuela",
+   "time_b": "Egypt",
+   "inicio_utc": "2026-12-16 04:30:00+00",
+   "bo": 1,
+   "torneio": "IESF WEC 2026",
+   "pagina": "IESF World Championship/2026",
+   "terminado": false,
    "placar": ""
+  },
+  {
+   "time_a": "DO KONCA",
+   "time_b": "Xtreme Gaming",
+   "inicio_utc": "2026-12-11 10:55:00+00",
+   "bo": 3,
+   "torneio": "DreamLeague S30",
+   "pagina": "DreamLeague/30",
+   "terminado": true,
+   "placar": "2-0"
+  },
+  {
+   "time_a": "Team Lynx",
+   "time_b": "MODUS",
+   "inicio_utc": "2026-12-11 10:00:00+00",
+   "bo": 3,
+   "torneio": "EPL Masters IV: Play-In",
+   "pagina": "EPL/Masters/4/Play-In",
+   "terminado": true,
+   "placar": "1-2"
   }
  ],
  "jogos_na_pagina": 100
