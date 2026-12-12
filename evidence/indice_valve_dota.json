@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-12T03:59:16+00:00",
+ "quando": "2026-12-12T12:12:16+00:00",
  "janela_dias": 60,
  "fantasmas_fora_do_modelo": {
   "motivo": "sala sem jogo: 10+ min e 0 abates dos dois lados",
@@ -1130,7 +1130,7 @@
   "fantasma": 0,
   "sem_dados": 3,
   "adiadas_cota": 0,
-  "conferidas": 3,
+  "conferidas": 5,
   "trazidas": 0
  },
  "partidas": {
@@ -2341,37 +2341,37 @@
   "9132816971": {
    "liga": 20411,
    "primeira_vez": "2026-12-10T22:09:09+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-12T03:59:16+00:00",
-   "situacao": "sem_dados",
-   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+   "ultima_vez": "2026-12-12T12:12:16+00:00",
+   "situacao": "desistiu",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda) — desisti depois de 5 rodadas"
   },
   "9132666660": {
    "liga": 20411,
    "primeira_vez": "2026-12-10T22:09:09+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "opendota",
     "valve"
    ],
-   "ultima_vez": "2026-12-12T03:59:16+00:00",
-   "situacao": "sem_dados",
-   "motivo": "partida sem os dois times identificados na OpenDota"
+   "ultima_vez": "2026-12-12T12:12:16+00:00",
+   "situacao": "desistiu",
+   "motivo": "partida sem os dois times identificados na OpenDota — desisti depois de 5 rodadas"
   },
   "9132477688": {
    "liga": 20411,
    "primeira_vez": "2026-12-10T22:09:09+00:00",
-   "tentativas": 4,
+   "tentativas": 5,
    "fontes": [
     "opendota",
     "valve"
    ],
-   "ultima_vez": "2026-12-12T03:59:16+00:00",
-   "situacao": "sem_dados",
-   "motivo": "partida sem os dois times identificados na OpenDota"
+   "ultima_vez": "2026-12-12T12:12:16+00:00",
+   "situacao": "desistiu",
+   "motivo": "partida sem os dois times identificados na OpenDota — desisti depois de 5 rodadas"
   }
  }
 }
