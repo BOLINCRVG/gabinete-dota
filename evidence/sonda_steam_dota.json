@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-11T11:46:01+00:00",
+ "quando": "2026-12-12T03:42:23+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9133563308,
-  "data": "2026-12-10T20:51:36.000Z"
+  "match_id": 9134514359,
+  "data": "2026-12-11T10:06:51.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -28,20 +28,14 @@
  "GetMatchHistory_por_liga": {
   "20275": {
    "status": 200,
-   "partidas": 49,
-   "mais_novas_que_a_base": 7,
+   "partidas": 48,
+   "mais_novas_que_a_base": 8,
    "resultado": 1
   },
-  "20277": {
+  "19944": {
    "status": 200,
-   "partidas": 55,
-   "mais_novas_que_a_base": 0,
-   "resultado": 1
-  },
-  "20212": {
-   "status": 200,
-   "partidas": 59,
-   "mais_novas_que_a_base": 0,
+   "partidas": 62,
+   "mais_novas_que_a_base": 11,
    "resultado": 1
   }
  },
@@ -68,8 +62,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 9,
-  "com_scoreboard": 9,
+  "jogos": 6,
+  "com_scoreboard": 6,
   "estrutura_jogo": {
    "players": [
     {
@@ -78,6 +72,18 @@
      "team": "int"
     }
    ],
+   "radiant_team": {
+    "team_name": "str",
+    "team_id": "int",
+    "team_logo": "int",
+    "complete": "bool"
+   },
+   "dire_team": {
+    "team_name": "str",
+    "team_id": "int",
+    "team_logo": "int",
+    "complete": "bool"
+   },
    "lobby_id": "int",
    "match_id": "int",
    "spectators": "int",
@@ -126,47 +132,47 @@
     }
    }
   },
-  "lidos_pelo_app": 6,
+  "lidos_pelo_app": 4,
   "exemplo_lido": {
-   "radiant": "",
-   "dire": "",
+   "radiant": "Team oshikurich",
+   "dire": "Team hunzy",
    "picks": [
     [
-     "34",
-     "135",
-     "48",
-     "105",
-     "119"
+     "69",
+     "47",
+     "19",
+     "87",
+     "86"
     ],
     [
-     "47",
-     "104",
-     "65",
+     "11",
+     "33",
+     "21",
      "7",
-     "20"
+     "26"
     ]
    ],
    "bans": [
     [
-     "40",
-     "76",
-     "68",
-     "1",
-     "12",
+     "102",
+     "16",
+     "38",
+     "71",
+     "57",
      "44",
      "93"
     ],
     [
-     "21",
-     "74",
-     "102",
-     "36",
-     "54",
-     "35",
-     "22"
+     "30",
+     "62",
+     "65",
+     "37",
+     "77",
+     "155",
+     "60"
     ]
    ],
-   "duracao": 763.0333862304688
+   "duracao": 701.4000244140625
   }
  }
 }
