@@ -1,71 +1,16 @@
 {
- "coletado_em": "2026-12-13T09:49:26+00:00",
+ "coletado_em": "2026-12-13T13:51:32+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=102366",
  "partidas": [
   {
-   "time_a": "Legends Gaming",
-   "time_b": "V",
-   "p_a": 0.29,
-   "p_b": 0.71,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.02,
-   "liquidez": 4560.4197,
-   "volume": 2962.865503,
-   "bo": 3,
-   "torneio": "Esports Pro Circuit  Playoffs",
-   "inicio_utc": "2026-12-13 12:00:00+00",
-   "evento": "dota2-legend1-v2-2026-12-13",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "mapa": 1,
-     "linha": null,
-     "lados": [
-      "Legends Gaming",
-      "V"
-     ],
-     "p1": 0.305,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.07,
-     "liquidez": 377.7747
-    },
-    {
-     "tipo": "child_moneyline",
-     "mapa": 2,
-     "linha": null,
-     "lados": [
-      "Legends Gaming",
-      "V"
-     ],
-     "p1": 0.31,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.08,
-     "liquidez": 462.7897
-    },
-    {
-     "tipo": "totals",
-     "mapa": 0,
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.45,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.68,
-     "liquidez": 57.2301
-    }
-   ]
-  },
-  {
    "time_a": "Zero Tenacity",
    "time_b": "Red John",
-   "p_a": 0.815,
-   "p_b": 0.185,
+   "p_a": 0.805,
+   "p_b": 0.195,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 1810.037,
-   "volume": 46.842,
+   "liquidez": 3215.3031,
+   "volume": 60.092,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Playoffs",
    "inicio_utc": "2026-12-13 15:00:00+00",
@@ -79,10 +24,10 @@
       "Zero Tenacity",
       "Red John"
      ],
-     "p1": 0.655,
+     "p1": 0.715,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.39,
-     "liquidez": 214.8438
+     "spread": 0.11,
+     "liquidez": 1848.5581
     },
     {
      "tipo": "child_moneyline",
@@ -92,10 +37,10 @@
       "Zero Tenacity",
       "Red John"
      ],
-     "p1": 0.655,
+     "p1": 0.715,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.37,
-     "liquidez": 214.926
+     "spread": 0.11,
+     "liquidez": 1135.9343
     },
     {
      "tipo": "totals",
@@ -105,22 +50,22 @@
       "Over",
       "Under"
      ],
-     "p1": 0.485,
+     "p1": 0.415,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.81,
-     "liquidez": 44.4698
+     "spread": 0.67,
+     "liquidez": 51.7753
     }
    ]
   },
   {
    "time_a": "Team Synapse",
    "time_b": "Amaru Gaming",
-   "p_a": 0.75,
-   "p_b": 0.25,
+   "p_a": 0.725,
+   "p_b": 0.275,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.02,
-   "liquidez": 1225.2014,
-   "volume": 57.534812,
+   "spread": 0.01,
+   "liquidez": 1960.5104,
+   "volume": 79.252707,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Playoffs",
    "inicio_utc": "2026-12-13 18:00:00+00",
@@ -134,10 +79,10 @@
       "Team Synapse",
       "Amaru Gaming"
      ],
-     "p1": 0.665,
+     "p1": 0.655,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.11,
-     "liquidez": 416.708
+     "spread": 0.09,
+     "liquidez": 539.9591
     },
     {
      "tipo": "child_moneyline",
@@ -147,10 +92,10 @@
       "Team Synapse",
       "Amaru Gaming"
      ],
-     "p1": 0.705,
+     "p1": 0.655,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.15,
-     "liquidez": 362.2862
+     "spread": 0.09,
+     "liquidez": 397.5366
     },
     {
      "tipo": "totals",
@@ -160,10 +105,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.445,
+     "p1": 0.435,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.33,
-     "liquidez": 161.5052
+     "spread": 0.13,
+     "liquidez": 271.2817
     }
    ]
   },
@@ -174,7 +119,7 @@
    "p_b": 0.335,
    "fonte_preco": "meio_do_livro",
    "spread": 0.03,
-   "liquidez": 946.0818,
+   "liquidez": 1513.1305,
    "volume": 11.184775,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Playoffs",
@@ -189,10 +134,10 @@
       "4ikibamboni",
       "old blood"
      ],
-     "p1": 0.5,
+     "p1": 0.49,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.84,
-     "liquidez": 120.3769
+     "spread": 0.86,
+     "liquidez": 104.4885
     },
     {
      "tipo": "child_moneyline",
@@ -204,8 +149,8 @@
      ],
      "p1": 0.5,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.84,
-     "liquidez": 112.0081
+     "spread": 0.88,
+     "liquidez": 101.2798
     },
     {
      "tipo": "totals",
@@ -215,78 +160,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.5,
+     "p1": 0.49,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.84,
-     "liquidez": 14.5586
-    }
-   ]
-  },
-  {
-   "time_a": "InterActive Philippines",
-   "time_b": "Inner Circle",
-   "p_a": 0.18,
-   "p_b": 0.82,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.02,
-   "liquidez": 5532.9237,
-   "volume": 1965.601882,
-   "bo": 3,
-   "torneio": "EPL Masters Play-In Group B",
-   "inicio_utc": "2026-12-13 10:00:00+00",
-   "evento": "dota2-iac-ic-2026-12-12",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "mapa": 1,
-     "linha": null,
-     "lados": [
-      "InterActive Philippines",
-      "Inner Circle"
-     ],
-     "p1": 0.26,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.06,
-     "liquidez": 705.3054
-    },
-    {
-     "tipo": "child_moneyline",
-     "mapa": 2,
-     "linha": null,
-     "lados": [
-      "InterActive Philippines",
-      "Inner Circle"
-     ],
-     "p1": 0.27,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.08,
-     "liquidez": 687.6247
-    },
-    {
-     "tipo": "totals",
-     "mapa": 0,
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.385,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.07,
-     "liquidez": 163.8221
-    },
-    {
-     "tipo": "map_handicap",
-     "mapa": 0,
-     "linha": -1.5,
-     "lados": [
-      "Inner Circle",
-      "InterActive Philippines"
-     ],
-     "p1": 0.665,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.21,
-     "liquidez": 630.2257
+     "spread": 0.82,
+     "liquidez": 21.3988
     }
    ]
   },
@@ -297,8 +174,8 @@
    "p_b": 0.245,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 4071.8596,
-   "volume": 944.6291190000001,
+   "liquidez": 5718.0119,
+   "volume": 1887.1324550000002,
    "bo": 3,
    "torneio": "EPL Masters Play-In Group A",
    "inicio_utc": "2026-12-13 16:00:00+00",
@@ -314,8 +191,8 @@
      ],
      "p1": 0.705,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.03,
-     "liquidez": 667.2235
+     "spread": 0.05,
+     "liquidez": 1470.0405
     },
     {
      "tipo": "child_moneyline",
@@ -325,10 +202,10 @@
       "MODUS",
       "PuckChamp"
      ],
-     "p1": 0.715,
+     "p1": 0.69,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.05,
-     "liquidez": 511.7376
+     "spread": 0.02,
+     "liquidez": 1786.6762
     },
     {
      "tipo": "totals",
@@ -338,10 +215,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.405,
+     "p1": 0.385,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.03,
-     "liquidez": 442.553
+     "spread": 0.09,
+     "liquidez": 439.73
     },
     {
      "tipo": "map_handicap",
@@ -351,10 +228,10 @@
       "MODUS",
       "PuckChamp"
      ],
-     "p1": 0.5,
+     "p1": 0.495,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.02,
-     "liquidez": 949.298
+     "spread": 0.03,
+     "liquidez": 843.637
     }
    ]
   },
@@ -365,8 +242,8 @@
    "p_b": 0.295,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 3026.1192,
-   "volume": 366.695513,
+   "liquidez": 3290.1277,
+   "volume": 688.085513,
    "bo": 3,
    "torneio": "EPL Masters Play-In Group B",
    "inicio_utc": "2026-12-13 19:00:00+00",
@@ -380,10 +257,10 @@
       "Kalmychata",
       "V"
      ],
-     "p1": 0.605,
+     "p1": 0.64,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.03,
-     "liquidez": 331.3835
+     "spread": 0.02,
+     "liquidez": 832.2033
     },
     {
      "tipo": "child_moneyline",
@@ -393,10 +270,10 @@
       "Kalmychata",
       "V"
      ],
-     "p1": 0.68,
+     "p1": 0.66,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.2,
-     "liquidez": 328.778
+     "spread": 0.02,
+     "liquidez": 546.5857
     },
     {
      "tipo": "totals",
@@ -406,10 +283,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.425,
+     "p1": 0.43,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.23,
-     "liquidez": 201.3796
+     "spread": 0.02,
+     "liquidez": 612.9747
     },
     {
      "tipo": "map_handicap",
@@ -419,25 +296,25 @@
       "Kalmychata",
       "V"
      ],
-     "p1": 0.415,
+     "p1": 0.42,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.09,
-     "liquidez": 315.2644
+     "spread": 0.06,
+     "liquidez": 828.0969
     }
    ]
   },
   {
    "time_a": "Team Synapse",
    "time_b": "Legends Gaming",
-   "p_a": 0.755,
-   "p_b": 0.245,
+   "p_a": 0.505,
+   "p_b": 0.495,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 3232.4814,
-   "volume": 2601.3396580000003,
+   "liquidez": 57012.4618,
+   "volume": 9628.462688,
    "bo": 3,
    "torneio": "EPL Masters Play-In Group A",
-   "inicio_utc": "2026-12-13 13:00:00+00",
+   "inicio_utc": "2026-12-13 14:00:00+00",
    "evento": "dota2-synaps-legend1-2026-12-13",
    "mercados": [
     {
@@ -448,10 +325,10 @@
       "Team Synapse",
       "Legends Gaming"
      ],
-     "p1": 0.715,
+     "p1": 0.505,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.05,
-     "liquidez": 918.1654
+     "spread": 0.01,
+     "liquidez": 23242.0921
     },
     {
      "tipo": "child_moneyline",
@@ -461,10 +338,10 @@
       "Team Synapse",
       "Legends Gaming"
      ],
-     "p1": 0.705,
+     "p1": 0.505,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.05,
-     "liquidez": 829.5778
+     "spread": 0.01,
+     "liquidez": 20884.0043
     },
     {
      "tipo": "totals",
@@ -474,10 +351,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.38,
+     "p1": 0.5,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.08,
-     "liquidez": 368.3464
+     "spread": 0.02,
+     "liquidez": 18409.3502
     },
     {
      "tipo": "map_handicap",
@@ -487,104 +364,10 @@
       "Team Synapse",
       "Legends Gaming"
      ],
-     "p1": 0.54,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.06,
-     "liquidez": 364.7785
-    }
-   ]
-  },
-  {
-   "time_a": "Team Liquid",
-   "time_b": "1win",
-   "p_a": 0.615,
-   "p_b": 0.385,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 165727.8495,
-   "volume": 34703.040064,
-   "bo": 3,
-   "torneio": "DreamLeague Playoffs",
-   "inicio_utc": "2026-12-13 11:00:00+00",
-   "evento": "dota2-liquid-1win-2026-12-13",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "mapa": 1,
-     "linha": null,
-     "lados": [
-      "Team Liquid",
-      "1win"
-     ],
-     "p1": 0.595,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.01,
-     "liquidez": 24718.3483
-    },
-    {
-     "tipo": "child_moneyline",
-     "mapa": 2,
-     "linha": null,
-     "lados": [
-      "Team Liquid",
-      "1win"
-     ],
-     "p1": 0.585,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.01,
-     "liquidez": 21190.9187
-    },
-    {
-     "tipo": "totals",
-     "mapa": 0,
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.48,
+     "p1": 0.5,
      "fonte_preco": "meio_do_livro",
      "spread": 0.02,
-     "liquidez": 22578.9874
-    },
-    {
-     "tipo": "map_handicap",
-     "mapa": 0,
-     "linha": -1.5,
-     "lados": [
-      "Team Liquid",
-      "1win"
-     ],
-     "p1": 0.35,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.02,
-     "liquidez": 85911.374
-    },
-    {
-     "tipo": "kill_over_under_game",
-     "mapa": 2,
-     "linha": 55.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.495,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.07,
-     "liquidez": 253.0216
-    },
-    {
-     "tipo": "kill_over_under_game",
-     "mapa": 1,
-     "linha": 55.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.495,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.07,
-     "liquidez": 307.7309
+     "liquidez": 19037.399
     }
    ]
   }
