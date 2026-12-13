@@ -1,10 +1,17 @@
 {
- "quando": "2026-12-13T02:36:13+00:00",
+ "quando": "2026-12-13T10:00:11+00:00",
  "janela_dias": 60,
  "fantasmas_fora_do_modelo": {
   "motivo": "sala sem jogo: 10+ min e 0 abates dos dois lados",
-  "total": 159,
+  "total": 160,
   "partidas": [
+   {
+    "match_id": 9139820805,
+    "data": "2026-12-13T07:20",
+    "liga": "Ultras Dota Pro League  2026-2027",
+    "times": "Elite Eclipse x Teiko",
+    "minutos": 57
+   },
    {
     "match_id": 9130749212,
     "data": "2026-12-09T18:00",
@@ -2376,44 +2383,44 @@
   "9138150131": {
    "liga": 20411,
    "primeira_vez": "2026-12-13T02:36:13+00:00",
-   "tentativas": 1,
+   "tentativas": 2,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-13T02:36:13+00:00",
+   "ultima_vez": "2026-12-13T10:00:11+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9138021068": {
    "liga": 20411,
    "primeira_vez": "2026-12-13T02:36:13+00:00",
-   "tentativas": 1,
+   "tentativas": 2,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-13T02:36:13+00:00",
+   "ultima_vez": "2026-12-13T10:00:11+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9137868728": {
    "liga": 20411,
    "primeira_vez": "2026-12-13T02:36:13+00:00",
-   "tentativas": 1,
+   "tentativas": 2,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-13T02:36:13+00:00",
+   "ultima_vez": "2026-12-13T10:00:11+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   },
   "9137705220": {
    "liga": 20411,
    "primeira_vez": "2026-12-13T02:36:13+00:00",
-   "tentativas": 1,
+   "tentativas": 2,
    "fontes": [
     "valve"
    ],
-   "ultima_vez": "2026-12-13T02:36:13+00:00",
+   "ultima_vez": "2026-12-13T10:00:11+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   }

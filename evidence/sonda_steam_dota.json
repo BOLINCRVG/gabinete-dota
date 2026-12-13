@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-13T02:18:00+00:00",
+ "quando": "2026-12-13T09:45:43+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9137372511,
-  "data": "2026-12-12T11:14:36.000Z"
+  "match_id": 9138998375,
+  "data": "2026-12-12T21:23:25.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -29,19 +29,19 @@
   "19944": {
    "status": 200,
    "partidas": 60,
-   "mais_novas_que_a_base": 7,
+   "mais_novas_que_a_base": 0,
    "resultado": 1
   },
   "20275": {
    "status": 200,
    "partidas": 39,
-   "mais_novas_que_a_base": 12,
+   "mais_novas_que_a_base": 6,
    "resultado": 1
   },
   "20277": {
    "status": 200,
-   "partidas": 53,
-   "mais_novas_que_a_base": 0,
+   "partidas": 52,
+   "mais_novas_que_a_base": 2,
    "resultado": 1
   }
  },
@@ -68,8 +68,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 4,
-  "com_scoreboard": 4,
+  "jogos": 12,
+  "com_scoreboard": 12,
   "estrutura_jogo": {
    "players": [
     {
@@ -78,18 +78,6 @@
      "team": "int"
     }
    ],
-   "radiant_team": {
-    "team_name": "str",
-    "team_id": "int",
-    "team_logo": "int",
-    "complete": "bool"
-   },
-   "dire_team": {
-    "team_name": "str",
-    "team_id": "int",
-    "team_logo": "int",
-    "complete": "bool"
-   },
    "lobby_id": "int",
    "match_id": "int",
    "spectators": "int",
@@ -138,47 +126,47 @@
     }
    }
   },
-  "lidos_pelo_app": 4,
+  "lidos_pelo_app": 11,
   "exemplo_lido": {
-   "radiant": "Team misada",
-   "dire": "Team gamer",
+   "radiant": "",
+   "dire": "",
    "picks": [
     [
-     "93",
-     "7",
-     "77",
-     "37",
-     "121"
+     "1",
+     "61",
+     "102",
+     "45",
+     "57"
     ],
     [
-     "109",
-     "99",
-     "49",
-     "79",
-     "30"
+     "36",
+     "113",
+     "135",
+     "20",
+     "111"
     ]
    ],
    "bans": [
     [
-     "74",
-     "87",
-     "102",
-     "78",
-     "59",
-     "43",
-     "65"
+     "26",
+     "68",
+     "12",
+     "7",
+     "137",
+     "44",
+     "67"
     ],
     [
-     "16",
-     "107",
      "50",
-     "145",
-     "12",
-     "32",
-     "1"
+     "123",
+     "41",
+     "71",
+     "82",
+     "60",
+     "2"
     ]
    ],
-   "duracao": 1278.300048828125
+   "duracao": 1408.5
   }
  }
 }
