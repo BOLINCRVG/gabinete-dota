@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-12T11:57:55+00:00",
+ "quando": "2026-12-13T02:18:00+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9136396920,
-  "data": "2026-12-12T00:04:36.000Z"
+  "match_id": 9137372511,
+  "data": "2026-12-12T11:14:36.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -29,7 +29,19 @@
   "19944": {
    "status": 200,
    "partidas": 60,
-   "mais_novas_que_a_base": 2,
+   "mais_novas_que_a_base": 7,
+   "resultado": 1
+  },
+  "20275": {
+   "status": 200,
+   "partidas": 39,
+   "mais_novas_que_a_base": 12,
+   "resultado": 1
+  },
+  "20277": {
+   "status": 200,
+   "partidas": 53,
+   "mais_novas_que_a_base": 0,
    "resultado": 1
   }
  },
@@ -56,8 +68,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 44,
-  "com_scoreboard": 44,
+  "jogos": 4,
+  "com_scoreboard": 4,
   "estrutura_jogo": {
    "players": [
     {
@@ -66,6 +78,18 @@
      "team": "int"
     }
    ],
+   "radiant_team": {
+    "team_name": "str",
+    "team_id": "int",
+    "team_logo": "int",
+    "complete": "bool"
+   },
+   "dire_team": {
+    "team_name": "str",
+    "team_id": "int",
+    "team_logo": "int",
+    "complete": "bool"
+   },
    "lobby_id": "int",
    "match_id": "int",
    "spectators": "int",
@@ -76,16 +100,22 @@
    "dire_series_wins": "int",
    "series_type": "int",
    "scoreboard": {
-    "duration": "int",
+    "duration": "float",
     "roshan_respawn_timer": "int",
     "radiant": {
      "score": "int",
      "tower_state": "int",
      "barracks_state": "int",
+     "picks": [
+      "dict"
+     ],
      "bans": [
       "dict"
      ],
      "players": [
+      "dict"
+     ],
+     "abilities": [
       "dict"
      ]
     },
@@ -93,53 +123,62 @@
      "score": "int",
      "tower_state": "int",
      "barracks_state": "int",
+     "picks": [
+      "dict"
+     ],
+     "bans": [
+      "dict"
+     ],
      "players": [
+      "dict"
+     ],
+     "abilities": [
       "dict"
      ]
     }
    }
   },
-  "lidos_pelo_app": 34,
+  "lidos_pelo_app": 4,
   "exemplo_lido": {
-   "radiant": "QEVRA",
-   "dire": "Nethercore",
+   "radiant": "Team misada",
+   "dire": "Team gamer",
    "picks": [
     [
-     "145",
-     "14",
-     "74",
-     "119",
-     "30"
+     "93",
+     "7",
+     "77",
+     "37",
+     "121"
     ],
     [
-     "102",
-     "7",
+     "109",
+     "99",
      "49",
-     "86",
-     "131"
+     "79",
+     "30"
     ]
    ],
    "bans": [
     [
-     "58",
-     "66",
-     "9",
-     "69",
-     "105",
-     "135",
-     "2"
+     "74",
+     "87",
+     "102",
+     "78",
+     "59",
+     "43",
+     "65"
     ],
     [
-     "38",
-     "77",
      "16",
-     "93",
-     "54",
      "107",
-     "60"
+     "50",
+     "145",
+     "12",
+     "32",
+     "1"
     ]
    ],
-   "duracao": 1400.7667236328125
+   "duracao": 1278.300048828125
   }
  }
 }

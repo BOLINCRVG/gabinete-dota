@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-12T12:12:16+00:00",
+ "quando": "2026-12-13T02:36:13+00:00",
  "janela_dias": 60,
  "fantasmas_fora_do_modelo": {
   "motivo": "sala sem jogo: 10+ min e 0 abates dos dois lados",
@@ -1124,13 +1124,13 @@
  "ultima_rodada": {
   "ligas": 27,
   "so_opendota": 0,
-  "so_valve": 1,
+  "so_valve": 4,
   "liga_sem_resposta": [],
   "ok": 0,
   "fantasma": 0,
-  "sem_dados": 3,
+  "sem_dados": 4,
   "adiadas_cota": 0,
-  "conferidas": 5,
+  "conferidas": 4,
   "trazidas": 0
  },
  "partidas": {
@@ -2372,6 +2372,50 @@
    "ultima_vez": "2026-12-12T12:12:16+00:00",
    "situacao": "desistiu",
    "motivo": "partida sem os dois times identificados na OpenDota — desisti depois de 5 rodadas"
+  },
+  "9138150131": {
+   "liga": 20411,
+   "primeira_vez": "2026-12-13T02:36:13+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "valve"
+   ],
+   "ultima_vez": "2026-12-13T02:36:13+00:00",
+   "situacao": "sem_dados",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+  },
+  "9138021068": {
+   "liga": 20411,
+   "primeira_vez": "2026-12-13T02:36:13+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "valve"
+   ],
+   "ultima_vez": "2026-12-13T02:36:13+00:00",
+   "situacao": "sem_dados",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+  },
+  "9137868728": {
+   "liga": 20411,
+   "primeira_vez": "2026-12-13T02:36:13+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "valve"
+   ],
+   "ultima_vez": "2026-12-13T02:36:13+00:00",
+   "situacao": "sem_dados",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+  },
+  "9137705220": {
+   "liga": 20411,
+   "primeira_vez": "2026-12-13T02:36:13+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "valve"
+   ],
+   "ultima_vez": "2026-12-13T02:36:13+00:00",
+   "situacao": "sem_dados",
+   "motivo": "a OpenDota não tem os dados desta partida (ainda)"
   }
  }
 }

@@ -1,6 +1,6 @@
 {
  "_como": "ligas que a OpenDota marca fora de professional/premium; promovida = entra no produto como professional (ligas_dota.classificar). acompanhar = ligas cujas partidas o robo traz pelo /leagues/{id}/matchIds. julgadas = ligas ja olhadas pela varredura.",
- "gerado_em": "2026-12-12T12:10:11",
+ "gerado_em": "2026-12-13T02:33:16",
  "ligas": {
   "16110": {
    "nome": "Dota 2 Space League",
@@ -422,11 +422,11 @@
   "20275": {
    "nome": "Ultras Dota Pro League  2026-2027",
    "tier": "excluded",
-   "partidas": 607,
-   "pct_pro": 51.6,
+   "partidas": 620,
+   "pct_pro": 51.3,
    "ate": "2026-12-12",
    "promovida": true,
-   "motivo": "52% das participacoes sao de times do universo profissional (607 partidas; rodada 2)"
+   "motivo": "51% das participacoes sao de times do universo profissional (620 partidas; rodada 2)"
   },
   "20276": {
    "nome": "European Pro League  2026-2027 Season",
@@ -1140,7 +1140,7 @@
   },
   "20353": {
    "nome": "DPL Golden Crown 1",
-   "ids": 5,
+   "ids": 24,
    "time_pro": false
   },
   "20352": {
@@ -2550,7 +2550,7 @@
   },
   "20690": {
    "nome": "Кубок России Сбера 2026",
-   "ids": 0,
+   "ids": 22,
    "time_pro": false
   },
   "20609": {
