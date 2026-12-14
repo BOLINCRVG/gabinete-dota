@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-14T02:10:49+00:00",
+ "quando": "2026-12-14T10:12:05+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9139941202,
-  "data": "2026-12-13T08:18:18.000Z"
+  "match_id": 9141880784,
+  "data": "2026-12-13T21:12:19.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -28,14 +28,20 @@
  "GetMatchHistory_por_liga": {
   "20275": {
    "status": 200,
-   "partidas": 39,
-   "mais_novas_que_a_base": 14,
+   "partidas": 40,
+   "mais_novas_que_a_base": 5,
    "resultado": 1
   },
   "20277": {
    "status": 200,
-   "partidas": 52,
-   "mais_novas_que_a_base": 2,
+   "partidas": 53,
+   "mais_novas_que_a_base": 5,
+   "resultado": 1
+  },
+  "19944": {
+   "status": 200,
+   "partidas": 54,
+   "mais_novas_que_a_base": 0,
    "resultado": 1
   }
  },
@@ -62,8 +68,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 10,
-  "com_scoreboard": 10,
+  "jogos": 6,
+  "com_scoreboard": 4,
   "estrutura_jogo": {
    "players": [
     {
@@ -72,12 +78,6 @@
      "team": "int"
     }
    ],
-   "radiant_team": {
-    "team_name": "str",
-    "team_id": "int",
-    "team_logo": "int",
-    "complete": "bool"
-   },
    "dire_team": {
     "team_name": "str",
     "team_id": "int",
@@ -132,47 +132,47 @@
     }
    }
   },
-  "lidos_pelo_app": 7,
+  "lidos_pelo_app": 4,
   "exemplo_lido": {
-   "radiant": "Bukkake Breakfast Club",
-   "dire": "The Artistics",
+   "radiant": "",
+   "dire": "стил гитсу",
    "picks": [
     [
-     "18",
-     "74",
-     "97",
-     "119",
-     "87"
+     "12",
+     "28",
+     "106",
+     "87",
+     "121"
     ],
     [
-     "19",
-     "16",
-     "2",
-     "86",
-     "50"
+     "14",
+     "75",
+     "26",
+     "60",
+     "82"
     ]
    ],
    "bans": [
     [
+     "102",
      "31",
-     "145",
-     "111",
-     "38",
-     "106",
-     "36",
-     "76"
+     "50",
+     "2",
+     "18",
+     "44",
+     "48"
     ],
     [
-     "26",
-     "32",
+     "114",
      "7",
-     "110",
-     "138",
-     "47",
-     "35"
+     "137",
+     "103",
+     "54",
+     "120",
+     "25"
     ]
    ],
-   "duracao": 3025.6669921875
+   "duracao": 189.86676025390625
   }
  }
 }
