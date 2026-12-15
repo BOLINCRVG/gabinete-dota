@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-14T10:12:05+00:00",
+ "quando": "2026-12-15T07:56:27+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9141880784,
-  "data": "2026-12-13T21:12:19.000Z"
+  "match_id": 9142673868,
+  "data": "2026-12-14T09:05:35.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -28,20 +28,20 @@
  "GetMatchHistory_por_liga": {
   "20275": {
    "status": 200,
-   "partidas": 40,
-   "mais_novas_que_a_base": 5,
+   "partidas": 42,
+   "mais_novas_que_a_base": 16,
    "resultado": 1
   },
   "20277": {
    "status": 200,
    "partidas": 53,
-   "mais_novas_que_a_base": 5,
+   "mais_novas_que_a_base": 4,
    "resultado": 1
   },
-  "19944": {
+  "19635": {
    "status": 200,
-   "partidas": 54,
-   "mais_novas_que_a_base": 0,
+   "partidas": 9,
+   "mais_novas_que_a_base": 8,
    "resultado": 1
   }
  },
@@ -68,8 +68,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 6,
-  "com_scoreboard": 4,
+  "jogos": 8,
+  "com_scoreboard": 7,
   "estrutura_jogo": {
    "players": [
     {
@@ -78,7 +78,7 @@
      "team": "int"
     }
    ],
-   "dire_team": {
+   "radiant_team": {
     "team_name": "str",
     "team_id": "int",
     "team_logo": "int",
@@ -94,22 +94,13 @@
    "dire_series_wins": "int",
    "series_type": "int",
    "scoreboard": {
-    "duration": "float",
+    "duration": "int",
     "roshan_respawn_timer": "int",
     "radiant": {
      "score": "int",
      "tower_state": "int",
      "barracks_state": "int",
-     "picks": [
-      "dict"
-     ],
-     "bans": [
-      "dict"
-     ],
      "players": [
-      "dict"
-     ],
-     "abilities": [
       "dict"
      ]
     },
@@ -117,16 +108,10 @@
      "score": "int",
      "tower_state": "int",
      "barracks_state": "int",
-     "picks": [
-      "dict"
-     ],
      "bans": [
       "dict"
      ],
      "players": [
-      "dict"
-     ],
-     "abilities": [
       "dict"
      ]
     }
@@ -134,45 +119,45 @@
   },
   "lidos_pelo_app": 4,
   "exemplo_lido": {
-   "radiant": "",
-   "dire": "стил гитсу",
+   "radiant": "LSG",
+   "dire": "LV United",
    "picks": [
     [
-     "12",
-     "28",
-     "106",
-     "87",
-     "121"
+     "36",
+     "102",
+     "114",
+     "79",
+     "27"
     ],
     [
-     "14",
-     "75",
-     "26",
-     "60",
-     "82"
+     "11",
+     "129",
+     "95",
+     "87",
+     "131"
     ]
    ],
    "bans": [
     [
-     "102",
-     "31",
-     "50",
-     "2",
-     "18",
-     "44",
-     "48"
+     "39",
+     "135",
+     "25",
+     "48",
+     "46",
+     "6",
+     "138"
     ],
     [
-     "114",
-     "7",
-     "137",
-     "103",
-     "54",
-     "120",
-     "25"
+     "126",
+     "21",
+     "92",
+     "30",
+     "22",
+     "37",
+     "101"
     ]
    ],
-   "duracao": 189.86676025390625
+   "duracao": 997.9334716796875
   }
  }
 }

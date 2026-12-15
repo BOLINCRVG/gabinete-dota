@@ -1,6 +1,6 @@
 {
  "_como": "ligas que a OpenDota marca fora de professional/premium; promovida = entra no produto como professional (ligas_dota.classificar). acompanhar = ligas cujas partidas o robo traz pelo /leagues/{id}/matchIds. julgadas = ligas ja olhadas pela varredura.",
- "gerado_em": "2026-12-14T10:27:08",
+ "gerado_em": "2026-12-15T08:11:03",
  "ligas": {
   "16110": {
    "nome": "Dota 2 Space League",
@@ -402,9 +402,9 @@
   "20212": {
    "nome": "Esportsprocircuit",
    "tier": "excluded",
-   "partidas": 315,
-   "pct_pro": 32.2,
-   "ate": "2026-12-13",
+   "partidas": 323,
+   "pct_pro": 31.9,
+   "ate": "2026-12-14",
    "promovida": false,
    "motivo": "liga de nível mais baixo: 32% de times profissionais (corte: 50%)",
    "nivel_baixo": true
@@ -422,11 +422,11 @@
   "20275": {
    "nome": "Ultras Dota Pro League  2026-2027",
    "tier": "excluded",
-   "partidas": 645,
-   "pct_pro": 51.0,
-   "ate": "2026-12-14",
+   "partidas": 661,
+   "pct_pro": 50.8,
+   "ate": "2026-12-15",
    "promovida": true,
-   "motivo": "51% das participacoes sao de times do universo profissional (645 partidas; rodada 2)"
+   "motivo": "51% das participacoes sao de times do universo profissional (661 partidas; rodada 2)"
   },
   "20276": {
    "nome": "European Pro League  2026-2027 Season",
@@ -440,11 +440,11 @@
   "20277": {
    "nome": "EPL World Series: Southeast Asia 2026-2027 Season",
    "tier": "excluded",
-   "partidas": 126,
-   "pct_pro": 56.3,
-   "ate": "2026-12-14",
+   "partidas": 130,
+   "pct_pro": 54.6,
+   "ate": "2026-12-15",
    "promovida": true,
-   "motivo": "56% das participacoes sao de times do universo profissional (126 partidas; rodada 2)"
+   "motivo": "55% das participacoes sao de times do universo profissional (130 partidas; rodada 2)"
   },
   "20334": {
    "nome": "NEXUS SERIES II",
@@ -2565,6 +2565,11 @@
   },
   "20709": {
    "nome": "Dota League Ec",
+   "ids": 0,
+   "time_pro": false
+  },
+  "20567": {
+   "nome": "Destiny League",
    "ids": 0,
    "time_pro": false
   }
