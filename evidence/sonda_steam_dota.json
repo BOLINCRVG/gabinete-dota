@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-15T16:12:55+00:00",
+ "quando": "2026-12-16T04:51:38+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9144816844,
-  "data": "2026-12-15T06:45:41.000Z"
+  "match_id": 9145712503,
+  "data": "2026-12-15T15:14:40.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -28,14 +28,20 @@
  "GetMatchHistory_por_liga": {
   "20277": {
    "status": 200,
-   "partidas": 53,
-   "mais_novas_que_a_base": 0,
+   "partidas": 52,
+   "mais_novas_que_a_base": 1,
    "resultado": 1
   },
   "20275": {
    "status": 200,
-   "partidas": 43,
-   "mais_novas_que_a_base": 10,
+   "partidas": 44,
+   "mais_novas_que_a_base": 5,
+   "resultado": 1
+  },
+  "19635": {
+   "status": 200,
+   "partidas": 18,
+   "mais_novas_que_a_base": 2,
    "resultado": 1
   }
  },
@@ -62,8 +68,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 24,
-  "com_scoreboard": 18,
+  "jogos": 6,
+  "com_scoreboard": 5,
   "estrutura_jogo": {
    "players": [
     {
@@ -72,6 +78,18 @@
      "team": "int"
     }
    ],
+   "radiant_team": {
+    "team_name": "str",
+    "team_id": "int",
+    "team_logo": "int",
+    "complete": "bool"
+   },
+   "dire_team": {
+    "team_name": "str",
+    "team_id": "int",
+    "team_logo": "int",
+    "complete": "bool"
+   },
    "lobby_id": "int",
    "match_id": "int",
    "spectators": "int",
@@ -82,22 +100,13 @@
    "dire_series_wins": "int",
    "series_type": "int",
    "scoreboard": {
-    "duration": "float",
+    "duration": "int",
     "roshan_respawn_timer": "int",
     "radiant": {
      "score": "int",
      "tower_state": "int",
      "barracks_state": "int",
-     "picks": [
-      "dict"
-     ],
-     "bans": [
-      "dict"
-     ],
      "players": [
-      "dict"
-     ],
-     "abilities": [
       "dict"
      ]
     },
@@ -105,62 +114,56 @@
      "score": "int",
      "tower_state": "int",
      "barracks_state": "int",
-     "picks": [
-      "dict"
-     ],
      "bans": [
       "dict"
      ],
      "players": [
       "dict"
-     ],
-     "abilities": [
-      "dict"
      ]
     }
    }
   },
-  "lidos_pelo_app": 13,
+  "lidos_pelo_app": 2,
   "exemplo_lido": {
    "radiant": "",
-   "dire": "",
+   "dire": "Backyardigans",
    "picks": [
     [
-     "18",
-     "98",
-     "2",
-     "26",
-     "30"
+     "126",
+     "15",
+     "32",
+     "75",
+     "100"
     ],
     [
-     "25",
-     "54",
-     "15",
-     "84",
-     "5"
+     "18",
+     "14",
+     "28",
+     "121",
+     "112"
     ]
    ],
    "bans": [
     [
-     "88",
-     "114",
-     "77",
-     "7",
-     "47",
-     "69",
-     "60"
+     "111",
+     "60",
+     "39",
+     "11",
+     "26",
+     "16",
+     "43"
     ],
     [
-     "80",
-     "113",
+     "95",
+     "20",
+     "31",
+     "23",
      "76",
-     "91",
-     "12",
-     "61",
-     "59"
+     "110",
+     "35"
     ]
    ],
-   "duracao": 1950.2335205078125
+   "duracao": 1339.5
   }
  }
 }
