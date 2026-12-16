@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-12-16T17:37:48+00:00",
+ "coletado_em": "2026-12-16T19:07:26+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "partidas": [
   {
@@ -10,27 +10,17 @@
    "torneio": "CIS Battle 5",
    "pagina": "NarodCast/CIS Battle/5",
    "terminado": false,
-   "placar": "0-0"
+   "placar": "0-1"
   },
   {
-   "time_a": "CasinOK",
+   "time_a": "Team Synapse",
    "time_b": "Team Lynx",
    "inicio_utc": "2026-12-16 17:30:00+00",
    "bo": 3,
    "torneio": "EPL Masters IV",
    "pagina": "EPL/Masters/4",
    "terminado": false,
-   "placar": ""
-  },
-  {
-   "time_a": "Dawn Bulls",
-   "time_b": "MODUS",
-   "inicio_utc": "2026-12-16 20:00:00+00",
-   "bo": 3,
-   "torneio": "EPL Masters IV",
-   "pagina": "EPL/Masters/4",
-   "terminado": false,
-   "placar": ""
+   "placar": "0-0"
   },
   {
    "time_a": "Bolivia (El Clásico stack)",
@@ -433,6 +423,16 @@
    "placar": ""
   },
   {
+   "time_a": "CyberHero",
+   "time_b": "HULIGANI",
+   "inicio_utc": "2026-12-18 16:00:00+00",
+   "bo": 3,
+   "torneio": "EPL Masters IV",
+   "pagina": "EPL/Masters/4",
+   "terminado": false,
+   "placar": ""
+  },
+  {
    "time_a": "Team Synapse",
    "time_b": "CyberHero",
    "inicio_utc": "2026-12-16 13:30:00+00",
@@ -441,16 +441,6 @@
    "pagina": "EPL/Masters/4",
    "terminado": true,
    "placar": "0-2"
-  },
-  {
-   "time_a": "Stray Team (1win Streamers League)",
-   "time_b": "Zxcursed Team (1win Streamers League)",
-   "inicio_utc": "2026-12-16 13:00:00+00",
-   "bo": 3,
-   "torneio": "1w Streamers League 4",
-   "pagina": "1win Streamers League/4",
-   "terminado": true,
-   "placar": "2-0"
   }
  ],
  "jogos_na_pagina": 100
