@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-16T09:57:31+00:00",
+ "quando": "2026-12-16T20:01:46+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9146925247,
-  "data": "2026-12-16T04:09:16.000Z"
+  "match_id": 9147247644,
+  "data": "2026-12-16T09:13:36.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -28,20 +28,20 @@
  "GetMatchHistory_por_liga": {
   "20368": {
    "status": 200,
-   "partidas": 9,
-   "mais_novas_que_a_base": 6,
+   "partidas": 12,
+   "mais_novas_que_a_base": 3,
    "resultado": 1
   },
   "20275": {
    "status": 200,
-   "partidas": 43,
-   "mais_novas_que_a_base": 4,
+   "partidas": 48,
+   "mais_novas_que_a_base": 12,
    "resultado": 1
   },
   "20277": {
    "status": 200,
-   "partidas": 52,
-   "mais_novas_que_a_base": 4,
+   "partidas": 51,
+   "mais_novas_que_a_base": 3,
    "resultado": 1
   }
  },
@@ -68,8 +68,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 9,
-  "com_scoreboard": 9,
+  "jogos": 22,
+  "com_scoreboard": 19,
   "estrutura_jogo": {
    "players": [
     {
@@ -138,47 +138,47 @@
     }
    }
   },
-  "lidos_pelo_app": 3,
+  "lidos_pelo_app": 16,
   "exemplo_lido": {
-   "radiant": "Shinigami Gaming",
-   "dire": "Dominion",
+   "radiant": "RIP Jurj Lachioasa ",
+   "dire": "SGPL",
    "picks": [
     [
-     "33",
-     "23",
-     "65",
-     "105",
-     "62"
+     "126",
+     "14",
+     "54",
+     "131",
+     "26"
     ],
     [
-     "29",
-     "74",
-     "41",
-     "112",
-     "26"
+     "49",
+     "47",
+     "32",
+     "87",
+     "30"
     ]
    ],
    "bans": [
     [
-     "90",
-     "66",
-     "38",
-     "16",
-     "50",
-     "129",
-     "49"
+     "91",
+     "102",
+     "57",
+     "1",
+     "36",
+     "76",
+     "70"
     ],
     [
+     "86",
+     "34",
+     "107",
      "7",
      "93",
-     "77",
-     "71",
-     "30",
-     "60",
-     "69"
+     "38",
+     "108"
     ]
    ],
-   "duracao": 1017.2001342773438
+   "duracao": 1259.4998779296875
   }
  }
 }

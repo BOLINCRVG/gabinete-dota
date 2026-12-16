@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-16T10:41:05",
+ "gerado_em": "2026-12-16T20:56:37",
  "nota": 5.5,
  "por_area": {
   "dados": 6.5,
@@ -55,7 +55,7 @@
    "n": 7,
    "item": "codigo de feature testado",
    "nota": 1.0,
-   "evidencia": "test_meta_blend_features_core.py roda em suite.yml"
+   "evidencia": "test_league_transfer_features_core.py roda em suite.yml"
   },
   {
    "area": "modelo",
@@ -195,7 +195,7 @@
    "n": 6,
    "item": "desempenho computacional nao regrediu",
    "nota": 1.0,
-   "evidencia": "tempo medido no robo (suite.yml): carregar 0.0152s, previsoes 0.0589s, suite 205.39s"
+   "evidencia": "tempo medido no robo (suite.yml): carregar 0.0131s, previsoes 0.055s, suite 193.151s"
   },
   {
    "area": "monitor",
