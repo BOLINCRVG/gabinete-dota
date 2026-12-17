@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-12-17T13:50:41+00:00",
+ "coletado_em": "2026-12-17T15:21:52+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=102366",
  "partidas": [
   {
@@ -9,7 +9,7 @@
    "p_b": 0.285,
    "fonte_preco": "meio_do_livro",
    "spread": 0.07,
-   "liquidez": 4557.9872,
+   "liquidez": 5876.1771,
    "volume": 10169.006016,
    "bo": 3,
    "torneio": "EPL Masters Group A",
@@ -27,7 +27,7 @@
      "p1": 0.61,
      "fonte_preco": "meio_do_livro",
      "spread": 0.12,
-     "liquidez": 363.6436
+     "liquidez": 338.1948
     },
     {
      "tipo": "child_moneyline",
@@ -37,10 +37,10 @@
       "HULIGANI",
       "Team Synapse"
      ],
-     "p1": 0.77,
+     "p1": 0.765,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.2,
-     "liquidez": 961.9899
+     "spread": 0.19,
+     "liquidez": 2153.5596
     },
     {
      "tipo": "totals",
@@ -50,10 +50,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.385,
+     "p1": 0.41,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.23,
-     "liquidez": 100.2094
+     "spread": 0.18,
+     "liquidez": 106.2093
     },
     {
      "tipo": "map_handicap",
@@ -77,8 +77,8 @@
    "p_b": 0.715,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 4335.72448247,
-   "volume": 11855.999576,
+   "liquidez": 5412.61688247,
+   "volume": 12052.999576,
    "bo": 3,
    "torneio": "EPL Masters Group A",
    "inicio_utc": "2026-12-20 13:00:00+00",
@@ -92,10 +92,10 @@
       "casinOK",
       "Team Lynx"
      ],
-     "p1": 0.305,
+     "p1": 0.315,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.09,
-     "liquidez": 2042.8266
+     "spread": 0.07,
+     "liquidez": 3446.44619935
     },
     {
      "tipo": "child_moneyline",
@@ -108,7 +108,7 @@
      "p1": 0.295,
      "fonte_preco": "meio_do_livro",
      "spread": 0.07,
-     "liquidez": 1147.7785
+     "liquidez": 2298.2185
     },
     {
      "tipo": "totals",
@@ -121,7 +121,7 @@
      "p1": 0.415,
      "fonte_preco": "meio_do_livro",
      "spread": 0.07,
-     "liquidez": 1588.4887
+     "liquidez": 1554.3585
     },
     {
      "tipo": "map_handicap",
@@ -131,22 +131,22 @@
       "Team Lynx",
       "casinOK"
      ],
-     "p1": 0.505,
+     "p1": 0.51,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.07,
-     "liquidez": 1316.6448
+     "spread": 0.08,
+     "liquidez": 1314.3449
     }
    ]
   },
   {
    "time_a": "MODUS",
    "time_b": "Monaspa",
-   "p_a": 0.755,
-   "p_b": 0.245,
+   "p_a": 0.765,
+   "p_b": 0.235,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 16783.56549616,
-   "volume": 2214.587892,
+   "liquidez": 16543.29852342,
+   "volume": 3400.293759,
    "bo": 3,
    "torneio": "CIS Battle Group Stage",
    "inicio_utc": "2026-12-17 17:00:00+00",
@@ -163,7 +163,7 @@
      "p1": 0.725,
      "fonte_preco": "meio_do_livro",
      "spread": 0.01,
-     "liquidez": 4013.92680043
+     "liquidez": 3639.06720043
     },
     {
      "tipo": "child_moneyline",
@@ -176,7 +176,7 @@
      "p1": 0.725,
      "fonte_preco": "meio_do_livro",
      "spread": 0.01,
-     "liquidez": 5301.5447224
+     "liquidez": 3344.7839224
     },
     {
      "tipo": "totals",
@@ -186,10 +186,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.385,
+     "p1": 0.405,
      "fonte_preco": "meio_do_livro",
      "spread": 0.01,
-     "liquidez": 4315.9736404
+     "liquidez": 4631.55324001
     },
     {
      "tipo": "map_handicap",
@@ -199,90 +199,22 @@
       "MODUS",
       "Monaspa"
      ],
-     "p1": 0.5,
+     "p1": 0.515,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.02,
-     "liquidez": 6588.5956
-    }
-   ]
-  },
-  {
-   "time_a": "7Hope eSports",
-   "time_b": "Spirit Academy",
-   "p_a": 0.225,
-   "p_b": 0.775,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.03,
-   "liquidez": 4100.997,
-   "volume": 1142.135722,
-   "bo": 3,
-   "torneio": "CIS Battle Group Stage",
-   "inicio_utc": "2026-12-17 14:00:00+00",
-   "evento": "dota2-7hopee-spirit1-2026-12-17",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "mapa": 1,
-     "linha": null,
-     "lados": [
-      "7Hope eSports",
-      "Spirit Academy"
-     ],
-     "p1": 0.305,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.01,
-     "liquidez": 3387.8427988
-    },
-    {
-     "tipo": "child_moneyline",
-     "mapa": 2,
-     "linha": null,
-     "lados": [
-      "7Hope eSports",
-      "Spirit Academy"
-     ],
-     "p1": 0.285,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.07,
-     "liquidez": 3582.7896
-    },
-    {
-     "tipo": "totals",
-     "mapa": 0,
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.365,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.13,
-     "liquidez": 552.7688
-    },
-    {
-     "tipo": "map_handicap",
-     "mapa": 0,
-     "linha": -1.5,
-     "lados": [
-      "Spirit Academy",
-      "7Hope eSports"
-     ],
-     "p1": 0.53,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.04,
-     "liquidez": 489.2412
+     "spread": 0.03,
+     "liquidez": 6863.0239
     }
    ]
   },
   {
    "time_a": "HULIGANI",
    "time_b": "Zero Tenacity",
-   "p_a": 0.695,
-   "p_b": 0.305,
+   "p_a": 0.72,
+   "p_b": 0.28,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 22724.9659671,
-   "volume": 2861.381939,
+   "spread": 0.02,
+   "liquidez": 21540.10088837,
+   "volume": 3589.911023,
    "bo": 3,
    "torneio": "EPL Masters Group A",
    "inicio_utc": "2026-12-17 16:00:00+00",
@@ -296,10 +228,10 @@
       "HULIGANI",
       "Zero Tenacity"
      ],
-     "p1": 0.655,
+     "p1": 0.65,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.03,
-     "liquidez": 8334.9207
+     "spread": 0.02,
+     "liquidez": 11701.4272
     },
     {
      "tipo": "child_moneyline",
@@ -309,10 +241,10 @@
       "HULIGANI",
       "Zero Tenacity"
      ],
-     "p1": 0.655,
+     "p1": 0.65,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.03,
-     "liquidez": 8053.4494
+     "spread": 0.02,
+     "liquidez": 9538.2556
     },
     {
      "tipo": "totals",
@@ -322,10 +254,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.435,
+     "p1": 0.445,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.03,
-     "liquidez": 5977.9057
+     "spread": 0.01,
+     "liquidez": 6404.3413
     },
     {
      "tipo": "map_handicap",
@@ -337,8 +269,8 @@
      ],
      "p1": 0.44,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.04,
-     "liquidez": 11227.56722831
+     "spread": 0.02,
+     "liquidez": 10380.09092831
     }
    ]
   },
@@ -349,8 +281,8 @@
    "p_b": 0.715,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 6660.45674124,
-   "volume": 41864.333209,
+   "liquidez": 6328.05489826,
+   "volume": 45958.732819,
    "bo": 3,
    "torneio": "EPL Masters Group B",
    "inicio_utc": "2026-12-17 19:00:00+00",
@@ -364,10 +296,10 @@
       "Dawn Bulls",
       "Yellow Submarine"
      ],
-     "p1": 0.425,
+     "p1": 0.38,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.07,
-     "liquidez": 1105.6704
+     "spread": 0.04,
+     "liquidez": 3735.7158
     },
     {
      "tipo": "child_moneyline",
@@ -377,10 +309,10 @@
       "Dawn Bulls",
       "Yellow Submarine"
      ],
-     "p1": 0.33,
+     "p1": 0.335,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.02,
-     "liquidez": 569.0304
+     "spread": 0.01,
+     "liquidez": 2919.4722
     },
     {
      "tipo": "totals",
@@ -393,7 +325,7 @@
      "p1": 0.415,
      "fonte_preco": "meio_do_livro",
      "spread": 0.07,
-     "liquidez": 193.4534
+     "liquidez": 1545.9008
     },
     {
      "tipo": "map_handicap",
@@ -403,22 +335,22 @@
       "Yellow Submarine",
       "Dawn Bulls"
      ],
-     "p1": 0.43,
+     "p1": 0.42,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.04,
-     "liquidez": 493.61341018
+     "spread": 0.06,
+     "liquidez": 1836.04458753
     }
    ]
   },
   {
    "time_a": "PuckChamp",
    "time_b": "Yellow Submarine",
-   "p_a": 0.15,
-   "p_b": 0.85,
+   "p_a": 0.11,
+   "p_b": 0.89,
    "fonte_preco": "meio_do_livro",
    "spread": 0.04,
-   "liquidez": 405.4472,
-   "volume": 81.678161,
+   "liquidez": 11393.20210896,
+   "volume": 897.882086,
    "bo": 3,
    "torneio": "EPL Masters Group B",
    "inicio_utc": "2026-12-17 19:00:00+00",
@@ -432,10 +364,10 @@
       "PuckChamp",
       "Yellow Submarine"
      ],
-     "p1": 0.5,
+     "p1": 0.195,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.92,
-     "liquidez": 75.8998
+     "spread": 0.01,
+     "liquidez": 6883.7157
     },
     {
      "tipo": "child_moneyline",
@@ -445,10 +377,10 @@
       "PuckChamp",
       "Yellow Submarine"
      ],
-     "p1": 0.5,
+     "p1": 0.27,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.92,
-     "liquidez": 75.8994
+     "spread": 0.18,
+     "liquidez": 161.1342
     },
     {
      "tipo": "totals",
@@ -458,10 +390,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.285,
+     "p1": 0.315,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.41,
-     "liquidez": 142.5338
+     "spread": 0.07,
+     "liquidez": 285.5552
     },
     {
      "tipo": "map_handicap",
@@ -471,22 +403,22 @@
       "Yellow Submarine",
       "PuckChamp"
      ],
-     "p1": 0.625,
+     "p1": 0.685,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.07,
-     "liquidez": 692.5892
+     "spread": 0.03,
+     "liquidez": 5240.09526297
     }
    ]
   },
   {
    "time_a": "Indonesia",
    "time_b": "Egypt",
-   "p_a": 0.49,
-   "p_b": 0.51,
+   "p_a": 0.93,
+   "p_b": 0.07,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.86,
-   "liquidez": 100.8999,
-   "volume": null,
+   "spread": 0.04,
+   "liquidez": 8377.9422,
+   "volume": 906.612243,
    "bo": 1,
    "torneio": "IESF World Championship Group A",
    "inicio_utc": "2026-12-18 03:00:00+00",
@@ -496,12 +428,12 @@
   {
    "time_a": "Mongolia",
    "time_b": "Venezuela",
-   "p_a": 0.51,
-   "p_b": 0.49,
+   "p_a": 0.9,
+   "p_b": 0.1,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.86,
-   "liquidez": 98.8991,
-   "volume": null,
+   "spread": 0.06,
+   "liquidez": 2159.3744,
+   "volume": 477.127369,
    "bo": 1,
    "torneio": "IESF World Championship Group A",
    "inicio_utc": "2026-12-18 03:00:00+00",
@@ -511,12 +443,12 @@
   {
    "time_a": "Greece",
    "time_b": "South Africa",
-   "p_a": 0.495,
-   "p_b": 0.505,
+   "p_a": 0.68,
+   "p_b": 0.32,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.87,
-   "liquidez": 98.8988,
-   "volume": null,
+   "spread": 0.18,
+   "liquidez": 340.9826,
+   "volume": 108.7675,
    "bo": 1,
    "torneio": "IESF World Championship Group B",
    "inicio_utc": "2026-12-18 04:30:00+00",
@@ -526,12 +458,12 @@
   {
    "time_a": "Iran",
    "time_b": "Argentina",
-   "p_a": 0.495,
-   "p_b": 0.505,
+   "p_a": 0.885,
+   "p_b": 0.115,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.87,
-   "liquidez": 98.8983,
-   "volume": null,
+   "spread": 0.13,
+   "liquidez": 243.0428,
+   "volume": 787.261352,
    "bo": 1,
    "torneio": "IESF World Championship Group B",
    "inicio_utc": "2026-12-18 04:30:00+00",
@@ -541,12 +473,12 @@
   {
    "time_a": "New Zealand",
    "time_b": "Belarus",
-   "p_a": 0.495,
-   "p_b": 0.505,
+   "p_a": 0.135,
+   "p_b": 0.865,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.87,
-   "liquidez": 98.8988,
-   "volume": null,
+   "spread": 0.09,
+   "liquidez": 231.2408,
+   "volume": 434.667487,
    "bo": 1,
    "torneio": "IESF World Championship Group B",
    "inicio_utc": "2026-12-18 04:30:00+00",
