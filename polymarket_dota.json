@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-12-17T18:36:54+00:00",
+ "coletado_em": "2026-12-17T19:24:29+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=102366",
  "partidas": [
   {
@@ -9,7 +9,7 @@
    "p_b": 0.28,
    "fonte_preco": "meio_do_livro",
    "spread": 0.08,
-   "liquidez": 5904.4666,
+   "liquidez": 5845.4566,
    "volume": 10169.006016,
    "bo": 3,
    "torneio": "EPL Masters Group A",
@@ -40,7 +40,7 @@
      "p1": 0.765,
      "fonte_preco": "meio_do_livro",
      "spread": 0.19,
-     "liquidez": 2427.6906
+     "liquidez": 2293.1804
     },
     {
      "tipo": "totals",
@@ -73,11 +73,11 @@
   {
    "time_a": "casinOK",
    "time_b": "Team Lynx",
-   "p_a": 0.285,
-   "p_b": 0.715,
+   "p_a": 0.275,
+   "p_b": 0.725,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 5326.18794923,
+   "liquidez": 5335.44694923,
    "volume": 12052.999576,
    "bo": 3,
    "torneio": "EPL Masters Group A",
@@ -95,7 +95,7 @@
      "p1": 0.345,
      "fonte_preco": "meio_do_livro",
      "spread": 0.01,
-     "liquidez": 3394.59149935
+     "liquidez": 3349.85069935
     },
     {
      "tipo": "child_moneyline",
@@ -105,10 +105,10 @@
       "casinOK",
       "Team Lynx"
      ],
-     "p1": 0.295,
+     "p1": 0.305,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.07,
-     "liquidez": 2427.5697
+     "spread": 0.05,
+     "liquidez": 2413.3498
     },
     {
      "tipo": "totals",
@@ -121,7 +121,7 @@
      "p1": 0.415,
      "fonte_preco": "meio_do_livro",
      "spread": 0.07,
-     "liquidez": 1554.4091
+     "liquidez": 1554.3591
     },
     {
      "tipo": "map_handicap",
@@ -131,146 +131,10 @@
       "Team Lynx",
       "casinOK"
      ],
-     "p1": 0.52,
+     "p1": 0.525,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.06,
-     "liquidez": 1379.3577
-    }
-   ]
-  },
-  {
-   "time_a": "Dawn Bulls",
-   "time_b": "Yellow Submarine",
-   "p_a": 0.305,
-   "p_b": 0.695,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.03,
-   "liquidez": 18260.52659669,
-   "volume": 113700.747812,
-   "bo": 3,
-   "torneio": "EPL Masters Group B",
-   "inicio_utc": "2026-12-17 19:00:00+00",
-   "evento": "dota2-dawnbu-yes-2026-12-17",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "mapa": 1,
-     "linha": null,
-     "lados": [
-      "Dawn Bulls",
-      "Yellow Submarine"
-     ],
-     "p1": 0.2,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.24,
-     "liquidez": 475.6593406
-    },
-    {
-     "tipo": "child_moneyline",
-     "mapa": 2,
-     "linha": null,
-     "lados": [
-      "Dawn Bulls",
-      "Yellow Submarine"
-     ],
-     "p1": 0.415,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.17,
-     "liquidez": 397.6837
-    },
-    {
-     "tipo": "totals",
-     "mapa": 0,
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.415,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.07,
-     "liquidez": 134.7384
-    },
-    {
-     "tipo": "map_handicap",
-     "mapa": 0,
-     "linha": -1.5,
-     "lados": [
-      "Yellow Submarine",
-      "Dawn Bulls"
-     ],
-     "p1": 0.535,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.31,
-     "liquidez": 213.7917
-    }
-   ]
-  },
-  {
-   "time_a": "PuckChamp",
-   "time_b": "Yellow Submarine",
-   "p_a": 0.115,
-   "p_b": 0.885,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 12614.72824,
-   "volume": 1374.365202,
-   "bo": 3,
-   "torneio": "EPL Masters Group B",
-   "inicio_utc": "2026-12-17 19:00:00+00",
-   "evento": "dota2-pckcp-yes-2026-12-17",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "mapa": 1,
-     "linha": null,
-     "lados": [
-      "PuckChamp",
-      "Yellow Submarine"
-     ],
-     "p1": 0.185,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.01,
-     "liquidez": 9550.45549008
-    },
-    {
-     "tipo": "child_moneyline",
-     "mapa": 2,
-     "linha": null,
-     "lados": [
-      "PuckChamp",
-      "Yellow Submarine"
-     ],
-     "p1": 0.205,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.07,
-     "liquidez": 679.2317
-    },
-    {
-     "tipo": "totals",
-     "mapa": 0,
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.3,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.06,
-     "liquidez": 297.27617325
-    },
-    {
-     "tipo": "map_handicap",
-     "mapa": 0,
-     "linha": -1.5,
-     "lados": [
-      "Yellow Submarine",
-      "PuckChamp"
-     ],
-     "p1": 0.695,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.03,
-     "liquidez": 6746.38150762
+     "spread": 0.05,
+     "liquidez": 1381.1577
     }
    ]
   },
@@ -281,7 +145,7 @@
    "p_b": 0.045,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 9114.7621,
+   "liquidez": 9254.4864,
    "volume": 911.602243,
    "bo": 1,
    "torneio": "IESF World Championship Group A",
@@ -292,11 +156,11 @@
   {
    "time_a": "Mongolia",
    "time_b": "Venezuela",
-   "p_a": 0.945,
-   "p_b": 0.055,
+   "p_a": 0.95,
+   "p_b": 0.05,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.03,
-   "liquidez": 3462.688,
+   "spread": 0.02,
+   "liquidez": 3481.9473,
    "volume": 503.747369,
    "bo": 1,
    "torneio": "IESF World Championship Group A",
@@ -307,11 +171,11 @@
   {
    "time_a": "Greece",
    "time_b": "South Africa",
-   "p_a": 0.92,
-   "p_b": 0.08,
+   "p_a": 0.925,
+   "p_b": 0.075,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.02,
-   "liquidez": 3628.0255,
+   "spread": 0.01,
+   "liquidez": 3681.7149,
    "volume": 188.761837,
    "bo": 1,
    "torneio": "IESF World Championship Group B",
@@ -326,7 +190,7 @@
    "p_b": 0.1,
    "fonte_preco": "meio_do_livro",
    "spread": 0.1,
-   "liquidez": 832.1765,
+   "liquidez": 804.6827,
    "volume": 787.261352,
    "bo": 1,
    "torneio": "IESF World Championship Group B",
@@ -337,12 +201,12 @@
   {
    "time_a": "New Zealand",
    "time_b": "Belarus",
-   "p_a": 0.065,
-   "p_b": 0.935,
+   "p_a": 0.05,
+   "p_b": 0.95,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.03,
-   "liquidez": 4010.5124,
-   "volume": 434.667487,
+   "spread": 0.02,
+   "liquidez": 4566.9914,
+   "volume": 439.667487,
    "bo": 1,
    "torneio": "IESF World Championship Group B",
    "inicio_utc": "2026-12-18 04:30:00+00",
