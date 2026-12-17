@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-12-17T19:24:29+00:00",
+ "coletado_em": "2026-12-17T19:57:35+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=102366",
  "partidas": [
   {
@@ -9,7 +9,7 @@
    "p_b": 0.28,
    "fonte_preco": "meio_do_livro",
    "spread": 0.08,
-   "liquidez": 5845.4566,
+   "liquidez": 5848.2166,
    "volume": 10169.006016,
    "bo": 3,
    "torneio": "EPL Masters Group A",
@@ -40,7 +40,7 @@
      "p1": 0.765,
      "fonte_preco": "meio_do_livro",
      "spread": 0.19,
-     "liquidez": 2293.1804
+     "liquidez": 2390.1876
     },
     {
      "tipo": "totals",
@@ -73,12 +73,12 @@
   {
    "time_a": "casinOK",
    "time_b": "Team Lynx",
-   "p_a": 0.275,
-   "p_b": 0.725,
+   "p_a": 0.375,
+   "p_b": 0.625,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 5335.44694923,
-   "volume": 12052.999576,
+   "spread": 0.15,
+   "liquidez": 3825.45994923,
+   "volume": 12364.989576,
    "bo": 3,
    "torneio": "EPL Masters Group A",
    "inicio_utc": "2026-12-20 13:00:00+00",
@@ -95,7 +95,7 @@
      "p1": 0.345,
      "fonte_preco": "meio_do_livro",
      "spread": 0.01,
-     "liquidez": 3349.85069935
+     "liquidez": 503.54159935
     },
     {
      "tipo": "child_moneyline",
@@ -105,10 +105,10 @@
       "casinOK",
       "Team Lynx"
      ],
-     "p1": 0.305,
+     "p1": 0.295,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.05,
-     "liquidez": 2413.3498
+     "spread": 0.07,
+     "liquidez": 193.5185
     },
     {
      "tipo": "totals",
@@ -121,7 +121,7 @@
      "p1": 0.415,
      "fonte_preco": "meio_do_livro",
      "spread": 0.07,
-     "liquidez": 1554.3591
+     "liquidez": 164.7291
     },
     {
      "tipo": "map_handicap",
@@ -134,18 +134,18 @@
      "p1": 0.525,
      "fonte_preco": "meio_do_livro",
      "spread": 0.05,
-     "liquidez": 1381.1577
+     "liquidez": 816.3576
     }
    ]
   },
   {
    "time_a": "Indonesia",
    "time_b": "Egypt",
-   "p_a": 0.955,
-   "p_b": 0.045,
+   "p_a": 0.95,
+   "p_b": 0.05,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 9254.4864,
+   "spread": 0.02,
+   "liquidez": 9082.4247,
    "volume": 911.602243,
    "bo": 1,
    "torneio": "IESF World Championship Group A",
@@ -156,11 +156,11 @@
   {
    "time_a": "Mongolia",
    "time_b": "Venezuela",
-   "p_a": 0.95,
-   "p_b": 0.05,
+   "p_a": 0.945,
+   "p_b": 0.055,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.02,
-   "liquidez": 3481.9473,
+   "spread": 0.03,
+   "liquidez": 3397.8102,
    "volume": 503.747369,
    "bo": 1,
    "torneio": "IESF World Championship Group A",
@@ -175,7 +175,7 @@
    "p_b": 0.075,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 3681.7149,
+   "liquidez": 3709.6214,
    "volume": 188.761837,
    "bo": 1,
    "torneio": "IESF World Championship Group B",
@@ -186,11 +186,11 @@
   {
    "time_a": "Iran",
    "time_b": "Argentina",
-   "p_a": 0.9,
-   "p_b": 0.1,
+   "p_a": 0.895,
+   "p_b": 0.105,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.1,
-   "liquidez": 804.6827,
+   "spread": 0.07,
+   "liquidez": 888.7251,
    "volume": 787.261352,
    "bo": 1,
    "torneio": "IESF World Championship Group B",
@@ -201,11 +201,11 @@
   {
    "time_a": "New Zealand",
    "time_b": "Belarus",
-   "p_a": 0.05,
-   "p_b": 0.95,
+   "p_a": 0.055,
+   "p_b": 0.945,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.02,
-   "liquidez": 4566.9914,
+   "spread": 0.03,
+   "liquidez": 4567.5795,
    "volume": 439.667487,
    "bo": 1,
    "torneio": "IESF World Championship Group B",
