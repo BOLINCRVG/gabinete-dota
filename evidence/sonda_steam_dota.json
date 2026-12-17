@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-16T20:01:46+00:00",
+ "quando": "2026-12-17T02:46:23+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9147247644,
-  "data": "2026-12-16T09:13:36.000Z"
+  "match_id": 9148472331,
+  "data": "2026-12-16T19:04:27.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -29,19 +29,19 @@
   "20368": {
    "status": 200,
    "partidas": 12,
-   "mais_novas_que_a_base": 3,
+   "mais_novas_que_a_base": 0,
    "resultado": 1
   },
   "20275": {
    "status": 200,
-   "partidas": 48,
-   "mais_novas_que_a_base": 12,
+   "partidas": 49,
+   "mais_novas_que_a_base": 1,
    "resultado": 1
   },
   "20277": {
    "status": 200,
    "partidas": 51,
-   "mais_novas_que_a_base": 3,
+   "mais_novas_que_a_base": 0,
    "resultado": 1
   }
  },
@@ -68,8 +68,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 22,
-  "com_scoreboard": 19,
+  "jogos": 9,
+  "com_scoreboard": 9,
   "estrutura_jogo": {
    "players": [
     {
@@ -138,47 +138,47 @@
     }
    }
   },
-  "lidos_pelo_app": 16,
+  "lidos_pelo_app": 7,
   "exemplo_lido": {
-   "radiant": "RIP Jurj Lachioasa ",
-   "dire": "SGPL",
+   "radiant": "Virgins IRL",
+   "dire": "D I R E B 0 Y S",
    "picks": [
     [
-     "126",
-     "14",
-     "54",
+     "49",
+     "32",
+     "135",
      "131",
-     "26"
+     "14"
     ],
     [
-     "49",
-     "47",
-     "32",
-     "87",
-     "30"
+     "16",
+     "69",
+     "67",
+     "119",
+     "64"
     ]
    ],
    "bans": [
     [
-     "91",
-     "102",
      "57",
-     "1",
-     "36",
-     "76",
-     "70"
+     "111",
+     "105",
+     "86",
+     "75",
+     "18",
+     "12"
     ],
     [
-     "86",
-     "34",
-     "107",
+     "77",
+     "102",
      "7",
-     "93",
      "38",
-     "108"
+     "88",
+     "126",
+     "70"
     ]
    ],
-   "duracao": 1259.4998779296875
+   "duracao": 572.10009765625
   }
  }
 }

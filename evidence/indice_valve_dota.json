@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-16T20:19:22+00:00",
+ "quando": "2026-12-17T03:02:14+00:00",
  "janela_dias": 60,
  "fantasmas_fora_do_modelo": {
   "motivo": "sala sem jogo: 10+ min e 0 abates dos dois lados",
@@ -1131,18 +1131,18 @@
  "ultima_rodada": {
   "ligas": 27,
   "so_opendota": 0,
-  "so_valve": 1,
+  "so_valve": 0,
   "liga_sem_resposta": [
-   "18941 OpenDota (HTTPError)",
    "19066 OpenDota (HTTPError)",
    "19635 OpenDota (HTTPError)",
-   "19944 OpenDota (HTTPError)"
+   "19944 OpenDota (HTTPError)",
+   "20026 OpenDota (HTTPError)"
   ],
   "ok": 0,
   "fantasma": 0,
   "sem_dados": 0,
   "adiadas_cota": 0,
-  "conferidas": 1,
+  "conferidas": 0,
   "trazidas": 0
  },
  "partidas": {
