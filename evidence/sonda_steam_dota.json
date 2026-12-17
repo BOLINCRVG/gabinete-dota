@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-17T02:46:23+00:00",
+ "quando": "2026-12-17T14:33:47+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9148472331,
-  "data": "2026-12-16T19:04:27.000Z"
+  "match_id": 9148667256,
+  "data": "2026-12-16T20:49:33.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -28,20 +28,20 @@
  "GetMatchHistory_por_liga": {
   "20368": {
    "status": 200,
-   "partidas": 12,
-   "mais_novas_que_a_base": 0,
+   "partidas": 24,
+   "mais_novas_que_a_base": 12,
    "resultado": 1
   },
   "20275": {
    "status": 200,
-   "partidas": 49,
-   "mais_novas_que_a_base": 1,
+   "partidas": 50,
+   "mais_novas_que_a_base": 12,
    "resultado": 1
   },
   "20277": {
    "status": 200,
    "partidas": 51,
-   "mais_novas_que_a_base": 0,
+   "mais_novas_que_a_base": 7,
    "resultado": 1
   }
  },
@@ -68,8 +68,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 9,
-  "com_scoreboard": 9,
+  "jogos": 42,
+  "com_scoreboard": 42,
   "estrutura_jogo": {
    "players": [
     {
@@ -78,18 +78,6 @@
      "team": "int"
     }
    ],
-   "radiant_team": {
-    "team_name": "str",
-    "team_id": "int",
-    "team_logo": "int",
-    "complete": "bool"
-   },
-   "dire_team": {
-    "team_name": "str",
-    "team_id": "int",
-    "team_logo": "int",
-    "complete": "bool"
-   },
    "lobby_id": "int",
    "match_id": "int",
    "spectators": "int",
@@ -138,47 +126,47 @@
     }
    }
   },
-  "lidos_pelo_app": 7,
+  "lidos_pelo_app": 28,
   "exemplo_lido": {
-   "radiant": "Virgins IRL",
-   "dire": "D I R E B 0 Y S",
+   "radiant": "",
+   "dire": "",
    "picks": [
     [
-     "49",
-     "32",
-     "135",
-     "131",
-     "14"
+     "5",
+     "97",
+     "15",
+     "72",
+     "22"
     ],
     [
-     "16",
-     "69",
-     "67",
-     "119",
-     "64"
+     "54",
+     "62",
+     "49",
+     "33",
+     "31"
     ]
    ],
    "bans": [
     [
-     "57",
-     "111",
-     "105",
-     "86",
+     "60",
+     "102",
      "75",
-     "18",
-     "12"
+     "51",
+     "14",
+     "52",
+     "39"
     ],
     [
-     "77",
-     "102",
-     "7",
-     "38",
-     "88",
-     "126",
-     "70"
+     "114",
+     "74",
+     "21",
+     "137",
+     "28",
+     "106",
+     "93"
     ]
    ],
-   "duracao": 572.10009765625
+   "duracao": 236.33331298828125
   }
  }
 }
