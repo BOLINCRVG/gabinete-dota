@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-17T15:24:31",
+ "gerado_em": "2026-12-17T17:51:31",
  "nota": 5.5,
  "por_area": {
   "dados": 6.5,
@@ -125,7 +125,7 @@
    "n": 3,
    "item": "pipeline com teste de integracao",
    "nota": 1.0,
-   "evidencia": "suite inteira verde na esteira (suite.yml): 6003 testes, 0d"
+   "evidencia": "suite inteira verde na esteira (suite.yml): 6006 testes, 0d"
   },
   {
    "area": "infra",
@@ -195,7 +195,7 @@
    "n": 6,
    "item": "desempenho computacional nao regrediu",
    "nota": 1.0,
-   "evidencia": "tempo medido no robo (suite.yml): carregar 0.0132s, previsoes 0.0543s, suite 154.376s"
+   "evidencia": "tempo medido no robo (suite.yml): carregar 0.014s, previsoes 0.0538s, suite 154.465s"
   },
   {
    "area": "monitor",

@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-17T14:33:47+00:00",
+ "quando": "2026-12-17T16:54:55+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9148667256,
-  "data": "2026-12-16T20:49:33.000Z"
+  "match_id": 9149918676,
+  "data": "2026-12-17T13:53:08.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -29,19 +29,19 @@
   "20368": {
    "status": 200,
    "partidas": 24,
-   "mais_novas_que_a_base": 12,
+   "mais_novas_que_a_base": 0,
    "resultado": 1
   },
   "20275": {
    "status": 200,
-   "partidas": 50,
-   "mais_novas_que_a_base": 12,
+   "partidas": 47,
+   "mais_novas_que_a_base": 3,
    "resultado": 1
   },
   "20277": {
    "status": 200,
    "partidas": 51,
-   "mais_novas_que_a_base": 7,
+   "mais_novas_que_a_base": 0,
    "resultado": 1
   }
  },
@@ -68,8 +68,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 42,
-  "com_scoreboard": 42,
+  "jogos": 20,
+  "com_scoreboard": 17,
   "estrutura_jogo": {
    "players": [
     {
@@ -94,12 +94,6 @@
      "score": "int",
      "tower_state": "int",
      "barracks_state": "int",
-     "picks": [
-      "dict"
-     ],
-     "bans": [
-      "dict"
-     ],
      "players": [
       "dict"
      ],
@@ -111,12 +105,6 @@
      "score": "int",
      "tower_state": "int",
      "barracks_state": "int",
-     "picks": [
-      "dict"
-     ],
-     "bans": [
-      "dict"
-     ],
      "players": [
       "dict"
      ],
@@ -126,47 +114,47 @@
     }
    }
   },
-  "lidos_pelo_app": 28,
+  "lidos_pelo_app": 10,
   "exemplo_lido": {
    "radiant": "",
    "dire": "",
    "picks": [
     [
-     "5",
-     "97",
-     "15",
-     "72",
-     "22"
+     "53",
+     "135",
+     "120",
+     "51",
+     "86"
     ],
     [
-     "54",
-     "62",
-     "49",
-     "33",
-     "31"
+     "106",
+     "67",
+     "85",
+     "128",
+     "26"
     ]
    ],
    "bans": [
     [
-     "60",
-     "102",
-     "75",
-     "51",
-     "14",
-     "52",
+     "114",
+     "104",
+     "95",
+     "93",
+     "10",
+     "4",
      "39"
     ],
     [
-     "114",
-     "74",
-     "21",
-     "137",
-     "28",
-     "106",
-     "93"
+     "16",
+     "102",
+     "49",
+     "90",
+     "29",
+     "70",
+     "54"
     ]
    ],
-   "duracao": 236.33331298828125
+   "duracao": 1179.36669921875
   }
  }
 }
