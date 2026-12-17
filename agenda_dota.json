@@ -1,11 +1,11 @@
 {
- "coletado_em": "2026-12-17T15:21:43+00:00",
+ "coletado_em": "2026-12-17T18:36:46+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "partidas": [
   {
-   "time_a": "Stariy Bog Team (1win Streamers League)",
-   "time_b": "TORONTOTOKYO Team (1win Streamers League)",
-   "inicio_utc": "2026-12-17 13:00:00+00",
+   "time_a": "Gpk Team (1win Streamers League)",
+   "time_b": "Gorgc Team (1win Streamers League)",
+   "inicio_utc": "2026-12-17 16:45:00+00",
    "bo": 3,
    "torneio": "1w Streamers League 4",
    "pagina": "1win Streamers League/4",
@@ -13,44 +13,14 @@
    "placar": "1-0"
   },
   {
-   "time_a": "Zero Tenacity",
-   "time_b": "CyberHero",
-   "inicio_utc": "2026-12-17 13:00:00+00",
-   "bo": 3,
-   "torneio": "EPL Masters IV",
-   "pagina": "EPL/Masters/4",
-   "terminado": false,
-   "placar": "1-1"
-  },
-  {
-   "time_a": "7Hope eSports",
-   "time_b": "Team Spirit Academy",
-   "inicio_utc": "2026-12-17 14:40:00+00",
-   "bo": 3,
-   "torneio": "CIS Battle 5",
-   "pagina": "NarodCast/CIS Battle/5",
-   "terminado": false,
-   "placar": "0-0"
-  },
-  {
-   "time_a": "Gpk Team (1win Streamers League)",
-   "time_b": "Gorgc Team (1win Streamers League)",
-   "inicio_utc": "2026-12-17 16:00:00+00",
-   "bo": 3,
-   "torneio": "1w Streamers League 4",
-   "pagina": "1win Streamers League/4",
-   "terminado": false,
-   "placar": ""
-  },
-  {
    "time_a": "HULIGANI",
    "time_b": "Zero Tenacity",
-   "inicio_utc": "2026-12-17 16:00:00+00",
+   "inicio_utc": "2026-12-17 17:00:00+00",
    "bo": 3,
    "torneio": "EPL Masters IV",
    "pagina": "EPL/Masters/4",
    "terminado": false,
-   "placar": ""
+   "placar": "0-1"
   },
   {
    "time_a": "MODUS",
@@ -60,12 +30,12 @@
    "torneio": "CIS Battle 5",
    "pagina": "NarodCast/CIS Battle/5",
    "terminado": false,
-   "placar": ""
+   "placar": "1-0"
   },
   {
    "time_a": "PuckChamp",
    "time_b": "Yellow Submarine",
-   "inicio_utc": "2026-12-17 19:00:00+00",
+   "inicio_utc": "2026-12-17 19:30:00+00",
    "bo": 3,
    "torneio": "EPL Masters IV",
    "pagina": "EPL/Masters/4",
@@ -393,34 +363,44 @@
    "placar": ""
   },
   {
-   "time_a": "Yellow Submarine",
-   "time_b": "MODUS",
-   "inicio_utc": "2026-12-17 11:00:00+00",
+   "time_a": "Execration",
+   "time_b": "Team Nemesis Academy",
+   "inicio_utc": "2026-12-20 07:00:00+00",
+   "bo": 3,
+   "torneio": "EPL World SEA S21",
+   "pagina": "EPL/World Series/Southeast Asia/21",
+   "terminado": false,
+   "placar": ""
+  },
+  {
+   "time_a": "7Hope eSports",
+   "time_b": "Team Spirit Academy",
+   "inicio_utc": "2026-12-17 14:40:00+00",
    "bo": 3,
    "torneio": "CIS Battle 5",
    "pagina": "NarodCast/CIS Battle/5",
    "terminado": true,
-   "placar": "1-2"
+   "placar": "0-2"
   },
   {
-   "time_a": "Yangon Galacticos",
-   "time_b": "RyVex Esports",
-   "inicio_utc": "2026-12-17 10:40:00+00",
+   "time_a": "Stariy Bog Team (1win Streamers League)",
+   "time_b": "TORONTOTOKYO Team (1win Streamers League)",
+   "inicio_utc": "2026-12-17 13:00:00+00",
    "bo": 3,
-   "torneio": "EPL World SEA S21",
-   "pagina": "EPL/World Series/Southeast Asia/21",
+   "torneio": "1w Streamers League 4",
+   "pagina": "1win Streamers League/4",
    "terminado": true,
-   "placar": "2-0"
+   "placar": "2-1"
   },
   {
-   "time_a": "Kalmychata",
-   "time_b": "Inner Circle x Insanity",
-   "inicio_utc": "2026-12-17 10:00:00+00",
+   "time_a": "Zero Tenacity",
+   "time_b": "CyberHero",
+   "inicio_utc": "2026-12-17 13:00:00+00",
    "bo": 3,
    "torneio": "EPL Masters IV",
    "pagina": "EPL/Masters/4",
    "terminado": true,
-   "placar": "2-0"
+   "placar": "1-2"
   }
  ],
  "jogos_na_pagina": 100
