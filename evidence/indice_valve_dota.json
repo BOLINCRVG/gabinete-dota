@@ -1,10 +1,17 @@
 {
- "quando": "2026-12-18T01:58:12+00:00",
+ "quando": "2026-12-18T16:47:11+00:00",
  "janela_dias": 60,
  "fantasmas_fora_do_modelo": {
   "motivo": "sala sem jogo: 10+ min e 0 abates dos dois lados",
-  "total": 161,
+  "total": 162,
   "partidas": [
+   {
+    "match_id": 9151856665,
+    "data": "2026-12-18T12:06",
+    "liga": "1win Streamers League #4",
+    "times": "Gorgc Team x TORONTOTOKYO Team",
+    "minutos": 57
+   },
    {
     "match_id": 9150499908,
     "data": "2026-12-17T17:56",
@@ -1136,7 +1143,7 @@
  },
  "como": "lista de cada liga ativa = OpenDota matchIds + Valve GetMatchHistory; detalhe na OpenDota",
  "ultima_rodada": {
-  "ligas": 27,
+  "ligas": 26,
   "so_opendota": 0,
   "so_valve": 0,
   "liga_sem_resposta": [],
@@ -1144,7 +1151,7 @@
   "fantasma": 0,
   "sem_dados": 0,
   "adiadas_cota": 0,
-  "conferidas": 0,
+  "conferidas": 2,
   "trazidas": 0
  },
  "partidas": {

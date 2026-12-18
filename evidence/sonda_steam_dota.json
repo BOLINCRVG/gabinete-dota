@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-18T01:43:45+00:00",
+ "quando": "2026-12-18T16:29:35+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9150153968,
-  "data": "2026-12-17T15:30:24.000Z"
+  "match_id": 9150850724,
+  "data": "2026-12-17T20:54:56.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -28,20 +28,20 @@
  "GetMatchHistory_por_liga": {
   "20368": {
    "status": 200,
-   "partidas": 24,
-   "mais_novas_que_a_base": 0,
+   "partidas": 29,
+   "mais_novas_que_a_base": 14,
    "resultado": 1
   },
   "20275": {
    "status": 200,
-   "partidas": 49,
-   "mais_novas_que_a_base": 7,
+   "partidas": 50,
+   "mais_novas_que_a_base": 14,
    "resultado": 1
   },
   "20277": {
    "status": 200,
-   "partidas": 51,
-   "mais_novas_que_a_base": 0,
+   "partidas": 45,
+   "mais_novas_que_a_base": 4,
    "resultado": 1
   }
  },
@@ -68,8 +68,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 10,
-  "com_scoreboard": 8,
+  "jogos": 23,
+  "com_scoreboard": 23,
   "estrutura_jogo": {
    "players": [
     {
@@ -78,18 +78,6 @@
      "team": "int"
     }
    ],
-   "radiant_team": {
-    "team_name": "str",
-    "team_id": "int",
-    "team_logo": "int",
-    "complete": "bool"
-   },
-   "dire_team": {
-    "team_name": "str",
-    "team_id": "int",
-    "team_logo": "int",
-    "complete": "bool"
-   },
    "lobby_id": "int",
    "match_id": "int",
    "spectators": "int",
@@ -138,47 +126,47 @@
     }
    }
   },
-  "lidos_pelo_app": 6,
+  "lidos_pelo_app": 8,
   "exemplo_lido": {
-   "radiant": "Guardians Gamers",
-   "dire": "PX Gaming ",
+   "radiant": "",
+   "dire": "",
    "picks": [
     [
-     "49",
-     "120",
-     "69",
-     "30",
-     "20"
+     "18",
+     "113",
+     "26",
+     "66",
+     "75"
     ],
     [
-     "19",
-     "16",
-     "135",
-     "88",
-     "75"
+     "53",
+     "32",
+     "31",
+     "96",
+     "27"
     ]
    ],
    "bans": [
     [
-     "97",
+     "7",
+     "33",
      "74",
-     "68",
-     "13",
-     "29",
-     "35",
-     "36"
+     "94",
+     "61",
+     "76",
+     "70"
     ],
     [
-     "43",
-     "65",
-     "114",
-     "87",
-     "54",
-     "8",
-     "145"
+     "86",
+     "39",
+     "35",
+     "104",
+     "42",
+     "93",
+     "12"
     ]
    ],
-   "duracao": 1751.466796875
+   "duracao": 970.7000732421875
   }
  }
 }
