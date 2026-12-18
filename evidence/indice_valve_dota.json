@@ -1,10 +1,17 @@
 {
- "quando": "2026-12-17T17:10:13+00:00",
+ "quando": "2026-12-18T01:58:12+00:00",
  "janela_dias": 60,
  "fantasmas_fora_do_modelo": {
   "motivo": "sala sem jogo: 10+ min e 0 abates dos dois lados",
-  "total": 160,
+  "total": 161,
   "partidas": [
+   {
+    "match_id": 9150499908,
+    "data": "2026-12-17T17:56",
+    "liga": "Ultras Dota Pro League  2026-2027",
+    "times": "Air Defence x KIRIN",
+    "minutos": 62
+   },
    {
     "match_id": 9139820805,
     "data": "2026-12-13T07:20",
@@ -1129,7 +1136,7 @@
  },
  "como": "lista de cada liga ativa = OpenDota matchIds + Valve GetMatchHistory; detalhe na OpenDota",
  "ultima_rodada": {
-  "ligas": 28,
+  "ligas": 27,
   "so_opendota": 0,
   "so_valve": 0,
   "liga_sem_resposta": [],
