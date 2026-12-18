@@ -1,36 +1,26 @@
 {
- "coletado_em": "2026-12-18T18:26:39+00:00",
+ "coletado_em": "2026-12-18T22:25:37+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "partidas": [
   {
-   "time_a": "CyberHero",
-   "time_b": "HULIGANI",
-   "inicio_utc": "2026-12-18 17:00:00+00",
-   "bo": 3,
-   "torneio": "EPL Masters IV",
-   "pagina": "EPL/Masters/4",
-   "terminado": false,
-   "placar": "1-0"
-  },
-  {
    "time_a": "Avice Team (1win Streamers League)",
    "time_b": "Lizok ssk Team (1win Streamers League)",
-   "inicio_utc": "2026-12-18 18:00:00+00",
+   "inicio_utc": "2026-12-18 18:20:00+00",
    "bo": 3,
    "torneio": "1w Streamers League 4",
    "pagina": "1win Streamers League/4",
    "terminado": false,
-   "placar": ""
+   "placar": "1-1"
   },
   {
    "time_a": "Team Lynx",
    "time_b": "Zero Tenacity",
-   "inicio_utc": "2026-12-18 19:30:00+00",
+   "inicio_utc": "2026-12-18 21:00:00+00",
    "bo": 3,
    "torneio": "EPL Masters IV",
    "pagina": "EPL/Masters/4",
    "terminado": false,
-   "placar": ""
+   "placar": "0-1"
   },
   {
    "time_a": "Indonesia",
@@ -53,16 +43,6 @@
    "placar": ""
   },
   {
-   "time_a": "RyVex Esports",
-   "time_b": "Cloud Rising",
-   "inicio_utc": "2026-12-19 04:00:00+00",
-   "bo": 3,
-   "torneio": "EPL World SEA S21",
-   "pagina": "EPL/World Series/Southeast Asia/21",
-   "terminado": false,
-   "placar": ""
-  },
-  {
    "time_a": "Xtreme Gaming",
    "time_b": "Yakult Brothers.QuestionMark",
    "inicio_utc": "2026-12-19 05:00:00+00",
@@ -79,16 +59,6 @@
    "bo": 3,
    "torneio": "ESL Challenger CN S4",
    "pagina": "ESL/Challenger China/4",
-   "terminado": false,
-   "placar": ""
-  },
-  {
-   "time_a": "Cloud Rising",
-   "time_b": "Resp Gaming",
-   "inicio_utc": "2026-12-19 07:00:00+00",
-   "bo": 3,
-   "torneio": "EPL World SEA S21",
-   "pagina": "EPL/World Series/Southeast Asia/21",
    "terminado": false,
    "placar": ""
   },
@@ -129,16 +99,6 @@
    "bo": 3,
    "torneio": "EPL Masters IV",
    "pagina": "EPL/Masters/4",
-   "terminado": false,
-   "placar": ""
-  },
-  {
-   "time_a": "Cloud Rising",
-   "time_b": "Execration",
-   "inicio_utc": "2026-12-19 10:00:00+00",
-   "bo": 3,
-   "torneio": "EPL World SEA S21",
-   "pagina": "EPL/World Series/Southeast Asia/21",
    "terminado": false,
    "placar": ""
   },
@@ -303,6 +263,26 @@
    "placar": ""
   },
   {
+   "time_a": "Cloud Rising",
+   "time_b": "RyVex Esports",
+   "inicio_utc": "2026-12-21 04:00:00+00",
+   "bo": 3,
+   "torneio": "EPL World SEA S21",
+   "pagina": "EPL/World Series/Southeast Asia/21",
+   "terminado": false,
+   "placar": ""
+  },
+  {
+   "time_a": "Cloud Rising",
+   "time_b": "Execration",
+   "inicio_utc": "2026-12-21 07:00:00+00",
+   "bo": 3,
+   "torneio": "EPL World SEA S21",
+   "pagina": "EPL/World Series/Southeast Asia/21",
+   "terminado": false,
+   "placar": ""
+  },
+  {
    "time_a": "Monaspa",
    "time_b": "Level UP",
    "inicio_utc": "2026-12-21 08:00:00+00",
@@ -353,6 +333,36 @@
    "placar": ""
   },
   {
+   "time_a": "Yellow Submarine",
+   "time_b": "MODUS",
+   "inicio_utc": "2026-12-21 16:00:00+00",
+   "bo": 3,
+   "torneio": "EPL Masters IV",
+   "pagina": "EPL/Masters/4",
+   "terminado": false,
+   "placar": ""
+  },
+  {
+   "time_a": "Zero Tenacity",
+   "time_b": "Team Spirit Academy",
+   "inicio_utc": "2026-12-21 17:00:00+00",
+   "bo": 3,
+   "torneio": "CIS Battle 5",
+   "pagina": "NarodCast/CIS Battle/5",
+   "terminado": false,
+   "placar": ""
+  },
+  {
+   "time_a": "CyberHero",
+   "time_b": "HULIGANI",
+   "inicio_utc": "2026-12-18 17:00:00+00",
+   "bo": 3,
+   "torneio": "EPL Masters IV",
+   "pagina": "EPL/Masters/4",
+   "terminado": true,
+   "placar": "1-2"
+  },
+  {
    "time_a": "Monaspa",
    "time_b": "Team Synapse",
    "inicio_utc": "2026-12-18 17:00:00+00",
@@ -361,36 +371,6 @@
    "pagina": "NarodCast/CIS Battle/5",
    "terminado": true,
    "placar": ""
-  },
-  {
-   "time_a": "Stariy Bog Team (1win Streamers League)",
-   "time_b": "Gpk Team (1win Streamers League)",
-   "inicio_utc": "2026-12-18 14:40:00+00",
-   "bo": 3,
-   "torneio": "1w Streamers League 4",
-   "pagina": "1win Streamers League/4",
-   "terminado": true,
-   "placar": "0-2"
-  },
-  {
-   "time_a": "Yellow Submarine",
-   "time_b": "Zero Tenacity",
-   "inicio_utc": "2026-12-18 14:00:00+00",
-   "bo": 3,
-   "torneio": "CIS Battle 5",
-   "pagina": "NarodCast/CIS Battle/5",
-   "terminado": true,
-   "placar": "2-0"
-  },
-  {
-   "time_a": "Inner Circle x Insanity",
-   "time_b": "PuckChamp",
-   "inicio_utc": "2026-12-18 13:00:00+00",
-   "bo": 3,
-   "torneio": "EPL Masters IV",
-   "pagina": "EPL/Masters/4",
-   "terminado": true,
-   "placar": "2-1"
   }
  ],
  "jogos_na_pagina": 100
