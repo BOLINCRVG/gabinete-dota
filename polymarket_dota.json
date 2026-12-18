@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-12-18T14:20:52+00:00",
+ "coletado_em": "2026-12-18T18:22:53+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=102366",
  "partidas": [
   {
@@ -9,8 +9,8 @@
    "p_b": 0.31,
    "fonte_preco": "meio_do_livro",
    "spread": 0.02,
-   "liquidez": 5879.51087756,
-   "volume": 10237.908239,
+   "liquidez": 5807.27807756,
+   "volume": 10297.908239,
    "bo": 3,
    "torneio": "EPL Masters Group A",
    "inicio_utc": "2026-12-23 16:00:00+00",
@@ -24,10 +24,10 @@
       "HULIGANI",
       "Team Synapse"
      ],
-     "p1": 0.56,
+     "p1": 0.61,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.14,
-     "liquidez": 383.066
+     "spread": 0.1,
+     "liquidez": 486.3856
     },
     {
      "tipo": "child_moneyline",
@@ -39,8 +39,8 @@
      ],
      "p1": 0.775,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.19,
-     "liquidez": 2492.8413
+     "spread": 0.17,
+     "liquidez": 2427.0912
     },
     {
      "tipo": "totals",
@@ -50,10 +50,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.41,
+     "p1": 0.435,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.18,
-     "liquidez": 108.5909
+     "spread": 0.13,
+     "liquidez": 116.4897
     },
     {
      "tipo": "map_handicap",
@@ -63,22 +63,22 @@
       "HULIGANI",
       "Team Synapse"
      ],
-     "p1": 0.525,
+     "p1": 0.545,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.07,
-     "liquidez": 149.0752
+     "spread": 0.03,
+     "liquidez": 373.6298
     }
    ]
   },
   {
    "time_a": "casinOK",
    "time_b": "Team Lynx",
-   "p_a": 0.295,
-   "p_b": 0.705,
+   "p_a": 0.395,
+   "p_b": 0.605,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.05,
-   "liquidez": 4350.27820254,
-   "volume": 12438.077353,
+   "spread": 0.11,
+   "liquidez": 3936.66760254,
+   "volume": 13188.957353,
    "bo": 3,
    "torneio": "EPL Masters Group A",
    "inicio_utc": "2026-12-20 13:00:00+00",
@@ -95,7 +95,7 @@
      "p1": 0.37,
      "fonte_preco": "meio_do_livro",
      "spread": 0.1,
-     "liquidez": 443.38699884
+     "liquidez": 445.50769884
     },
     {
      "tipo": "child_moneyline",
@@ -108,7 +108,7 @@
      "p1": 0.305,
      "fonte_preco": "meio_do_livro",
      "spread": 0.05,
-     "liquidez": 167.2579
+     "liquidez": 166.101
     },
     {
      "tipo": "totals",
@@ -121,7 +121,7 @@
      "p1": 0.41,
      "fonte_preco": "meio_do_livro",
      "spread": 0.08,
-     "liquidez": 154.0755
+     "liquidez": 154.0858
     },
     {
      "tipo": "map_handicap",
@@ -134,155 +134,19 @@
      "p1": 0.535,
      "fonte_preco": "meio_do_livro",
      "spread": 0.03,
-     "liquidez": 801.599
-    }
-   ]
-  },
-  {
-   "time_a": "Monaspa",
-   "time_b": "Team Synapse",
-   "p_a": 0.585,
-   "p_b": 0.415,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 8695.10779415,
-   "volume": 3875.560934,
-   "bo": 3,
-   "torneio": "CIS Battle Group Stage",
-   "inicio_utc": "2026-12-18 17:00:00+00",
-   "evento": "dota2-mnsp-synaps-2026-12-18",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "mapa": 1,
-     "linha": null,
-     "lados": [
-      "Monaspa",
-      "Team Synapse"
-     ],
-     "p1": 0.55,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.06,
-     "liquidez": 3728.5013
-    },
-    {
-     "tipo": "child_moneyline",
-     "mapa": 2,
-     "linha": null,
-     "lados": [
-      "Monaspa",
-      "Team Synapse"
-     ],
-     "p1": 0.515,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.09,
-     "liquidez": 2703.3069
-    },
-    {
-     "tipo": "totals",
-     "mapa": 0,
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.465,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.07,
-     "liquidez": 339.3135
-    },
-    {
-     "tipo": "map_handicap",
-     "mapa": 0,
-     "linha": -1.5,
-     "lados": [
-      "Monaspa",
-      "Team Synapse"
-     ],
-     "p1": 0.33,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.06,
-     "liquidez": 371.9712861
-    }
-   ]
-  },
-  {
-   "time_a": "CyberHero",
-   "time_b": "HULIGANI",
-   "p_a": 0.595,
-   "p_b": 0.405,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 17874.54268733,
-   "volume": 514.602712,
-   "bo": 3,
-   "torneio": "EPL Masters Group A",
-   "inicio_utc": "2026-12-18 16:00:00+00",
-   "evento": "dota2-ch1-huliga-2026-12-18",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "mapa": 1,
-     "linha": null,
-     "lados": [
-      "CyberHero",
-      "HULIGANI"
-     ],
-     "p1": 0.57,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.02,
-     "liquidez": 5924.438
-    },
-    {
-     "tipo": "child_moneyline",
-     "mapa": 2,
-     "linha": null,
-     "lados": [
-      "CyberHero",
-      "HULIGANI"
-     ],
-     "p1": 0.585,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.01,
-     "liquidez": 5317.5397
-    },
-    {
-     "tipo": "totals",
-     "mapa": 0,
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.49,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.02,
-     "liquidez": 6114.4385
-    },
-    {
-     "tipo": "map_handicap",
-     "mapa": 0,
-     "linha": -1.5,
-     "lados": [
-      "CyberHero",
-      "HULIGANI"
-     ],
-     "p1": 0.345,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.01,
-     "liquidez": 13770.8997017
+     "liquidez": 818.3097
     }
    ]
   },
   {
    "time_a": "Team Lynx",
    "time_b": "Zero Tenacity",
-   "p_a": 0.535,
-   "p_b": 0.465,
+   "p_a": 0.545,
+   "p_b": 0.455,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 13186.1061,
-   "volume": 1219.402794,
+   "liquidez": 17941.48903878,
+   "volume": 1620.120331,
    "bo": 3,
    "torneio": "EPL Masters Group A",
    "inicio_utc": "2026-12-18 19:00:00+00",
@@ -298,8 +162,8 @@
      ],
      "p1": 0.535,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.03,
-     "liquidez": 5840.7804
+     "spread": 0.01,
+     "liquidez": 7581.7241
     },
     {
      "tipo": "child_moneyline",
@@ -311,8 +175,8 @@
      ],
      "p1": 0.535,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.03,
-     "liquidez": 6058.8648
+     "spread": 0.01,
+     "liquidez": 6489.0243
     },
     {
      "tipo": "totals",
@@ -324,8 +188,8 @@
      ],
      "p1": 0.495,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.03,
-     "liquidez": 5304.6807
+     "spread": 0.01,
+     "liquidez": 7849.2931
     },
     {
      "tipo": "map_handicap",
@@ -335,22 +199,22 @@
       "Team Lynx",
       "Zero Tenacity"
      ],
-     "p1": 0.3,
+     "p1": 0.295,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.04,
-     "liquidez": 10708.4789
+     "spread": 0.01,
+     "liquidez": 15628.2869
     }
    ]
   },
   {
    "time_a": "Xtreme Gaming",
    "time_b": "Yakult Brothers.QuestionMark",
-   "p_a": 0.805,
-   "p_b": 0.195,
+   "p_a": 0.935,
+   "p_b": 0.065,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 2641.72304555,
-   "volume": 442.46719,
+   "liquidez": 3097.1212,
+   "volume": 599.485066,
    "bo": 3,
    "torneio": "ESL Challenger China Playoffs",
    "inicio_utc": "2026-12-19 05:00:00+00",
@@ -364,10 +228,10 @@
       "Xtreme Gaming",
       "Yakult Brothers.QuestionMark"
      ],
-     "p1": 0.545,
+     "p1": 0.54,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.77,
-     "liquidez": 121.8104
+     "spread": 0.76,
+     "liquidez": 112.0074
     },
     {
      "tipo": "child_moneyline",
@@ -377,10 +241,10 @@
       "Xtreme Gaming",
       "Yakult Brothers.QuestionMark"
      ],
-     "p1": 0.75,
+     "p1": 0.745,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.36,
-     "liquidez": 237.7569
+     "spread": 0.35,
+     "liquidez": 232.5595
     },
     {
      "tipo": "totals",
@@ -390,22 +254,35 @@
       "Over",
       "Under"
      ],
+     "p1": 0.52,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.8,
+     "liquidez": 23.3851
+    },
+    {
+     "tipo": "map_handicap",
+     "mapa": 0,
+     "linha": -1.5,
+     "lados": [
+      "Xtreme Gaming",
+      "Yakult Brothers.QuestionMark"
+     ],
      "p1": 0.5,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.98,
-     "liquidez": 2.5
+     "spread": 0.8,
+     "liquidez": 48.0986
     }
    ]
   },
   {
    "time_a": "Yakult Brothers",
    "time_b": "Novus Gaming",
-   "p_a": 0.645,
-   "p_b": 0.355,
+   "p_a": 0.685,
+   "p_b": 0.315,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.09,
-   "liquidez": 327.0229,
-   "volume": 160.317173,
+   "spread": 0.03,
+   "liquidez": 1435.3551,
+   "volume": 293.007109,
    "bo": 3,
    "torneio": "ESL Challenger China Playoffs",
    "inicio_utc": "2026-12-19 05:00:00+00",
@@ -419,10 +296,10 @@
       "Yakult Brothers",
       "Novus Gaming"
      ],
-     "p1": 0.51,
+     "p1": 0.695,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.68,
-     "liquidez": 121.4702
+     "spread": 0.19,
+     "liquidez": 402.5361
     },
     {
      "tipo": "child_moneyline",
@@ -432,10 +309,10 @@
       "Yakult Brothers",
       "Novus Gaming"
      ],
-     "p1": 0.53,
+     "p1": 0.695,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.78,
-     "liquidez": 89.159
+     "spread": 0.19,
+     "liquidez": 391.6436
     },
     {
      "tipo": "totals",
@@ -447,20 +324,33 @@
      ],
      "p1": 0.5,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.98,
-     "liquidez": 2.5
+     "spread": 0.42,
+     "liquidez": 78.1211
+    },
+    {
+     "tipo": "map_handicap",
+     "mapa": 0,
+     "linha": -1.5,
+     "lados": [
+      "Yakult Brothers",
+      "Novus Gaming"
+     ],
+     "p1": 0.49,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.52,
+     "liquidez": 98.6491
     }
    ]
   },
   {
    "time_a": "Team Resilience",
    "time_b": "Cloud Rising",
-   "p_a": 0.86,
-   "p_b": 0.14,
+   "p_a": 0.83,
+   "p_b": 0.17,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.12,
-   "liquidez": 527.3279,
-   "volume": 177.842565,
+   "spread": 0.02,
+   "liquidez": 1335.7421331,
+   "volume": 376.998097,
    "bo": 3,
    "torneio": "ESL Challenger China Playoffs",
    "inicio_utc": "2026-12-19 08:00:00+00",
@@ -474,10 +364,10 @@
       "Team Resilience",
       "Cloud Rising"
      ],
-     "p1": 0.78,
+     "p1": 0.75,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.22,
-     "liquidez": 137.7089
+     "spread": 0.2,
+     "liquidez": 197.019
     },
     {
      "tipo": "child_moneyline",
@@ -487,10 +377,10 @@
       "Team Resilience",
       "Cloud Rising"
      ],
-     "p1": 0.78,
+     "p1": 0.745,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.22,
-     "liquidez": 157.4985
+     "spread": 0.19,
+     "liquidez": 203.2354
     },
     {
      "tipo": "totals",
@@ -500,10 +390,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.5,
+     "p1": 0.395,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.72,
-     "liquidez": 37.6535
+     "spread": 0.31,
+     "liquidez": 95.8472
     },
     {
      "tipo": "map_handicap",
@@ -513,22 +403,22 @@
       "Team Resilience",
       "Cloud Rising"
      ],
-     "p1": 0.75,
+     "p1": 0.635,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.34,
-     "liquidez": 22.9994
+     "spread": 0.23,
+     "liquidez": 132.2879
     }
    ]
   },
   {
    "time_a": "Team Tidebound",
    "time_b": "Resp Gaming",
-   "p_a": 0.875,
-   "p_b": 0.125,
+   "p_a": 0.855,
+   "p_b": 0.145,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.03,
-   "liquidez": 1636.2937,
-   "volume": 221.441803,
+   "spread": 0.01,
+   "liquidez": 1443.5041,
+   "volume": 2335.622806,
    "bo": 3,
    "torneio": "ESL Challenger China Playoffs",
    "inicio_utc": "2026-12-19 08:00:00+00",
@@ -542,10 +432,10 @@
       "Team Tidebound",
       "Resp Gaming"
      ],
-     "p1": 0.75,
+     "p1": 0.77,
      "fonte_preco": "meio_do_livro",
      "spread": 0.08,
-     "liquidez": 237.94541842
+     "liquidez": 509.69641842
     },
     {
      "tipo": "child_moneyline",
@@ -555,10 +445,10 @@
       "Team Tidebound",
       "Resp Gaming"
      ],
-     "p1": 0.715,
+     "p1": 0.75,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.15,
-     "liquidez": 284.1322
+     "spread": 0.18,
+     "liquidez": 236.458
     },
     {
      "tipo": "totals",
@@ -568,10 +458,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.5,
+     "p1": 0.52,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.98,
-     "liquidez": 2.5
+     "spread": 0.66,
+     "liquidez": 38.6019
     },
     {
      "tipo": "map_handicap",
@@ -581,22 +471,22 @@
       "Team Tidebound",
       "Resp Gaming"
      ],
-     "p1": 0.5,
+     "p1": 0.475,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.92,
-     "liquidez": 5.1
+     "spread": 0.65,
+     "liquidez": 73.2966
     }
    ]
   },
   {
    "time_a": "Indonesia",
    "time_b": "North Macedonia",
-   "p_a": 0.885,
-   "p_b": 0.115,
+   "p_a": 0.865,
+   "p_b": 0.135,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.03,
-   "liquidez": 327.0689,
-   "volume": 28.333336,
+   "spread": 0.01,
+   "liquidez": 2492.927096,
+   "volume": 811.753331,
    "bo": 3,
    "torneio": "IESF World Championship Playoffs",
    "inicio_utc": "2026-12-19 03:00:00+00",
@@ -610,10 +500,10 @@
       "Indonesia",
       "North Macedonia"
      ],
-     "p1": 0.5,
+     "p1": 0.78,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.82,
-     "liquidez": 81.0592
+     "spread": 0.16,
+     "liquidez": 267.607
     },
     {
      "tipo": "child_moneyline",
@@ -623,10 +513,120 @@
       "Indonesia",
       "North Macedonia"
      ],
-     "p1": 0.49,
+     "p1": 0.78,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.82,
-     "liquidez": 92.9387
+     "spread": 0.16,
+     "liquidez": 244.5896
+    },
+    {
+     "tipo": "totals",
+     "mapa": 0,
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.335,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.09,
+     "liquidez": 87.1133
+    }
+   ]
+  },
+  {
+   "time_a": "Mongolia",
+   "time_b": "Belarus",
+   "p_a": 0.405,
+   "p_b": 0.595,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.01,
+   "liquidez": 1999.9512,
+   "volume": 1174.395826,
+   "bo": 3,
+   "torneio": "IESF World Championship Playoffs",
+   "inicio_utc": "2026-12-19 03:00:00+00",
+   "evento": "dota2-mgl-blr-2026-12-18",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "mapa": 1,
+     "linha": null,
+     "lados": [
+      "Mongolia",
+      "Belarus"
+     ],
+     "p1": 0.44,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.16,
+     "liquidez": 281.3249
+    },
+    {
+     "tipo": "child_moneyline",
+     "mapa": 2,
+     "linha": null,
+     "lados": [
+      "Mongolia",
+      "Belarus"
+     ],
+     "p1": 0.44,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.18,
+     "liquidez": 291.7623
+    },
+    {
+     "tipo": "totals",
+     "mapa": 0,
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.495,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.19,
+     "liquidez": 112.9565
+    }
+   ]
+  },
+  {
+   "time_a": "Level UP",
+   "time_b": "Legends Gaming",
+   "p_a": 0.145,
+   "p_b": 0.855,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.13,
+   "liquidez": 707.9245,
+   "volume": 123.584762,
+   "bo": 3,
+   "torneio": "CIS Battle Group Stage",
+   "inicio_utc": "2026-12-19 08:00:00+00",
+   "evento": "dota2-lvlup1-legend1-2026-12-19",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "mapa": 1,
+     "linha": null,
+     "lados": [
+      "Level UP",
+      "Legends Gaming"
+     ],
+     "p1": 0.51,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.9,
+     "liquidez": 83.4493
+    },
+    {
+     "tipo": "child_moneyline",
+     "mapa": 2,
+     "linha": null,
+     "lados": [
+      "Level UP",
+      "Legends Gaming"
+     ],
+     "p1": 0.505,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.91,
+     "liquidez": 99.823
     },
     {
      "tipo": "totals",
@@ -644,44 +644,44 @@
    ]
   },
   {
-   "time_a": "Mongolia",
-   "time_b": "Belarus",
-   "p_a": 0.445,
-   "p_b": 0.555,
+   "time_a": "7Hope eSports",
+   "time_b": "Monaspa",
+   "p_a": 0.185,
+   "p_b": 0.815,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 1405.91171416,
-   "volume": 124.404286,
+   "spread": 0.13,
+   "liquidez": 416.2201,
+   "volume": null,
    "bo": 3,
-   "torneio": "IESF World Championship Playoffs",
-   "inicio_utc": "2026-12-19 03:00:00+00",
-   "evento": "dota2-mgl-blr-2026-12-18",
+   "torneio": "CIS Battle Group Stage",
+   "inicio_utc": "2026-12-19 11:00:00+00",
+   "evento": "dota2-7hopee-mnsp-2026-12-19",
    "mercados": [
     {
      "tipo": "child_moneyline",
      "mapa": 1,
      "linha": null,
      "lados": [
-      "Mongolia",
-      "Belarus"
+      "7Hope eSports",
+      "Monaspa"
      ],
      "p1": 0.5,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.8,
-     "liquidez": 96.2311
+     "spread": 0.92,
+     "liquidez": 82.5856
     },
     {
      "tipo": "child_moneyline",
      "mapa": 2,
      "linha": null,
      "lados": [
-      "Mongolia",
-      "Belarus"
+      "7Hope eSports",
+      "Monaspa"
      ],
-     "p1": 0.505,
+     "p1": 0.51,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.81,
-     "liquidez": 85.4329
+     "spread": 0.86,
+     "liquidez": 84.4987
     },
     {
      "tipo": "totals",
@@ -693,8 +693,118 @@
      ],
      "p1": 0.5,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.46,
-     "liquidez": 36.9
+     "spread": 0.98,
+     "liquidez": 2.5
+    }
+   ]
+  },
+  {
+   "time_a": "Yellow Submarine",
+   "time_b": "Monaspa",
+   "p_a": 0.835,
+   "p_b": 0.165,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.21,
+   "liquidez": 186.1509,
+   "volume": null,
+   "bo": 3,
+   "torneio": "CIS Battle Group Stage",
+   "inicio_utc": "2026-12-19 14:00:00+00",
+   "evento": "dota2-yes-mnsp-2026-12-19",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "mapa": 1,
+     "linha": null,
+     "lados": [
+      "Yellow Submarine",
+      "Monaspa"
+     ],
+     "p1": 0.49,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.9,
+     "liquidez": 83.4493
+    },
+    {
+     "tipo": "child_moneyline",
+     "mapa": 2,
+     "linha": null,
+     "lados": [
+      "Yellow Submarine",
+      "Monaspa"
+     ],
+     "p1": 0.5,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.92,
+     "liquidez": 82.6345
+    },
+    {
+     "tipo": "totals",
+     "mapa": 0,
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.98,
+     "liquidez": 2.5
+    }
+   ]
+  },
+  {
+   "time_a": "Zero Tenacity",
+   "time_b": "Team Synapse",
+   "p_a": 0.54,
+   "p_b": 0.46,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.04,
+   "liquidez": 496.9357,
+   "volume": null,
+   "bo": 3,
+   "torneio": "CIS Battle Group Stage",
+   "inicio_utc": "2026-12-19 17:00:00+00",
+   "evento": "dota2-z10-synaps-2026-12-19",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "mapa": 1,
+     "linha": null,
+     "lados": [
+      "Zero Tenacity",
+      "Team Synapse"
+     ],
+     "p1": 0.51,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.86,
+     "liquidez": 100.4595
+    },
+    {
+     "tipo": "child_moneyline",
+     "mapa": 2,
+     "linha": null,
+     "lados": [
+      "Zero Tenacity",
+      "Team Synapse"
+     ],
+     "p1": 0.505,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.91,
+     "liquidez": 82.4198
+    },
+    {
+     "tipo": "totals",
+     "mapa": 0,
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.98,
+     "liquidez": 2.5
     }
    ]
   }
