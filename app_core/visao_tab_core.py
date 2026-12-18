@@ -1389,3 +1389,17 @@ def render_visao_tab(*, st: Any, ctx: Mapping[str, Any]) -> None:
     p_ml_scope = _pmap_u if ml_mode == "map" else _pser_u
     core_set_ml_scope(st.session_state, p_ml_scope)
 
+
+
+    # 18/12/2026 (ele: "pode fazer os cartoes de kills do Dota"): os MESMOS cartoes do LoL no fim do confronto, com o
+    # motor medido no cego para o Dota (app_core/kills_jogadores_dota_core.py). Nunca derruba a aba.
+    try:
+        from pathlib import Path as _PK
+        from app_core import kills_cartoes_core as _kc
+        from app_core import kills_jogadores_dota_core as _kjd
+        _ekd = _kjd.carregar(_PK(__file__).resolve().parents[1])
+        _kc.render(st, df_pl=None, time_a=teamA, time_b=teamB, p_time_a=_pmap_u, lineup_a=[], lineup_b=[],
+                   chave=f"kc_{_safe_key(str(teamA))}_{_safe_key(str(teamB))}",
+                   projecao=_kjd.projecoes(_ekd, str(teamA), str(teamB), _pmap_u), r_nb=_kjd.R_NB, nota=_kjd.NOTA)
+    except Exception as _kc_exc:  # noqa: BLE001
+        st.warning(f"Kills de jogadores indisponíveis ({type(_kc_exc).__name__}: {_kc_exc}).")
