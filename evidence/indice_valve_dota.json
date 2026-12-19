@@ -1,10 +1,17 @@
 {
- "quando": "2026-12-19T01:56:47+00:00",
+ "quando": "2026-12-19T15:52:08+00:00",
  "janela_dias": 60,
  "fantasmas_fora_do_modelo": {
   "motivo": "sala sem jogo: 10+ min e 0 abates dos dois lados",
-  "total": 162,
+  "total": 163,
   "partidas": [
+   {
+    "match_id": 9154381655,
+    "data": "2026-12-19T12:33",
+    "liga": "PREMIER SERIES 2",
+    "times": "Monaspa x 7Hope eSports",
+    "minutos": 61
+   },
    {
     "match_id": 9151856665,
     "data": "2026-12-18T12:06",
@@ -1143,15 +1150,15 @@
  },
  "como": "lista de cada liga ativa = OpenDota matchIds + Valve GetMatchHistory; detalhe na OpenDota",
  "ultima_rodada": {
-  "ligas": 26,
+  "ligas": 27,
   "so_opendota": 0,
   "so_valve": 0,
   "liga_sem_resposta": [],
   "ok": 0,
-  "fantasma": 0,
+  "fantasma": 1,
   "sem_dados": 0,
   "adiadas_cota": 0,
-  "conferidas": 0,
+  "conferidas": 2,
   "trazidas": 0
  },
  "partidas": {
@@ -2482,6 +2489,18 @@
    "ultima_vez": "2026-12-15T16:29:14+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+  },
+  "9154019585": {
+   "liga": 18390,
+   "primeira_vez": "2026-12-19T15:52:08+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "opendota",
+    "valve"
+   ],
+   "ultima_vez": "2026-12-19T15:52:08+00:00",
+   "situacao": "fantasma",
+   "motivo": "sala sem jogo: 60 min e 0 abates dos dois lados (não é partida)"
   }
  }
 }
