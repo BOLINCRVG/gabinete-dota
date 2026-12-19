@@ -1,56 +1,26 @@
 {
- "coletado_em": "2026-12-19T13:34:07+00:00",
+ "coletado_em": "2026-12-19T15:35:09+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "partidas": [
   {
-   "time_a": "7Hope eSports",
+   "time_a": "Yellow Submarine",
    "time_b": "Monaspa",
-   "inicio_utc": "2026-12-19 11:15:00+00",
+   "inicio_utc": "2026-12-19 15:15:00+00",
    "bo": 3,
    "torneio": "CIS Battle 5",
    "pagina": "NarodCast/CIS Battle/5",
-   "terminado": false,
-   "placar": "0-1"
-  },
-  {
-   "time_a": "Team Resilience",
-   "time_b": "Resp Gaming",
-   "inicio_utc": "2026-12-19 12:00:00+00",
-   "bo": 3,
-   "torneio": "ESL Challenger CN S4",
-   "pagina": "ESL/Challenger China/4",
-   "terminado": false,
-   "placar": "1-0"
-  },
-  {
-   "time_a": "Stray Team (1win Streamers League)",
-   "time_b": "Lizok ssk Team (1win Streamers League)",
-   "inicio_utc": "2026-12-19 12:20:00+00",
-   "bo": 3,
-   "torneio": "1w Streamers League 4",
-   "pagina": "1win Streamers League/4",
-   "terminado": false,
-   "placar": "1-0"
-  },
-  {
-   "time_a": "Kalmychata",
-   "time_b": "PuckChamp",
-   "inicio_utc": "2026-12-19 13:00:00+00",
-   "bo": 3,
-   "torneio": "EPL Masters IV",
-   "pagina": "EPL/Masters/4",
    "terminado": false,
    "placar": "0-0"
   },
   {
-   "time_a": "Yellow Submarine",
-   "time_b": "Monaspa",
-   "inicio_utc": "2026-12-19 14:00:00+00",
+   "time_a": "Lizok ssk Team (1win Streamers League)",
+   "time_b": "Avice Team (1win Streamers League)",
+   "inicio_utc": "2026-12-19 15:20:00+00",
    "bo": 3,
-   "torneio": "CIS Battle 5",
-   "pagina": "NarodCast/CIS Battle/5",
+   "torneio": "1w Streamers League 4",
+   "pagina": "1win Streamers League/4",
    "terminado": false,
-   "placar": ""
+   "placar": "0-0"
   },
   {
    "time_a": "Team Spirit Academy",
@@ -189,6 +159,36 @@
    "bo": 3,
    "torneio": "CIS Battle 5",
    "pagina": "NarodCast/CIS Battle/5",
+   "terminado": false,
+   "placar": ""
+  },
+  {
+   "time_a": "Mikoto",
+   "time_b": "Ws",
+   "inicio_utc": "2026-12-20 14:15:00+00",
+   "bo": 1,
+   "torneio": "Aurora Gaming 1x1 Solo Mid Cup",
+   "pagina": "Aurora Gaming/Aurora 1x1 Solo Mid Cup",
+   "terminado": false,
+   "placar": ""
+  },
+  {
+   "time_a": "Kiyotaka",
+   "time_b": "Mira",
+   "inicio_utc": "2026-12-20 14:25:00+00",
+   "bo": 1,
+   "torneio": "Aurora Gaming 1x1 Solo Mid Cup",
+   "pagina": "Aurora Gaming/Aurora 1x1 Solo Mid Cup",
+   "terminado": false,
+   "placar": ""
+  },
+  {
+   "time_a": "Kaori",
+   "time_b": "V-Tune",
+   "inicio_utc": "2026-12-20 14:35:00+00",
+   "bo": 1,
+   "torneio": "Aurora Gaming 1x1 Solo Mid Cup",
+   "pagina": "Aurora Gaming/Aurora 1x1 Solo Mid Cup",
    "terminado": false,
    "placar": ""
   },
@@ -383,14 +383,44 @@
    "placar": ""
   },
   {
-   "time_a": "Yellow Submarine",
-   "time_b": "Team Spirit Academy",
-   "inicio_utc": "2026-12-22 14:00:00+00",
+   "time_a": "Kalmychata",
+   "time_b": "PuckChamp",
+   "inicio_utc": "2026-12-19 13:00:00+00",
+   "bo": 3,
+   "torneio": "EPL Masters IV",
+   "pagina": "EPL/Masters/4",
+   "terminado": true,
+   "placar": "2-0"
+  },
+  {
+   "time_a": "Stray Team (1win Streamers League)",
+   "time_b": "Lizok ssk Team (1win Streamers League)",
+   "inicio_utc": "2026-12-19 12:20:00+00",
+   "bo": 3,
+   "torneio": "1w Streamers League 4",
+   "pagina": "1win Streamers League/4",
+   "terminado": true,
+   "placar": "2-0"
+  },
+  {
+   "time_a": "Team Resilience",
+   "time_b": "Resp Gaming",
+   "inicio_utc": "2026-12-19 12:00:00+00",
+   "bo": 3,
+   "torneio": "ESL Challenger CN S4",
+   "pagina": "ESL/Challenger China/4",
+   "terminado": true,
+   "placar": "2-0"
+  },
+  {
+   "time_a": "7Hope eSports",
+   "time_b": "Monaspa",
+   "inicio_utc": "2026-12-19 11:15:00+00",
    "bo": 3,
    "torneio": "CIS Battle 5",
    "pagina": "NarodCast/CIS Battle/5",
-   "terminado": false,
-   "placar": ""
+   "terminado": true,
+   "placar": "1-2"
   },
   {
    "time_a": "Yakult Brothers.QuestionMark",
@@ -411,36 +441,6 @@
    "pagina": "EPL/Masters/4",
    "terminado": true,
    "placar": "2-0"
-  },
-  {
-   "time_a": "Team Resilience",
-   "time_b": "Cloud Rising",
-   "inicio_utc": "2026-12-19 08:35:00+00",
-   "bo": 3,
-   "torneio": "ESL Challenger CN S4",
-   "pagina": "ESL/Challenger China/4",
-   "terminado": true,
-   "placar": "1-2"
-  },
-  {
-   "time_a": "North Macedonia",
-   "time_b": "Mongolia",
-   "inicio_utc": "2026-12-19 08:20:00+00",
-   "bo": 3,
-   "torneio": "IESF WEC 2026",
-   "pagina": "IESF World Championship/2026",
-   "terminado": true,
-   "placar": "0-2"
-  },
-  {
-   "time_a": "Level UP",
-   "time_b": "Legends Gaming",
-   "inicio_utc": "2026-12-19 08:00:00+00",
-   "bo": null,
-   "torneio": "CIS Battle 5",
-   "pagina": "NarodCast/CIS Battle/5",
-   "terminado": true,
-   "placar": ""
   }
  ],
  "jogos_na_pagina": 100
