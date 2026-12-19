@@ -63,3 +63,59 @@ class TestNomeComId(unittest.TestCase):
         self.assertEqual(r("Team Allied", T, {}), ("Allied #10331595", True))
         self.assertEqual(r("Hokori", T, {}), ("Hokori", True))      # o nome sem #id ganha
         self.assertEqual(r("V", T, {})[1], False)
+
+
+class TestOutroNome(unittest.TestCase):
+    """19/12/2026: 'V' na Liquipedia = 'Monaspa' na OpenDota; 'Level UP' = 'LVL UP'; streamers com '(liga)'."""
+
+    @staticmethod
+    def _base(jogos):
+        return pd.DataFrame([{"gameid": g, "date": d, "teamname": t, "position": "team"}
+                             for g, d, a, b in jogos for t in (a, b)])
+
+    def test_adversario_com_outro_nome_sai_da_lista(self):
+        base = self._base([("g1", "2026-12-08 16:02", "Zero Tenacity", "Monaspa"),
+                           ("g2", "2026-12-08 17:11", "Monaspa", "Zero Tenacity"),
+                           ("g3", "2026-12-08 18:11", "Monaspa", "Zero Tenacity")])
+        res = {"Zero Tenacity": "Zero Tenacity"}.get
+        s = [{"time_a": "Zero Tenacity", "time_b": "V", "inicio_utc": "2026-12-08 16:00:00+00", "placar": "1-2"}]
+        outros = []
+        self.assertEqual(CD.conferir(s, base, lambda n: res(n) or "", outros=outros), [])
+        self.assertIn("'V' está na base como 'Monaspa'", outros[0]["nota"])
+
+    def test_numero_de_mapas_diferente_continua_faltando(self):
+        base = self._base([("g1", "2026-12-08 16:02", "Zero Tenacity", "Monaspa")])
+        res = {"Zero Tenacity": "Zero Tenacity"}.get
+        s = [{"time_a": "Zero Tenacity", "time_b": "V", "inicio_utc": "2026-12-08 16:00:00+00", "placar": "1-2"}]
+        self.assertEqual(len(CD.conferir(s, base, lambda n: res(n) or "")), 1)
+
+    def test_bo1_nunca_troca_adversario(self):
+        base = self._base([("g1", "2026-12-16 07:01", "Greece", "New Zealand #9774206")])
+        res = {"Greece": "Greece"}.get
+        s = [{"time_a": "Greece", "time_b": "Iran", "inicio_utc": "2026-12-16 07:30:00+00", "placar": "0-1"}]
+        self.assertEqual(len(CD.conferir(s, base, lambda n: res(n) or "")), 1)
+
+    def test_adversario_com_serie_propria_na_agenda_nao_vale(self):
+        base = self._base([("g1", "2026-12-08 16:02", "Zero Tenacity", "Red John"),
+                           ("g2", "2026-12-08 17:11", "Red John", "Zero Tenacity")])
+        res = {"Zero Tenacity": "Zero Tenacity", "Red John": "Red John"}.get
+        s = [{"time_a": "Zero Tenacity", "time_b": "V", "inicio_utc": "2026-12-08 16:00:00+00", "placar": "2-0"},
+             {"time_a": "Red John", "time_b": "Kalmychata", "inicio_utc": "2026-12-08 20:00:00+00", "placar": "2-0"}]
+        self.assertIn("Zero Tenacity", [x["a"] for x in CD.conferir(s, base, lambda n: res(n) or "")])
+
+    def test_nome_com_liga_entre_parenteses(self):
+        base = self._base([("g1", "2026-12-18 20:00", "stariy_bog Team", "gpk Team"),
+                           ("g2", "2026-12-18 21:00", "gpk Team", "stariy_bog Team")])
+        s = [{"time_a": "Stariy Bog Team (1win Streamers League)", "time_b": "Gpk Team (1win Streamers League)",
+              "inicio_utc": "2026-12-18 20:00:00+00", "placar": "0-2"}]
+        self.assertEqual(CD.conferir(s, base, lambda n: ""), [])
+
+    def test_mapa_inutilizavel_na_coleta_bruta_diz_o_motivo(self):
+        base = self._base([("g1", "2026-12-08 05:01", "Su4 Gaming", "Yangon Galacticos"),
+                           ("g2", "2026-12-08 05:54", "Su4 Gaming", "Yangon Galacticos")])
+        res = {"Su4 Gaming": "Su4 Gaming", "Yangon Galacticos": "Yangon Galacticos"}.get
+        s = [{"time_a": "Su4 Gaming", "time_b": "Yangon Galacticos", "inicio_utc": "2026-12-08 04:00:00+00", "placar": "1-2"}]
+        ruins = [(pd.Timestamp("2026-12-08 04:24", tz="UTC"), {"su4gaming", "yangongalacticos"}, "sem estatísticas (0 a 0 de abates)")]
+        m = CD.conferir(s, base, lambda n: res(n) or "", ruins=ruins)[0]["motivo"]
+        self.assertIn("0 a 0 de abates", m)
+        self.assertNotIn("próxima rodada", m)
