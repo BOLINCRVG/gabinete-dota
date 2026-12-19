@@ -1,4 +1,32 @@
 match_id,date,year,league,team_id,teamname,opp_team_id,opp_teamname,side,duration,result,teamkills,oppkills,towers,opp_towers,roshans,opp_roshans,barracks,opp_barracks,league_id,start_time,has_objectives,objective_events,data_quality,quality_flags,source_mode,first_blood,first_tower,first_roshan,firsts_pass
+9155001240,2026-12-19T16:27:50.000Z,2026,Кибер СтЫчКа,0,Dire,0,Radiant,dire,1306,1,35,8,7,0,0,0,0,0,18390.0,1797697670.0,True,11.0,partial,"missing_team_id,placeholder_radiant_name,placeholder_dire_name",opendota_api,1.0,1.0,,1.0
+9155001240,2026-12-19T16:27:50.000Z,2026,Кибер СтЫчКа,0,Radiant,0,Dire,radiant,1306,0,8,35,0,7,0,0,0,0,18390.0,1797697670.0,True,11.0,partial,"missing_team_id,placeholder_radiant_name,placeholder_dire_name",opendota_api,0.0,0.0,,1.0
+9154955279,2026-12-19T16:10:31.000Z,2026,Кибер СтЫчКа,10376442,RandomCup,9895542,Scammers,radiant,1788,0,14,36,0,8,0,1,0,2,18390.0,1797696631.0,True,17.0,ok,,opendota_api,0.0,0.0,0.0,1.0
+9154955279,2026-12-19T16:10:31.000Z,2026,Кибер СтЫчКа,9895542,Scammers,10376442,RandomCup,dire,1788,1,36,14,8,0,1,0,2,0,18390.0,1797696631.0,True,17.0,ok,,opendota_api,1.0,1.0,1.0,1.0
+9154925203,2026-12-19T16:01:42.000Z,2026,PREMIER SERIES 2,10371117,Monaspa,2576071,Yellow Submarine,radiant,1951,0,17,34,3,7,0,1,0,1,19635.0,1797696102.0,True,18.0,ok,,opendota_api,0.0,1.0,0.0,1.0
+9154925203,2026-12-19T16:01:42.000Z,2026,PREMIER SERIES 2,2576071,Yellow Submarine,10371117,Monaspa,dire,1951,1,34,17,7,3,1,0,1,0,19635.0,1797696102.0,True,18.0,ok,,opendota_api,1.0,0.0,1.0,1.0
+9154893030,2026-12-19T15:47:19.000Z,2026,Кибер СтЫчКа,0,Radiant,10377237,Team Reasonable,radiant,2061,1,40,13,9,5,2,0,6,0,18390.0,1797695239.0,True,31.0,partial,"missing_team_id,placeholder_radiant_name",opendota_api,1.0,1.0,1.0,1.0
+9154893030,2026-12-19T15:47:19.000Z,2026,Кибер СтЫчКа,10377237,Team Reasonable,0,Radiant,dire,2061,0,13,40,5,9,0,2,0,6,18390.0,1797695239.0,True,31.0,partial,"missing_team_id,placeholder_radiant_name",opendota_api,0.0,0.0,0.0,1.0
+9154881868,2026-12-19T15:43:14.000Z,2026,Кибер СтЫчКа,0,Dire,10376467,Выдра Чили,dire,1587,0,2,43,1,11,0,1,0,6,18390.0,1797694994.0,True,24.0,partial,"missing_team_id,placeholder_dire_name",opendota_api,0.0,0.0,0.0,1.0
+9154881868,2026-12-19T15:43:14.000Z,2026,Кибер СтЫчКа,10376467,Выдра Чили,0,Dire,radiant,1587,1,43,2,11,1,1,0,6,0,18390.0,1797694994.0,True,24.0,partial,"missing_team_id,placeholder_dire_name",opendota_api,1.0,1.0,1.0,1.0
+9154865721,2026-12-19T15:37:26.000Z,2026,Кибер СтЫчКа,10377259,AbyssalEcho,0,Dire,radiant,3090,1,49,44,7,7,1,1,2,4,18390.0,1797694646.0,True,30.0,partial,"missing_team_id,placeholder_dire_name",opendota_api,0.0,0.0,0.0,1.0
+9154865721,2026-12-19T15:37:26.000Z,2026,Кибер СтЫчКа,0,Dire,10377259,AbyssalEcho,dire,3090,0,44,49,7,7,1,1,4,2,18390.0,1797694646.0,True,30.0,partial,"missing_team_id,placeholder_dire_name",opendota_api,1.0,1.0,1.0,1.0
+9154864863,2026-12-19T15:37:08.000Z,2026,Кибер СтЫчКа,9504542,4mutanta+uznik,10376875,Mix3party,radiant,1688,1,39,25,8,0,0,0,4,0,18390.0,1797694628.0,True,16.0,ok,,opendota_api,0.0,1.0,,1.0
+9154864863,2026-12-19T15:37:08.000Z,2026,Кибер СтЫчКа,10376875,Mix3party,9504542,4mutanta+uznik,dire,1688,0,25,39,0,8,0,0,0,4,18390.0,1797694628.0,True,16.0,ok,,opendota_api,1.0,0.0,,1.0
+9154850049,2026-12-19T15:31:49.000Z,2026,Кибер СтЫчКа,10377172,AJR,10377247,Дети Рошана,radiant,1564,1,45,14,10,2,0,0,4,0,18390.0,1797694309.0,True,20.0,ok,,opendota_api,1.0,0.0,,1.0
+9154850049,2026-12-19T15:31:49.000Z,2026,Кибер СтЫчКа,10377247,Дети Рошана,10377172,AJR,dire,1564,0,14,45,2,10,0,0,0,4,18390.0,1797694309.0,True,20.0,ok,,opendota_api,0.0,1.0,,1.0
+9154845678,2026-12-19T15:30:12.000Z,2026,Кибер СтЫчКа,10271737,Aegis Guardians,10376975,КЧР,dire,1816,1,45,29,7,2,0,0,2,0,18390.0,1797694212.0,True,14.0,ok,,opendota_api,0.0,1.0,,1.0
+9154845678,2026-12-19T15:30:12.000Z,2026,Кибер СтЫчКа,10376975,КЧР,10271737,Aegis Guardians,radiant,1816,0,29,45,2,7,0,0,0,2,18390.0,1797694212.0,True,14.0,ok,,opendota_api,1.0,0.0,,1.0
+9154823445,2026-12-19T15:22:08.000Z,2026,Кибер СтЫчКа,10376851,Karma,10282380,Team Leto,radiant,1383,0,14,49,0,8,0,0,0,4,18390.0,1797693728.0,True,15.0,ok,,opendota_api,1.0,0.0,,1.0
+9154823445,2026-12-19T15:22:08.000Z,2026,Кибер СтЫчКа,10282380,Team Leto,10376851,Karma,dire,1383,1,49,14,8,0,0,0,4,0,18390.0,1797693728.0,True,15.0,ok,,opendota_api,0.0,1.0,,1.0
+9154821140,2026-12-19T15:21:17.000Z,2026,Кибер СтЫчКа,10282215,Beyond Limits,10376691,Vtyza,dire,1890,0,20,62,1,9,0,1,0,6,18390.0,1797693677.0,True,23.0,ok,,opendota_api,1.0,0.0,0.0,1.0
+9154821140,2026-12-19T15:21:17.000Z,2026,Кибер СтЫчКа,10376691,Vtyza,10282215,Beyond Limits,radiant,1890,1,62,20,9,1,1,0,6,0,18390.0,1797693677.0,True,23.0,ok,,opendota_api,0.0,1.0,1.0,1.0
+9154757775,2026-12-19T15:19:58.000Z,2026,1win Streamers League #4,10376610,avice Team,10376606,lizok_ssk Team,dire,2467,1,39,31,11,3,2,0,6,0,20667.0,1797693598.0,True,30.0,ok,,opendota_api,0.0,0.0,1.0,1.0
+9154757775,2026-12-19T15:19:58.000Z,2026,1win Streamers League #4,10376606,lizok_ssk Team,10376610,avice Team,radiant,2467,0,31,39,3,11,0,2,0,6,20667.0,1797693598.0,True,30.0,ok,,opendota_api,1.0,1.0,0.0,1.0
+9154809122,2026-12-19T15:16:57.000Z,2026,Кибер СтЫчКа,10370302,IIo CTaPoMy,9729364,TryHard,radiant,1450,1,49,13,9,0,0,0,4,0,18390.0,1797693417.0,True,19.0,ok,,opendota_api,0.0,1.0,,1.0
+9154809122,2026-12-19T15:16:57.000Z,2026,Кибер СтЫчКа,9729364,TryHard,10370302,IIo CTaPoMy,dire,1450,0,13,49,0,9,0,0,0,4,18390.0,1797693417.0,True,19.0,ok,,opendota_api,1.0,0.0,,1.0
+9154797034,2026-12-19T15:14:27.000Z,2026,PREMIER SERIES 2,10371117,Monaspa,2576071,Yellow Submarine,radiant,1220,0,6,24,1,3,0,0,0,0,19635.0,1797693267.0,True,7.0,ok,,opendota_api,1.0,1.0,,1.0
+9154797034,2026-12-19T15:14:27.000Z,2026,PREMIER SERIES 2,2576071,Yellow Submarine,10371117,Monaspa,dire,1220,1,24,6,3,1,0,0,0,0,19635.0,1797693267.0,True,7.0,ok,,opendota_api,0.0,0.0,,1.0
 9154724860,2026-12-19T14:46:32.000Z,2026,Ultras Dota Pro League  2026-2027,9530716,Air Defence,10331778,KIRIN,radiant,2192,0,41,48,8,8,1,1,4,2,20275.0,1797691592.0,True,28.0,ok,,opendota_api,1.0,1.0,0.0,1.0
 9154724860,2026-12-19T14:46:32.000Z,2026,Ultras Dota Pro League  2026-2027,10331778,KIRIN,9530716,Air Defence,dire,2192,1,48,41,8,8,1,1,2,4,20275.0,1797691592.0,True,28.0,ok,,opendota_api,0.0,0.0,1.0,1.0
 9154678015,2026-12-19T14:29:09.000Z,2026,Кибер СтЫчКа,10377172,AJR,10377237,Team Reasonable,radiant,874,1,26,0,3,0,0,0,0,0,18390.0,1797690549.0,True,6.0,ok,,opendota_api,1.0,1.0,,1.0
@@ -15,6 +43,8 @@ match_id,date,year,league,team_id,teamname,opp_team_id,opp_teamname,side,duratio
 9154618887,2026-12-19T14:06:56.000Z,2026,Кибер СтЫчКа,0,Radiant,0,Dire,radiant,3190,1,41,38,11,5,0,3,5,0,18390.0,1797689216.0,True,31.0,partial,"missing_team_id,placeholder_radiant_name,placeholder_dire_name",opendota_api,0.0,1.0,0.0,1.0
 9154618318,2026-12-19T14:06:43.000Z,2026,Кибер СтЫчКа,0,Dire,10376840,Gentlemen,dire,3749,0,37,59,0,0,0,0,0,0,18390.0,1797689203.0,False,0.0,partial,"missing_objectives,missing_team_id,placeholder_dire_name",opendota_api,,,,1.0
 9154618318,2026-12-19T14:06:43.000Z,2026,Кибер СтЫчКа,10376840,Gentlemen,0,Dire,radiant,3749,1,59,37,0,0,0,0,0,0,18390.0,1797689203.0,False,0.0,partial,"missing_objectives,missing_team_id,placeholder_dire_name",opendota_api,,,,1.0
+9154616178,2026-12-19T14:05:54.000Z,2026,Кибер СтЫчКа,10376442,RandomCup,10376988,НПИ,dire,5053,0,65,49,7,11,4,2,1,6,18390.0,1797689154.0,True,46.0,ok,,opendota_api,0.0,0.0,1.0,1.0
+9154616178,2026-12-19T14:05:54.000Z,2026,Кибер СтЫчКа,10376988,НПИ,10376442,RandomCup,radiant,5053,1,49,65,11,7,2,4,6,1,18390.0,1797689154.0,True,46.0,ok,,opendota_api,1.0,1.0,0.0,1.0
 9154614592,2026-12-19T14:05:18.000Z,2026,Кибер СтЫчКа,10376914,MORVAX,10376691,Vtyza,dire,1668,1,69,20,11,0,1,0,6,0,18390.0,1797689118.0,True,23.0,ok,,opendota_api,1.0,1.0,1.0,1.0
 9154614592,2026-12-19T14:05:18.000Z,2026,Кибер СтЫчКа,10376691,Vtyza,10376914,MORVAX,radiant,1668,0,20,69,0,11,0,1,0,6,18390.0,1797689118.0,True,23.0,ok,,opendota_api,0.0,0.0,0.0,1.0
 9154614287,2026-12-19T14:05:12.000Z,2026,EPL Masters 2026,10370704,Kalmychata,10164236,PuckChamp,dire,2228,1,52,18,10,2,1,0,6,0,19944.0,1797689112.0,True,25.0,ok,,opendota_api,1.0,1.0,1.0,1.0
