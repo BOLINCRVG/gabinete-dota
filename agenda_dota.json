@@ -1,46 +1,16 @@
 {
- "coletado_em": "2026-12-19T17:56:37+00:00",
+ "coletado_em": "2026-12-19T19:56:42+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "partidas": [
   {
-   "time_a": "Lizok ssk Team (1win Streamers League)",
-   "time_b": "Avice Team (1win Streamers League)",
-   "inicio_utc": "2026-12-19 15:20:00+00",
-   "bo": 3,
-   "torneio": "1w Streamers League 4",
-   "pagina": "1win Streamers League/4",
-   "terminado": false,
-   "placar": "1-1"
-  },
-  {
-   "time_a": "Team Spirit Academy",
-   "time_b": "PuckChamp",
-   "inicio_utc": "2026-12-19 16:00:00+00",
-   "bo": 3,
-   "torneio": "EPL Masters IV",
-   "pagina": "EPL/Masters/4",
-   "terminado": false,
-   "placar": "1-0"
-  },
-  {
-   "time_a": "Zero Tenacity",
-   "time_b": "Ggsel",
-   "inicio_utc": "2026-12-19 17:10:00+00",
-   "bo": 3,
-   "torneio": "CIS Battle 5",
-   "pagina": "NarodCast/CIS Battle/5",
-   "terminado": false,
-   "placar": "0-0"
-  },
-  {
    "time_a": "Stariy Bog Team (1win Streamers League)",
    "time_b": "Gorgc Team (1win Streamers League)",
-   "inicio_utc": "2026-12-19 18:45:00+00",
+   "inicio_utc": "2026-12-19 18:30:00+00",
    "bo": 3,
    "torneio": "1w Streamers League 4",
    "pagina": "1win Streamers League/4",
    "terminado": false,
-   "placar": ""
+   "placar": "1-0"
   },
   {
    "time_a": "Team Lynx",
@@ -50,7 +20,7 @@
    "torneio": "EPL Masters IV",
    "pagina": "EPL/Masters/4",
    "terminado": false,
-   "placar": ""
+   "placar": "0-0"
   },
   {
    "time_a": "Indonesia",
@@ -129,6 +99,16 @@
    "bo": 3,
    "torneio": "CIS Battle 5",
    "pagina": "NarodCast/CIS Battle/5",
+   "terminado": false,
+   "placar": ""
+  },
+  {
+   "time_a": "Gpk Team (1win Streamers League)",
+   "time_b": "Avice Team (1win Streamers League)",
+   "inicio_utc": "2026-12-20 13:00:00+00",
+   "bo": 3,
+   "torneio": "1w Streamers League 4",
+   "pagina": "1win Streamers League/4",
    "terminado": false,
    "placar": ""
   },
@@ -374,8 +354,38 @@
   },
   {
    "time_a": "Yellow Submarine",
-   "time_b": "Monaspa",
-   "inicio_utc": "2026-12-19 15:15:00+00",
+   "time_b": "Team Spirit Academy",
+   "inicio_utc": "2026-12-22 14:00:00+00",
+   "bo": 3,
+   "torneio": "CIS Battle 5",
+   "pagina": "NarodCast/CIS Battle/5",
+   "terminado": false,
+   "placar": ""
+  },
+  {
+   "time_a": "Zero Tenacity",
+   "time_b": "Team Synapse",
+   "inicio_utc": "2026-12-22 16:00:00+00",
+   "bo": 3,
+   "torneio": "EPL Masters IV",
+   "pagina": "EPL/Masters/4",
+   "terminado": false,
+   "placar": ""
+  },
+  {
+   "time_a": "Zero Tenacity",
+   "time_b": "Level UP",
+   "inicio_utc": "2026-12-22 17:00:00+00",
+   "bo": 3,
+   "torneio": "CIS Battle 5",
+   "pagina": "NarodCast/CIS Battle/5",
+   "terminado": false,
+   "placar": ""
+  },
+  {
+   "time_a": "Zero Tenacity",
+   "time_b": "Ggsel",
+   "inicio_utc": "2026-12-19 17:10:00+00",
    "bo": 3,
    "torneio": "CIS Battle 5",
    "pagina": "NarodCast/CIS Battle/5",
@@ -383,9 +393,9 @@
    "placar": "2-0"
   },
   {
-   "time_a": "Kalmychata",
+   "time_a": "Team Spirit Academy",
    "time_b": "PuckChamp",
-   "inicio_utc": "2026-12-19 13:00:00+00",
+   "inicio_utc": "2026-12-19 16:00:00+00",
    "bo": 3,
    "torneio": "EPL Masters IV",
    "pagina": "EPL/Masters/4",
@@ -393,22 +403,22 @@
    "placar": "2-0"
   },
   {
-   "time_a": "Stray Team (1win Streamers League)",
-   "time_b": "Lizok ssk Team (1win Streamers League)",
-   "inicio_utc": "2026-12-19 12:20:00+00",
+   "time_a": "Lizok ssk Team (1win Streamers League)",
+   "time_b": "Avice Team (1win Streamers League)",
+   "inicio_utc": "2026-12-19 15:20:00+00",
    "bo": 3,
    "torneio": "1w Streamers League 4",
    "pagina": "1win Streamers League/4",
    "terminado": true,
-   "placar": "2-0"
+   "placar": "1-2"
   },
   {
-   "time_a": "Team Resilience",
-   "time_b": "Resp Gaming",
-   "inicio_utc": "2026-12-19 12:00:00+00",
+   "time_a": "Yellow Submarine",
+   "time_b": "Monaspa",
+   "inicio_utc": "2026-12-19 15:15:00+00",
    "bo": 3,
-   "torneio": "ESL Challenger CN S4",
-   "pagina": "ESL/Challenger China/4",
+   "torneio": "CIS Battle 5",
+   "pagina": "NarodCast/CIS Battle/5",
    "terminado": true,
    "placar": "2-0"
   }
