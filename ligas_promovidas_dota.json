@@ -1,6 +1,6 @@
 {
  "_como": "ligas que a OpenDota marca fora de professional/premium; promovida = entra no produto como professional (ligas_dota.classificar). acompanhar = ligas cujas partidas o robo traz pelo /leagues/{id}/matchIds. julgadas = ligas ja olhadas pela varredura.",
- "gerado_em": "2026-12-20T01:38:20",
+ "gerado_em": "2026-12-20T16:04:14",
  "ligas": {
   "16110": {
    "nome": "Dota 2 Space League",
@@ -402,9 +402,9 @@
   "20212": {
    "nome": "Esportsprocircuit",
    "tier": "excluded",
-   "partidas": 335,
-   "pct_pro": 33.0,
-   "ate": "2026-12-16",
+   "partidas": 338,
+   "pct_pro": 33.1,
+   "ate": "2026-12-20",
    "promovida": false,
    "motivo": "liga de nível mais baixo: 33% de times profissionais (corte: 50%)",
    "nivel_baixo": true
@@ -422,11 +422,11 @@
   "20275": {
    "nome": "Ultras Dota Pro League  2026-2027",
    "tier": "excluded",
-   "partidas": 750,
-   "pct_pro": 49.1,
-   "ate": "2026-12-19",
+   "partidas": 762,
+   "pct_pro": 49.3,
+   "ate": "2026-12-20",
    "promovida": true,
-   "motivo": "49% das participacoes sao de times do universo profissional (750 partidas; rodada 2); ja promovida: so sai abaixo de 40%"
+   "motivo": "49% das participacoes sao de times do universo profissional (762 partidas; rodada 2); ja promovida: so sai abaixo de 40%"
   },
   "20276": {
    "nome": "European Pro League  2026-2027 Season",
@@ -500,6 +500,16 @@
    "partidas": 1,
    "pct_pro": 0.0,
    "ate": "2026-10-25",
+   "promovida": false,
+   "motivo": "liga de nível mais baixo: 0% de times profissionais (corte: 50%)",
+   "nivel_baixo": true
+  },
+  "20680": {
+   "nome": "WINLINE Star Series Season 5",
+   "tier": "sem_tier",
+   "partidas": 3,
+   "pct_pro": 0.0,
+   "ate": "2026-12-20",
    "promovida": false,
    "motivo": "liga de nível mais baixo: 0% de times profissionais (corte: 50%)",
    "nivel_baixo": true

@@ -1,201 +1,201 @@
 {
  "season": 2026,
  "geral": {
-  "n": 13118,
-  "nota": 7.14,
-  "logloss": 0.6251,
+  "n": 13160,
+  "nota": 7.18,
+  "logloss": 0.6238,
   "acuracia": 0.64,
   "ece": 0.019
  },
  "conhecidos": {
-  "n": 8454,
-  "nota": 6.06,
-  "logloss": 0.6595,
+  "n": 8474,
+  "nota": 6.11,
+  "logloss": 0.6578,
   "acuracia": 0.607,
-  "ece": 0.035
+  "ece": 0.031
  },
  "pouco_conhecidos": {
-  "n": 4664,
-  "nota": 9.1,
-  "logloss": 0.5627,
+  "n": 4686,
+  "nota": 9.12,
+  "logloss": 0.5622,
   "acuracia": 0.699,
-  "ece": 0.044
+  "ece": 0.047
  },
  "torneios": [
   {
    "n": 119,
-   "nota": 2.58,
-   "logloss": 0.7701,
+   "nota": 2.78,
+   "logloss": 0.7638,
    "acuracia": 0.513,
-   "ece": 0.167,
+   "ece": 0.162,
    "torneio": "PGL Wallachia 2026 Season 8"
   },
   {
    "n": 102,
-   "nota": 3.7,
-   "logloss": 0.7343,
-   "acuracia": 0.559,
-   "ece": 0.148,
+   "nota": 3.83,
+   "logloss": 0.7303,
+   "acuracia": 0.539,
+   "ece": 0.139,
    "torneio": "BLAST SLAM VII"
   },
   {
    "n": 195,
-   "nota": 4.08,
-   "logloss": 0.7225,
+   "nota": 4.16,
+   "logloss": 0.7197,
    "acuracia": 0.574,
-   "ece": 0.141,
+   "ece": 0.14,
    "torneio": "DreamLeague Season 28"
   },
   {
    "n": 147,
-   "nota": 4.14,
-   "logloss": 0.7205,
-   "acuracia": 0.571,
-   "ece": 0.113,
+   "nota": 4.22,
+   "logloss": 0.718,
+   "acuracia": 0.558,
+   "ece": 0.12,
    "torneio": "The International 2026"
   },
   {
    "n": 120,
-   "nota": 4.41,
-   "logloss": 0.7118,
-   "acuracia": 0.558,
-   "ece": 0.098,
+   "nota": 4.55,
+   "logloss": 0.7075,
+   "acuracia": 0.575,
+   "ece": 0.102,
    "torneio": "1win Essence III"
   },
   {
-   "n": 72,
-   "nota": 5.13,
-   "logloss": 0.6891,
-   "acuracia": 0.569,
-   "ece": 0.184,
-   "torneio": "The Games of the Future 2026"
-  },
-  {
    "n": 85,
-   "nota": 5.22,
-   "logloss": 0.6861,
+   "nota": 5.28,
+   "logloss": 0.6842,
    "acuracia": 0.6,
-   "ece": 0.142,
+   "ece": 0.135,
    "torneio": "PARI UNIVERSE by FISSURE"
   },
   {
    "n": 87,
-   "nota": 5.25,
-   "logloss": 0.6852,
+   "nota": 5.32,
+   "logloss": 0.6829,
    "acuracia": 0.609,
-   "ece": 0.139,
+   "ece": 0.123,
    "torneio": "BLAST SLAM VIII"
   },
   {
+   "n": 72,
+   "nota": 5.35,
+   "logloss": 0.6821,
+   "acuracia": 0.569,
+   "ece": 0.129,
+   "torneio": "The Games of the Future 2026"
+  },
+  {
    "n": 3990,
-   "nota": 5.54,
-   "logloss": 0.676,
-   "acuracia": 0.572,
+   "nota": 5.61,
+   "logloss": 0.6737,
+   "acuracia": 0.573,
    "ece": 0.031,
    "torneio": "Ultras Dota Pro League  2025-26"
   },
   {
-   "n": 185,
-   "nota": 5.55,
-   "logloss": 0.6756,
-   "acuracia": 0.638,
-   "ece": 0.096,
-   "torneio": "DreamLeague Season 29"
-  },
-  {
    "n": 60,
-   "nota": 5.61,
-   "logloss": 0.6738,
+   "nota": 5.62,
+   "logloss": 0.6734,
    "acuracia": 0.583,
    "ece": 0.096,
    "torneio": "1win Streamers League #3"
   },
   {
+   "n": 185,
+   "nota": 5.66,
+   "logloss": 0.672,
+   "acuracia": 0.638,
+   "ece": 0.118,
+   "torneio": "DreamLeague Season 29"
+  },
+  {
    "n": 142,
-   "nota": 5.68,
-   "logloss": 0.6715,
+   "nota": 5.72,
+   "logloss": 0.6702,
    "acuracia": 0.599,
-   "ece": 0.109,
+   "ece": 0.099,
    "torneio": "ESL One Birmingham 2026"
   },
   {
+   "n": 743,
+   "nota": 5.81,
+   "logloss": 0.6673,
+   "acuracia": 0.59,
+   "ece": 0.038,
+   "torneio": "Ultras Dota Pro League  2026-2027"
+  },
+  {
+   "n": 60,
+   "nota": 5.82,
+   "logloss": 0.6669,
+   "acuracia": 0.633,
+   "ece": 0.109,
+   "torneio": "CCT Dota 2 Season 2 Series 8"
+  },
+  {
    "n": 96,
-   "nota": 5.78,
-   "logloss": 0.6683,
+   "nota": 5.85,
+   "logloss": 0.6661,
    "acuracia": 0.625,
    "ece": 0.111,
    "torneio": "FISSURE Universe Episode 8"
   },
   {
-   "n": 731,
-   "nota": 5.78,
-   "logloss": 0.6684,
-   "acuracia": 0.583,
-   "ece": 0.03,
-   "torneio": "Ultras Dota Pro League  2026-2027"
-  },
-  {
    "n": 124,
-   "nota": 5.8,
-   "logloss": 0.6677,
+   "nota": 5.95,
+   "logloss": 0.6629,
    "acuracia": 0.637,
-   "ece": 0.071,
+   "ece": 0.078,
    "torneio": "PGL Wallachia 2026 Season 7"
   },
   {
-   "n": 60,
-   "nota": 6.04,
-   "logloss": 0.6599,
-   "acuracia": 0.583,
-   "ece": 0.127,
-   "torneio": "CCT Dota 2 Season 2 Series 8"
-  },
-  {
    "n": 87,
-   "nota": 6.3,
-   "logloss": 0.6518,
+   "nota": 6.33,
+   "logloss": 0.6509,
    "acuracia": 0.621,
-   "ece": 0.125,
+   "ece": 0.085,
    "torneio": "1win Essence I"
   },
   {
    "n": 165,
-   "nota": 6.39,
-   "logloss": 0.6489,
-   "acuracia": 0.636,
-   "ece": 0.086,
+   "nota": 6.34,
+   "logloss": 0.6504,
+   "acuracia": 0.63,
+   "ece": 0.085,
    "torneio": "Premier Series"
   },
   {
    "n": 100,
-   "nota": 6.52,
-   "logloss": 0.6446,
+   "nota": 6.58,
+   "logloss": 0.6428,
    "acuracia": 0.66,
-   "ece": 0.09,
+   "ece": 0.091,
    "torneio": "BLAST SLAM VI"
   },
   {
-   "n": 175,
-   "nota": 6.61,
-   "logloss": 0.6418,
-   "acuracia": 0.623,
-   "ece": 0.105,
-   "torneio": "DreamLeague Division 2 Series 5"
-  },
-  {
    "n": 223,
-   "nota": 6.81,
-   "logloss": 0.6356,
+   "nota": 6.88,
+   "logloss": 0.6332,
    "acuracia": 0.623,
-   "ece": 0.059,
+   "ece": 0.048,
    "torneio": "Asgard Championship"
   },
   {
+   "n": 175,
+   "nota": 6.88,
+   "logloss": 0.6335,
+   "acuracia": 0.629,
+   "ece": 0.069,
+   "torneio": "DreamLeague Division 2 Series 5"
+  },
+  {
    "n": 60,
-   "nota": 6.93,
-   "logloss": 0.6317,
-   "acuracia": 0.667,
-   "ece": 0.102,
+   "nota": 7.02,
+   "logloss": 0.6288,
+   "acuracia": 0.7,
+   "ece": 0.089,
    "torneio": "1win Essence II"
   },
   {
@@ -207,140 +207,140 @@
    "torneio": "BETBOOM Streamers Battle Dota 15"
   },
   {
-   "n": 715,
-   "nota": 7.37,
-   "logloss": 0.6178,
-   "acuracia": 0.653,
-   "ece": 0.031,
-   "torneio": "European Pro League  2025-2026 Season"
-  },
-  {
-   "n": 607,
-   "nota": 7.38,
-   "logloss": 0.6175,
-   "acuracia": 0.651,
-   "ece": 0.043,
+   "n": 611,
+   "nota": 7.34,
+   "logloss": 0.6185,
+   "acuracia": 0.645,
+   "ece": 0.039,
    "torneio": "EPL Masters 2026"
   },
   {
-   "n": 136,
+   "n": 715,
    "nota": 7.42,
    "logloss": 0.6161,
-   "acuracia": 0.662,
+   "acuracia": 0.649,
+   "ece": 0.032,
+   "torneio": "European Pro League  2025-2026 Season"
+  },
+  {
+   "n": 136,
+   "nota": 7.45,
+   "logloss": 0.6151,
+   "acuracia": 0.647,
    "ece": 0.089,
    "torneio": "EPL Championship 2025-2026"
   },
   {
    "n": 84,
-   "nota": 7.82,
-   "logloss": 0.6033,
+   "nota": 7.7,
+   "logloss": 0.6073,
    "acuracia": 0.655,
-   "ece": 0.089,
+   "ece": 0.094,
    "torneio": "BLAST SLAM IX"
   },
   {
-   "n": 89,
-   "nota": 8.33,
-   "logloss": 0.5871,
-   "acuracia": 0.708,
-   "ece": 0.115,
-   "torneio": "DreamLeague Division 2 Season 3"
-  },
-  {
-   "n": 99,
-   "nota": 8.4,
-   "logloss": 0.5849,
-   "acuracia": 0.697,
-   "ece": 0.101,
-   "torneio": "European Pro League  2026-2027 Season"
-  },
-  {
    "n": 63,
-   "nota": 8.4,
-   "logloss": 0.585,
-   "acuracia": 0.683,
-   "ece": 0.118,
+   "nota": 8.23,
+   "logloss": 0.5904,
+   "acuracia": 0.667,
+   "ece": 0.1,
    "torneio": "The International 2026 - Regional Qualifier Europe"
   },
   {
+   "n": 89,
+   "nota": 8.24,
+   "logloss": 0.5902,
+   "acuracia": 0.685,
+   "ece": 0.109,
+   "torneio": "DreamLeague Division 2 Season 3"
+  },
+  {
    "n": 114,
-   "nota": 8.42,
-   "logloss": 0.5844,
+   "nota": 8.39,
+   "logloss": 0.5853,
    "acuracia": 0.702,
-   "ece": 0.043,
+   "ece": 0.07,
    "torneio": "PGL Wallachia 2026 Season 9"
   },
   {
+   "n": 99,
+   "nota": 8.52,
+   "logloss": 0.5812,
+   "acuracia": 0.707,
+   "ece": 0.094,
+   "torneio": "European Pro League  2026-2027 Season"
+  },
+  {
    "n": 157,
-   "nota": 8.78,
-   "logloss": 0.5729,
-   "acuracia": 0.726,
-   "ece": 0.063,
+   "nota": 8.72,
+   "logloss": 0.5748,
+   "acuracia": 0.739,
+   "ece": 0.077,
    "torneio": "Esports World Cup 2026"
   },
   {
    "n": 592,
-   "nota": 8.82,
-   "logloss": 0.5716,
-   "acuracia": 0.694,
+   "nota": 8.77,
+   "logloss": 0.5731,
+   "acuracia": 0.688,
    "ece": 0.041,
    "torneio": "EPL World Series: Southeast Asia 2025-2026 Season"
   },
   {
    "n": 204,
-   "nota": 8.96,
-   "logloss": 0.5671,
-   "acuracia": 0.696,
-   "ece": 0.092,
+   "nota": 8.93,
+   "logloss": 0.568,
+   "acuracia": 0.716,
+   "ece": 0.083,
    "torneio": "DreamLeague Season 30"
   },
   {
    "n": 170,
-   "nota": 9.2,
-   "logloss": 0.5594,
+   "nota": 9.21,
+   "logloss": 0.5593,
    "acuracia": 0.688,
    "ece": 0.136,
    "torneio": "DreamLeague Division 2 Season 4"
   },
   {
    "n": 253,
-   "nota": 9.29,
-   "logloss": 0.5567,
+   "nota": 9.27,
+   "logloss": 0.5574,
    "acuracia": 0.715,
    "ece": 0.042,
    "torneio": "DreamLeague Season 29 Qualifiers"
   },
   {
-   "n": 235,
-   "nota": 9.93,
-   "logloss": 0.5363,
-   "acuracia": 0.702,
-   "ece": 0.071,
-   "torneio": "ESL One Birmingham 2026 Qualifiers"
+   "n": 226,
+   "nota": 9.97,
+   "logloss": 0.535,
+   "acuracia": 0.739,
+   "ece": 0.066,
+   "torneio": "DreamLeague Season 30 Qualifiers"
   },
   {
    "n": 238,
    "nota": 10.0,
-   "logloss": 0.5016,
+   "logloss": 0.5013,
    "acuracia": 0.752,
-   "ece": 0.049,
+   "ece": 0.05,
    "torneio": "DreamLeague Season 28 Qualifiers"
   },
   {
-   "n": 226,
+   "n": 153,
    "nota": 10.0,
-   "logloss": 0.5295,
-   "acuracia": 0.757,
-   "ece": 0.065,
-   "torneio": "DreamLeague Season 30 Qualifiers"
+   "logloss": 0.483,
+   "acuracia": 0.745,
+   "ece": 0.08,
+   "torneio": "EPL World Series: Southeast Asia 2026-2027 Season"
   },
   {
-   "n": 148,
+   "n": 235,
    "nota": 10.0,
-   "logloss": 0.4818,
-   "acuracia": 0.743,
-   "ece": 0.066,
-   "torneio": "EPL World Series: Southeast Asia 2026-2027 Season"
+   "logloss": 0.5308,
+   "acuracia": 0.702,
+   "ece": 0.089,
+   "torneio": "ESL One Birmingham 2026 Qualifiers"
   },
   {
    "n": 173,
@@ -353,7 +353,7 @@
   {
    "n": 206,
    "nota": 10.0,
-   "logloss": 0.5327,
+   "logloss": 0.5317,
    "acuracia": 0.762,
    "ece": 0.055,
    "torneio": "Road To EWC 2026 Regional Qualifiers"

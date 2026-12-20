@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-20T01:40:16+00:00",
+ "quando": "2026-12-20T16:09:13+00:00",
  "janela_dias": 60,
  "fantasmas_fora_do_modelo": {
   "motivo": "sala sem jogo: 10+ min e 0 abates dos dois lados",
@@ -1157,21 +1157,16 @@
  },
  "como": "lista de cada liga ativa = OpenDota matchIds + Valve GetMatchHistory; detalhe na OpenDota",
  "ultima_rodada": {
-  "ligas": 27,
+  "ligas": 28,
   "so_opendota": 0,
   "so_valve": 0,
-  "liga_sem_resposta": [
-   "18867 OpenDota (HTTPError)",
-   "18941 OpenDota (HTTPError)",
-   "19066 OpenDota (HTTPError)",
-   "19635 OpenDota (HTTPError)"
-  ],
-  "ok": 0,
-  "fantasma": 1,
+  "liga_sem_resposta": [],
+  "ok": 5,
+  "fantasma": 0,
   "sem_dados": 0,
   "adiadas_cota": 0,
-  "conferidas": 1,
-  "trazidas": 0
+  "conferidas": 6,
+  "trazidas": 5
  },
  "partidas": {
   "9116081889": {
@@ -2558,6 +2553,66 @@
    "ultima_vez": "2026-12-20T01:40:16+00:00",
    "situacao": "fantasma",
    "motivo": "sala sem jogo: 59 min e 0 abates dos dois lados (não é partida)"
+  },
+  "9156624403": {
+   "liga": 20277,
+   "primeira_vez": "2026-12-20T16:09:13+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "opendota",
+    "valve"
+   ],
+   "ultima_vez": "2026-12-20T16:09:13+00:00",
+   "situacao": "ok",
+   "motivo": "jogo de verdade que faltava na base"
+  },
+  "9156518133": {
+   "liga": 20277,
+   "primeira_vez": "2026-12-20T16:09:13+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "opendota",
+    "valve"
+   ],
+   "ultima_vez": "2026-12-20T16:09:13+00:00",
+   "situacao": "ok",
+   "motivo": "jogo de verdade que faltava na base"
+  },
+  "9156373109": {
+   "liga": 20277,
+   "primeira_vez": "2026-12-20T16:09:13+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "opendota",
+    "valve"
+   ],
+   "ultima_vez": "2026-12-20T16:09:13+00:00",
+   "situacao": "ok",
+   "motivo": "jogo de verdade que faltava na base"
+  },
+  "9156218375": {
+   "liga": 20277,
+   "primeira_vez": "2026-12-20T16:09:13+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "opendota",
+    "valve"
+   ],
+   "ultima_vez": "2026-12-20T16:09:13+00:00",
+   "situacao": "ok",
+   "motivo": "jogo de verdade que faltava na base"
+  },
+  "9156140253": {
+   "liga": 20277,
+   "primeira_vez": "2026-12-20T16:09:13+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "opendota",
+    "valve"
+   ],
+   "ultima_vez": "2026-12-20T16:09:13+00:00",
+   "situacao": "ok",
+   "motivo": "jogo de verdade que faltava na base"
   }
  }
 }
