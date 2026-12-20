@@ -1,10 +1,17 @@
 {
- "quando": "2026-12-19T17:32:30+00:00",
+ "quando": "2026-12-20T01:40:16+00:00",
  "janela_dias": 60,
  "fantasmas_fora_do_modelo": {
   "motivo": "sala sem jogo: 10+ min e 0 abates dos dois lados",
-  "total": 163,
+  "total": 164,
   "partidas": [
+   {
+    "match_id": 9155304987,
+    "data": "2026-12-19T18:33",
+    "liga": "1win Streamers League #4",
+    "times": "Gorgc Team x stariy_bog Team",
+    "minutos": 63
+   },
    {
     "match_id": 9154381655,
     "data": "2026-12-19T12:33",
@@ -1152,13 +1159,18 @@
  "ultima_rodada": {
   "ligas": 27,
   "so_opendota": 0,
-  "so_valve": 3,
-  "liga_sem_resposta": [],
+  "so_valve": 0,
+  "liga_sem_resposta": [
+   "18867 OpenDota (HTTPError)",
+   "18941 OpenDota (HTTPError)",
+   "19066 OpenDota (HTTPError)",
+   "19635 OpenDota (HTTPError)"
+  ],
   "ok": 0,
-  "fantasma": 0,
-  "sem_dados": 3,
+  "fantasma": 1,
+  "sem_dados": 0,
   "adiadas_cota": 0,
-  "conferidas": 4,
+  "conferidas": 1,
   "trazidas": 0
  },
  "partidas": {
@@ -2534,6 +2546,18 @@
    "ultima_vez": "2026-12-19T17:32:30+00:00",
    "situacao": "sem_dados",
    "motivo": "a OpenDota não tem os dados desta partida (ainda)"
+  },
+  "9155033370": {
+   "liga": 18390,
+   "primeira_vez": "2026-12-20T01:40:16+00:00",
+   "tentativas": 1,
+   "fontes": [
+    "opendota",
+    "valve"
+   ],
+   "ultima_vez": "2026-12-20T01:40:16+00:00",
+   "situacao": "fantasma",
+   "motivo": "sala sem jogo: 59 min e 0 abates dos dois lados (não é partida)"
   }
  }
 }

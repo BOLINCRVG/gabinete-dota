@@ -1,8 +1,52 @@
 match_id,date,year,league,team_id,teamname,opp_team_id,opp_teamname,side,duration,result,teamkills,oppkills,towers,opp_towers,roshans,opp_roshans,barracks,opp_barracks,league_id,start_time,has_objectives,objective_events,data_quality,quality_flags,source_mode,first_blood,first_tower,first_roshan,firsts_pass
+9155562261,2026-12-19T20:24:56.000Z,2026,EPL Masters 2026,10282069,CyberHero,9928636,Team Lynx,dire,2781,0,31,41,5,9,1,1,0,4,19944.0,1797711896.0,True,33.0,ok,,opendota_api,1.0,0.0,1.0,1.0
+9155562261,2026-12-19T20:24:56.000Z,2026,EPL Masters 2026,9928636,Team Lynx,10282069,CyberHero,radiant,2781,1,41,31,9,5,1,1,4,0,19944.0,1797711896.0,True,33.0,ok,,opendota_api,0.0,1.0,0.0,1.0
+9155469185,2026-12-19T19:41:47.000Z,2026,1win Streamers League #4,10185617,Gorgc Team,10088088,stariy_bog Team,dire,2722,0,32,38,4,11,1,1,0,6,20667.0,1797709307.0,True,34.0,ok,,opendota_api,1.0,0.0,1.0,1.0
+9155469185,2026-12-19T19:41:47.000Z,2026,1win Streamers League #4,10088088,stariy_bog Team,10185617,Gorgc Team,radiant,2722,1,38,32,11,4,1,1,6,0,20667.0,1797709307.0,True,34.0,ok,,opendota_api,0.0,1.0,0.0,1.0
+9155376776,2026-12-19T19:03:39.000Z,2026,EPL Masters 2026,10282069,CyberHero,9928636,Team Lynx,radiant,2971,0,23,41,4,9,0,3,0,6,19944.0,1797707019.0,True,37.0,ok,,opendota_api,1.0,0.0,0.0,1.0
+9155376776,2026-12-19T19:03:39.000Z,2026,EPL Masters 2026,9928636,Team Lynx,10282069,CyberHero,dire,2971,1,41,23,9,4,3,0,6,0,19944.0,1797707019.0,True,37.0,ok,,opendota_api,0.0,1.0,1.0,1.0
+9155370729,2026-12-19T18:58:16.000Z,2026,Кибер СтЫчКа,10377172,AJR,10282380,Team Leto,dire,3411,1,40,35,10,8,1,1,4,2,18390.0,1797706696.0,True,33.0,ok,,opendota_api,1.0,0.0,1.0,1.0
+9155370729,2026-12-19T18:58:16.000Z,2026,Кибер СтЫчКа,10282380,Team Leto,10377172,AJR,radiant,3411,0,35,40,8,10,1,1,2,4,18390.0,1797706696.0,True,33.0,ok,,opendota_api,0.0,1.0,0.0,1.0
+9155369896,2026-12-19T18:57:55.000Z,2026,Кибер СтЫчКа,0,Dire,0,Radiant,dire,1279,1,38,12,8,1,0,0,2,0,18390.0,1797706675.0,True,13.0,partial,"missing_team_id,placeholder_radiant_name,placeholder_dire_name",opendota_api,0.0,1.0,,1.0
+9155369896,2026-12-19T18:57:55.000Z,2026,Кибер СтЫчКа,0,Radiant,0,Dire,radiant,1279,0,12,38,1,8,0,0,0,2,18390.0,1797706675.0,True,13.0,partial,"missing_team_id,placeholder_radiant_name,placeholder_dire_name",opendota_api,1.0,0.0,,1.0
+9155363691,2026-12-19T18:55:12.000Z,2026,Кибер СтЫчКа,10376691,Vtyza,10376467,Выдра Чили,radiant,3862,0,36,47,11,9,1,2,6,2,18390.0,1797706512.0,True,40.0,ok,,opendota_api,1.0,0.0,1.0,1.0
+9155363691,2026-12-19T18:55:12.000Z,2026,Кибер СтЫчКа,10376467,Выдра Чили,10376691,Vtyza,dire,3862,1,47,36,9,11,2,1,2,6,18390.0,1797706512.0,True,40.0,ok,,opendota_api,0.0,1.0,0.0,1.0
+9155359849,2026-12-19T18:53:32.000Z,2026,Кибер СтЫчКа,0,Dire,10376923,mix10,dire,2956,1,46,29,11,4,2,0,6,0,18390.0,1797706412.0,True,30.0,partial,"missing_team_id,placeholder_dire_name",opendota_api,0.0,1.0,1.0,1.0
+9155359849,2026-12-19T18:53:32.000Z,2026,Кибер СтЫчКа,10376923,mix10,0,Dire,radiant,2956,0,29,46,4,11,0,2,0,6,18390.0,1797706412.0,True,30.0,partial,"missing_team_id,placeholder_dire_name",opendota_api,1.0,0.0,0.0,1.0
+9155359251,2026-12-19T18:53:17.000Z,2026,Кибер СтЫчКа,10370302,IIo CTaPoMy,10376988,НПИ,dire,1437,1,31,7,7,0,0,0,0,0,18390.0,1797706397.0,True,9.0,ok,,opendota_api,1.0,1.0,,1.0
+9155359251,2026-12-19T18:53:17.000Z,2026,Кибер СтЫчКа,10376988,НПИ,10370302,IIo CTaPoMy,radiant,1437,0,7,31,0,7,0,0,0,0,18390.0,1797706397.0,True,9.0,ok,,opendota_api,0.0,0.0,,1.0
+9155355616,2026-12-19T18:51:41.000Z,2026,Кибер СтЫчКа,9895542,Scammers,9729364,TryHard,dire,2179,1,56,29,11,3,1,0,6,0,18390.0,1797706301.0,True,25.0,ok,,opendota_api,1.0,1.0,1.0,1.0
+9155355616,2026-12-19T18:51:41.000Z,2026,Кибер СтЫчКа,9729364,TryHard,9895542,Scammers,radiant,2179,0,29,56,3,11,0,1,0,6,18390.0,1797706301.0,True,25.0,ok,,opendota_api,0.0,0.0,0.0,1.0
+9155349765,2026-12-19T18:49:07.000Z,2026,Кибер СтЫчКа,10377259,AbyssalEcho,10376811,Фанфурики,radiant,2116,0,26,27,4,6,0,1,0,0,18390.0,1797706147.0,True,16.0,ok,,opendota_api,1.0,1.0,0.0,1.0
+9155349765,2026-12-19T18:49:07.000Z,2026,Кибер СтЫчКа,10376811,Фанфурики,10377259,AbyssalEcho,dire,2116,1,27,26,6,4,1,0,0,0,18390.0,1797706147.0,True,16.0,ok,,opendota_api,0.0,0.0,1.0,1.0
+9155328626,2026-12-19T18:41:50.000Z,2026,1win Streamers League #4,10185617,Gorgc Team,10088088,stariy_bog Team,radiant,2126,0,16,33,3,10,1,0,0,6,20667.0,1797705710.0,True,32.0,ok,,opendota_api,0.0,0.0,1.0,1.0
+9155328626,2026-12-19T18:41:50.000Z,2026,1win Streamers League #4,10088088,stariy_bog Team,10185617,Gorgc Team,dire,2126,1,33,16,10,3,0,1,6,0,20667.0,1797705710.0,True,32.0,ok,,opendota_api,1.0,1.0,0.0,1.0
+9155304987,2026-12-19T18:33:01.000Z,2026,1win Streamers League #4,10185617,Gorgc Team,10088088,stariy_bog Team,radiant,3837,0,0,0,7,10,0,0,1,4,20667.0,1797705181.0,True,23.0,ok,,opendota_api,,0.0,,1.0
+9155304987,2026-12-19T18:33:01.000Z,2026,1win Streamers League #4,10088088,stariy_bog Team,10185617,Gorgc Team,dire,3837,1,0,0,10,7,0,0,4,1,20667.0,1797705181.0,True,23.0,ok,,opendota_api,,1.0,,1.0
+9155301123,2026-12-19T18:30:28.000Z,2026,PREMIER SERIES 2,9600141,Zero Tenacity,10282730,ggsel,dire,1937,1,34,15,7,2,1,0,4,0,19635.0,1797705028.0,True,20.0,ok,,opendota_api,1.0,1.0,1.0,1.0
+9155301123,2026-12-19T18:30:28.000Z,2026,PREMIER SERIES 2,10282730,ggsel,9600141,Zero Tenacity,radiant,1937,0,15,34,2,7,0,1,0,4,19635.0,1797705028.0,True,20.0,ok,,opendota_api,0.0,0.0,0.0,1.0
+9155242228,2026-12-19T18:03:35.000Z,2026,Ultras Dota Pro League  2026-2027,9530716,Air Defence,10370969,Blink Dagger Club,radiant,3058,0,51,63,7,8,0,2,1,4,20275.0,1797703415.0,True,32.0,ok,,opendota_api,1.0,1.0,0.0,1.0
+9155242228,2026-12-19T18:03:35.000Z,2026,Ultras Dota Pro League  2026-2027,10370969,Blink Dagger Club,9530716,Air Defence,dire,3058,1,63,51,8,7,2,0,4,1,20275.0,1797703415.0,True,32.0,ok,,opendota_api,0.0,0.0,1.0,1.0
+9155171789,2026-12-19T17:37:25.000Z,2026,1win Streamers League #4,10376610,avice Team,10376606,lizok_ssk Team,dire,2231,1,35,27,9,2,1,0,2,0,20667.0,1797701845.0,True,22.0,ok,,opendota_api,1.0,0.0,1.0,1.0
+9155171789,2026-12-19T17:37:25.000Z,2026,1win Streamers League #4,10376606,lizok_ssk Team,10376610,avice Team,radiant,2231,0,27,35,2,9,0,1,0,2,20667.0,1797701845.0,True,22.0,ok,,opendota_api,0.0,1.0,0.0,1.0
+9155175580,2026-12-19T17:36:21.000Z,2026,EPL Masters 2026,10164236,PuckChamp,9948367,Team Spirit Academy,radiant,2932,0,33,35,5,11,1,1,0,6,19944.0,1797701781.0,True,34.0,ok,,opendota_api,0.0,0.0,1.0,1.0
+9155175580,2026-12-19T17:36:21.000Z,2026,EPL Masters 2026,9948367,Team Spirit Academy,10164236,PuckChamp,dire,2932,1,35,33,11,5,1,1,6,0,19944.0,1797701781.0,True,34.0,ok,,opendota_api,1.0,1.0,0.0,1.0
+9155145951,2026-12-19T17:24:21.000Z,2026,Ultras Dota Pro League  2026-2027,9530716,Air Defence,10370969,Blink Dagger Club,dire,1162,0,11,31,0,7,0,0,0,0,20275.0,1797701061.0,True,11.0,ok,,opendota_api,1.0,0.0,,1.0
+9155145951,2026-12-19T17:24:21.000Z,2026,Ultras Dota Pro League  2026-2027,10370969,Blink Dagger Club,9530716,Air Defence,radiant,1162,1,31,11,7,0,0,0,0,0,20275.0,1797701061.0,True,11.0,ok,,opendota_api,0.0,1.0,,1.0
+9155108732,2026-12-19T17:12:02.000Z,2026,PREMIER SERIES 2,9600141,Zero Tenacity,10282730,ggsel,radiant,2981,1,45,32,11,3,2,1,6,0,19635.0,1797700322.0,True,30.0,ok,,opendota_api,0.0,1.0,1.0,1.0
+9155108732,2026-12-19T17:12:02.000Z,2026,PREMIER SERIES 2,10282730,ggsel,9600141,Zero Tenacity,dire,2981,0,32,45,3,11,1,2,0,6,19635.0,1797700322.0,True,30.0,ok,,opendota_api,1.0,0.0,0.0,1.0
+9155054978,2026-12-19T16:48:29.000Z,2026,Кибер СтЫчКа,10377245,Aquamarines,10376988,НПИ,dire,1948,0,8,37,2,11,0,1,0,6,18390.0,1797698909.0,True,25.0,ok,,opendota_api,0.0,0.0,0.0,1.0
+9155054978,2026-12-19T16:48:29.000Z,2026,Кибер СтЫчКа,10376988,НПИ,10377245,Aquamarines,radiant,1948,1,37,8,11,2,1,0,6,0,18390.0,1797698909.0,True,25.0,ok,,opendota_api,1.0,1.0,1.0,1.0
+9155014743,2026-12-19T16:32:55.000Z,2026,Кибер СтЫчКа,0,Dire,10376843,Мемасис,dire,1753,1,31,14,7,3,1,0,4,0,18390.0,1797697975.0,True,20.0,partial,"missing_team_id,placeholder_dire_name",opendota_api,0.0,1.0,1.0,1.0
+9155014743,2026-12-19T16:32:55.000Z,2026,Кибер СтЫчКа,10376843,Мемасис,0,Dire,radiant,1753,0,14,31,3,7,0,1,0,4,18390.0,1797697975.0,True,20.0,partial,"missing_team_id,placeholder_dire_name",opendota_api,1.0,0.0,0.0,1.0
 9155001240,2026-12-19T16:27:50.000Z,2026,Кибер СтЫчКа,0,Dire,0,Radiant,dire,1306,1,35,8,7,0,0,0,0,0,18390.0,1797697670.0,True,11.0,partial,"missing_team_id,placeholder_radiant_name,placeholder_dire_name",opendota_api,1.0,1.0,,1.0
 9155001240,2026-12-19T16:27:50.000Z,2026,Кибер СтЫчКа,0,Radiant,0,Dire,radiant,1306,0,8,35,0,7,0,0,0,0,18390.0,1797697670.0,True,11.0,partial,"missing_team_id,placeholder_radiant_name,placeholder_dire_name",opendota_api,0.0,0.0,,1.0
+9154990614,2026-12-19T16:25:52.000Z,2026,1win Streamers League #4,10376610,avice Team,10376606,lizok_ssk Team,dire,2771,0,36,63,3,11,1,1,0,6,20667.0,1797697552.0,True,36.0,ok,,opendota_api,1.0,0.0,0.0,1.0
+9154990614,2026-12-19T16:25:52.000Z,2026,1win Streamers League #4,10376606,lizok_ssk Team,10376610,avice Team,radiant,2771,1,63,36,11,3,1,1,6,0,20667.0,1797697552.0,True,36.0,ok,,opendota_api,0.0,1.0,1.0,1.0
 9154955279,2026-12-19T16:10:31.000Z,2026,Кибер СтЫчКа,10376442,RandomCup,9895542,Scammers,radiant,1788,0,14,36,0,8,0,1,0,2,18390.0,1797696631.0,True,17.0,ok,,opendota_api,0.0,0.0,0.0,1.0
 9154955279,2026-12-19T16:10:31.000Z,2026,Кибер СтЫчКа,9895542,Scammers,10376442,RandomCup,dire,1788,1,36,14,8,0,1,0,2,0,18390.0,1797696631.0,True,17.0,ok,,opendota_api,1.0,1.0,1.0,1.0
+9154931600,2026-12-19T16:05:52.000Z,2026,EPL Masters 2026,10164236,PuckChamp,9948367,Team Spirit Academy,radiant,3348,0,24,44,2,10,1,2,0,6,19944.0,1797696352.0,True,32.0,ok,,opendota_api,1.0,1.0,1.0,1.0
+9154931600,2026-12-19T16:05:52.000Z,2026,EPL Masters 2026,9948367,Team Spirit Academy,10164236,PuckChamp,dire,3348,1,44,24,10,2,2,1,6,0,19944.0,1797696352.0,True,32.0,ok,,opendota_api,0.0,0.0,0.0,1.0
 9154925203,2026-12-19T16:01:42.000Z,2026,PREMIER SERIES 2,10371117,Monaspa,2576071,Yellow Submarine,radiant,1951,0,17,34,3,7,0,1,0,1,19635.0,1797696102.0,True,18.0,ok,,opendota_api,0.0,1.0,0.0,1.0
 9154925203,2026-12-19T16:01:42.000Z,2026,PREMIER SERIES 2,2576071,Yellow Submarine,10371117,Monaspa,dire,1951,1,34,17,7,3,1,0,1,0,19635.0,1797696102.0,True,18.0,ok,,opendota_api,1.0,0.0,1.0,1.0
 9154893030,2026-12-19T15:47:19.000Z,2026,Кибер СтЫчКа,0,Radiant,10377237,Team Reasonable,radiant,2061,1,40,13,9,5,2,0,6,0,18390.0,1797695239.0,True,31.0,partial,"missing_team_id,placeholder_radiant_name",opendota_api,1.0,1.0,1.0,1.0
@@ -13,6 +57,8 @@ match_id,date,year,league,team_id,teamname,opp_team_id,opp_teamname,side,duratio
 9154865721,2026-12-19T15:37:26.000Z,2026,Кибер СтЫчКа,0,Dire,10377259,AbyssalEcho,dire,3090,0,44,49,7,7,1,1,4,2,18390.0,1797694646.0,True,30.0,partial,"missing_team_id,placeholder_dire_name",opendota_api,1.0,1.0,1.0,1.0
 9154864863,2026-12-19T15:37:08.000Z,2026,Кибер СтЫчКа,9504542,4mutanta+uznik,10376875,Mix3party,radiant,1688,1,39,25,8,0,0,0,4,0,18390.0,1797694628.0,True,16.0,ok,,opendota_api,0.0,1.0,,1.0
 9154864863,2026-12-19T15:37:08.000Z,2026,Кибер СтЫчКа,10376875,Mix3party,9504542,4mutanta+uznik,dire,1688,0,25,39,0,8,0,0,0,4,18390.0,1797694628.0,True,16.0,ok,,opendota_api,1.0,0.0,,1.0
+9154858741,2026-12-19T15:35:41.000Z,2026,Ultras Dota Pro League  2026-2027,10144754,Air Defence,10331778,KIRIN,dire,2600,0,41,44,5,9,0,1,0,4,20275.0,1797694541.0,True,24.0,ok,,opendota_api,0.0,0.0,0.0,1.0
+9154858741,2026-12-19T15:35:41.000Z,2026,Ultras Dota Pro League  2026-2027,10331778,KIRIN,10144754,Air Defence,radiant,2600,1,44,41,9,5,1,0,4,0,20275.0,1797694541.0,True,24.0,ok,,opendota_api,1.0,1.0,1.0,1.0
 9154850049,2026-12-19T15:31:49.000Z,2026,Кибер СтЫчКа,10377172,AJR,10377247,Дети Рошана,radiant,1564,1,45,14,10,2,0,0,4,0,18390.0,1797694309.0,True,20.0,ok,,opendota_api,1.0,0.0,,1.0
 9154850049,2026-12-19T15:31:49.000Z,2026,Кибер СтЫчКа,10377247,Дети Рошана,10377172,AJR,dire,1564,0,14,45,2,10,0,0,0,4,18390.0,1797694309.0,True,20.0,ok,,opendota_api,0.0,1.0,,1.0
 9154845678,2026-12-19T15:30:12.000Z,2026,Кибер СтЫчКа,10271737,Aegis Guardians,10376975,КЧР,dire,1816,1,45,29,7,2,0,0,2,0,18390.0,1797694212.0,True,14.0,ok,,opendota_api,0.0,1.0,,1.0

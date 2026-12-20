@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-19T17:29:38+00:00",
+ "quando": "2026-12-20T01:25:02+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9154724860,
-  "data": "2026-12-19T14:46:32.000Z"
+  "match_id": 9155001240,
+  "data": "2026-12-19T16:27:50.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -28,8 +28,8 @@
  "GetMatchHistory_por_liga": {
   "20667": {
    "status": 200,
-   "partidas": 21,
-   "mais_novas_que_a_base": 2,
+   "partidas": 25,
+   "mais_novas_que_a_base": 4,
    "resultado": 1
   },
   "20368": {
@@ -40,8 +40,8 @@
   },
   "20275": {
    "status": 200,
-   "partidas": 42,
-   "mais_novas_que_a_base": 1,
+   "partidas": 43,
+   "mais_novas_que_a_base": 2,
    "resultado": 1
   }
  },
@@ -68,8 +68,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 25,
-  "com_scoreboard": 23,
+  "jogos": 10,
+  "com_scoreboard": 10,
   "estrutura_jogo": {
    "players": [
     {
@@ -78,12 +78,6 @@
      "team": "int"
     }
    ],
-   "radiant_team": {
-    "team_name": "str",
-    "team_id": "int",
-    "team_logo": "int",
-    "complete": "bool"
-   },
    "dire_team": {
     "team_name": "str",
     "team_id": "int",
@@ -138,47 +132,47 @@
     }
    }
   },
-  "lidos_pelo_app": 14,
+  "lidos_pelo_app": 9,
   "exemplo_lido": {
    "radiant": "",
-   "dire": "Mix3party",
+   "dire": "Leões de Liga",
    "picks": [
     [
-     "41",
+     "114",
+     "129",
      "65",
-     "49",
-     "62",
-     "50"
+     "72",
+     "31"
     ],
     [
-     "12",
-     "97",
-     "2",
-     "105",
-     "135"
+     "18",
+     "43",
+     "86",
+     "112",
+     "71"
     ]
    ],
    "bans": [
     [
+     "21",
+     "126",
+     "123",
+     "30",
+     "47",
      "38",
-     "7",
-     "79",
-     "16",
-     "102",
-     "54",
-     "93"
+     "74"
     ],
     [
-     "114",
-     "111",
-     "86",
-     "100",
-     "126",
-     "18",
-     "19"
+     "16",
+     "102",
+     "36",
+     "39",
+     "119",
+     "41",
+     "68"
     ]
    ],
-   "duracao": 1116.033447265625
+   "duracao": 1088.266845703125
   }
  }
 }
