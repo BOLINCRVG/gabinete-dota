@@ -1,8 +1,8 @@
 {
- "quando": "2026-12-20T16:29:50+00:00",
+ "quando": "2026-12-20T17:58:06+00:00",
  "fonte": "Liquipedia:Matches",
  "janela_dias": 21,
- "series_conferidas": 319,
+ "series_conferidas": 322,
  "faltando": [
   {
    "inicio": "2026-11-29T09:00:00+00:00",
@@ -757,6 +757,14 @@
    "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
   },
   {
+   "inicio": "2026-12-19T15:15:00+00:00",
+   "a": "Yellow Submarine",
+   "b": "Monaspa",
+   "liga": "CIS Battle 5",
+   "placar": "2-0",
+   "motivo": "time não reconhecido na base: Monaspa"
+  },
+  {
    "inicio": "2026-12-20T05:00:00+00:00",
    "a": "Cloud Rising",
    "b": "Team Tidebound",
@@ -773,6 +781,14 @@
    "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
   },
   {
+   "inicio": "2026-12-20T08:00:00+00:00",
+   "a": "Monaspa",
+   "b": "Legends Gaming",
+   "liga": "CIS Battle 5",
+   "placar": "1-2",
+   "motivo": "time não reconhecido na base: Monaspa"
+  },
+  {
    "inicio": "2026-12-20T08:05:00+00:00",
    "a": "Yakult Brothers",
    "b": "Team Resilience",
@@ -787,6 +803,22 @@
    "liga": "ESL Challenger CN S4",
    "placar": "2-0",
    "motivo": "time não reconhecido na base: Yakult Brothers.QuestionMark"
+  },
+  {
+   "inicio": "2026-12-20T13:00:00+00:00",
+   "a": "V",
+   "b": "Team Lynx",
+   "liga": "EPL Masters IV",
+   "placar": "1-2",
+   "motivo": "faltam 1 de 3 mapas na base (placar 1-2) — o conferente de ligas (OpenDota + Valve) busca na próxima rodada"
+  },
+  {
+   "inicio": "2026-12-20T13:55:00+00:00",
+   "a": "Stray Team (1win Streamers League)",
+   "b": "Stariy Bog Team (1win Streamers League)",
+   "liga": "1w Streamers League 4",
+   "placar": "2-1",
+   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
   },
   {
    "inicio": "2026-12-20T14:15:00+00:00",
@@ -811,6 +843,14 @@
    "liga": "Aurora 1x1 Solo Mid Cup",
    "placar": "0-1",
    "motivo": "time não reconhecido na base: Kaori, V-Tune"
+  },
+  {
+   "inicio": "2026-12-20T14:30:00+00:00",
+   "a": "Yellow Submarine",
+   "b": "Legends Gaming",
+   "liga": "CIS Battle 5",
+   "placar": "2-0",
+   "motivo": "faltam 1 de 2 mapas na base (placar 2-0) — o conferente de ligas (OpenDota + Valve) busca na próxima rodada"
   },
   {
    "inicio": "2026-12-20T14:40:00+00:00",
@@ -900,24 +940,6 @@
    "placar": "2-0",
    "na_base": "lizok_ssk Team x Stray228 Team",
    "nota": "'Stray Team (1win Streamers League)' está na base como 'Stray228 Team' (2 mapas, placar 2-0)"
-  },
-  {
-   "inicio": "2026-12-19T15:15:00+00:00",
-   "a": "Yellow Submarine",
-   "b": "Monaspa",
-   "liga": "CIS Battle 5",
-   "placar": "2-0",
-   "na_base": "Yellow Submarine x V",
-   "nota": "'Monaspa' está na base como 'V' (2 mapas, placar 2-0)"
-  },
-  {
-   "inicio": "2026-12-20T08:00:00+00:00",
-   "a": "Monaspa",
-   "b": "Legends Gaming",
-   "liga": "CIS Battle 5",
-   "placar": "1-2",
-   "na_base": "Legends Gaming x V",
-   "nota": "'Monaspa' está na base como 'V' (3 mapas, placar 1-2)"
   }
  ]
 }
