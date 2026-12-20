@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-20T16:18:43+00:00",
+ "quando": "2026-12-20T16:29:50+00:00",
  "fonte": "Liquipedia:Matches",
  "janela_dias": 21,
  "series_conferidas": 319,
@@ -525,22 +525,6 @@
    "motivo": "coletado, mas a liga está FORA DO MODELO por regra: liga de nível mais baixo: 33% de times profissionais (corte: 50%)"
   },
   {
-   "inicio": "2026-12-15T16:25:00+00:00",
-   "a": "V",
-   "b": "Inner Circle x Insanity",
-   "liga": "EPL Masters IV: Play-In",
-   "placar": "0-2",
-   "motivo": "time não reconhecido na base: V"
-  },
-  {
-   "inicio": "2026-12-15T19:00:00+00:00",
-   "a": "Red John",
-   "b": "V",
-   "liga": "EPL Masters IV: Play-In",
-   "placar": "2-1",
-   "motivo": "time não reconhecido na base: V"
-  },
-  {
    "inicio": "2026-12-16T07:00:00+00:00",
    "a": "Belarus",
    "b": "Argentina",
@@ -555,6 +539,14 @@
    "liga": "IESF WEC 2026",
    "placar": "0-1",
    "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
+  },
+  {
+   "inicio": "2026-12-16T08:10:00+00:00",
+   "a": "Team Spirit Academy",
+   "b": "Monaspa",
+   "liga": "CIS Battle 5",
+   "placar": "0-2",
+   "motivo": "time não reconhecido na base: Monaspa"
   },
   {
    "inicio": "2026-12-16T09:40:00+00:00",
@@ -661,6 +653,14 @@
    "motivo": "faltam 1 de 2 mapas na base (placar 0-2) — o conferente de ligas (OpenDota + Valve) busca na próxima rodada"
   },
   {
+   "inicio": "2026-12-17T17:00:00+00:00",
+   "a": "MODUS",
+   "b": "Monaspa",
+   "liga": "CIS Battle 5",
+   "placar": "2-1",
+   "motivo": "time não reconhecido na base: Monaspa"
+  },
+  {
    "inicio": "2026-12-18T05:30:00+00:00",
    "a": "Iran",
    "b": "Argentina",
@@ -690,7 +690,7 @@
    "b": "V",
    "liga": "EPL Masters IV",
    "placar": "",
-   "motivo": "time não reconhecido na base: V"
+   "motivo": "a Liquipedia não tem placar desta série (provável W.O. ou adiada) — sem jogo para coletar"
   },
   {
    "inicio": "2026-12-18T17:00:00+00:00",
@@ -698,7 +698,7 @@
    "b": "Team Synapse",
    "liga": "CIS Battle 5",
    "placar": "",
-   "motivo": "a Liquipedia não tem placar desta série (provável W.O. ou adiada) — sem jogo para coletar"
+   "motivo": "time não reconhecido na base: Monaspa"
   },
   {
    "inicio": "2026-12-19T05:00:00+00:00",
@@ -757,22 +757,6 @@
    "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
   },
   {
-   "inicio": "2026-12-20T03:05:00+00:00",
-   "a": "Indonesia",
-   "b": "Belarus",
-   "liga": "IESF WEC 2026",
-   "placar": "2-0",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
-  },
-  {
-   "inicio": "2026-12-20T04:00:00+00:00",
-   "a": "Execration",
-   "b": "Su4 Gaming",
-   "liga": "EPL World SEA S21",
-   "placar": "2-0",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
-  },
-  {
    "inicio": "2026-12-20T05:00:00+00:00",
    "a": "Cloud Rising",
    "b": "Team Tidebound",
@@ -786,22 +770,6 @@
    "b": "Yakult Brothers",
    "liga": "ESL Challenger CN S4",
    "placar": "2-0",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
-  },
-  {
-   "inicio": "2026-12-20T07:00:00+00:00",
-   "a": "Execration",
-   "b": "Team Nemesis Academy",
-   "liga": "EPL World SEA S21",
-   "placar": "2-1",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
-  },
-  {
-   "inicio": "2026-12-20T08:00:00+00:00",
-   "a": "Monaspa",
-   "b": "Legends Gaming",
-   "liga": "CIS Battle 5",
-   "placar": "1-2",
    "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
   },
   {
@@ -819,38 +787,6 @@
    "liga": "ESL Challenger CN S4",
    "placar": "2-0",
    "motivo": "time não reconhecido na base: Yakult Brothers.QuestionMark"
-  },
-  {
-   "inicio": "2026-12-20T10:00:00+00:00",
-   "a": "Inner Circle x Insanity",
-   "b": "Yellow Submarine",
-   "liga": "EPL Masters IV",
-   "placar": "2-0",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
-  },
-  {
-   "inicio": "2026-12-20T10:05:00+00:00",
-   "a": "Inner Circle x Insanity",
-   "b": "Yellow Submarine",
-   "liga": "EPL Masters IV",
-   "placar": "2-0",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
-  },
-  {
-   "inicio": "2026-12-20T10:35:00+00:00",
-   "a": "Rostikfacekid Club",
-   "b": "Stariy Bog Club",
-   "liga": "WINLINE Star Series Season 5",
-   "placar": "2-1",
-   "motivo": "time não reconhecido na base: Rostikfacekid Club, Stariy Bog Club"
-  },
-  {
-   "inicio": "2026-12-20T11:10:00+00:00",
-   "a": "7Hope eSports",
-   "b": "Ggsel",
-   "liga": "CIS Battle 5",
-   "placar": "0-2",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
   },
   {
    "inicio": "2026-12-20T14:15:00+00:00",
@@ -903,33 +839,6 @@
  ],
  "com_outro_nome": [
   {
-   "inicio": "2026-12-08T16:00:00+00:00",
-   "a": "Zero Tenacity",
-   "b": "V",
-   "liga": "EPL Masters IV: Play-In",
-   "placar": "1-2",
-   "na_base": "Zero Tenacity x Monaspa",
-   "nota": "'V' está na base como 'Monaspa' (3 mapas, placar 1-2)"
-  },
-  {
-   "inicio": "2026-12-10T10:00:00+00:00",
-   "a": "InterActive Philippines",
-   "b": "V",
-   "liga": "EPL Masters IV: Play-In",
-   "placar": "1-2",
-   "na_base": "InterActive Philippines x Monaspa",
-   "nota": "'V' está na base como 'Monaspa' (3 mapas, placar 1-2)"
-  },
-  {
-   "inicio": "2026-12-13T19:00:00+00:00",
-   "a": "Kalmychata",
-   "b": "V",
-   "liga": "EPL Masters IV: Play-In",
-   "placar": "2-0",
-   "na_base": "Kalmychata x Monaspa",
-   "nota": "'V' está na base como 'Monaspa' (2 mapas, placar 2-0)"
-  },
-  {
    "inicio": "2026-12-14T11:50:00+00:00",
    "a": "Level UP",
    "b": "4Pirates",
@@ -975,6 +884,15 @@
    "nota": "'Argentina' está na base como 'Chile' (2 mapas, placar 2-0)"
   },
   {
+   "inicio": "2026-12-19T11:15:00+00:00",
+   "a": "7Hope eSports",
+   "b": "Monaspa",
+   "liga": "CIS Battle 5",
+   "placar": "1-2",
+   "na_base": "7Hope eSports x V",
+   "nota": "'Monaspa' está na base como 'V' (3 mapas, placar 1-2)"
+  },
+  {
    "inicio": "2026-12-19T12:20:00+00:00",
    "a": "Stray Team (1win Streamers League)",
    "b": "Lizok ssk Team (1win Streamers League)",
@@ -982,6 +900,24 @@
    "placar": "2-0",
    "na_base": "lizok_ssk Team x Stray228 Team",
    "nota": "'Stray Team (1win Streamers League)' está na base como 'Stray228 Team' (2 mapas, placar 2-0)"
+  },
+  {
+   "inicio": "2026-12-19T15:15:00+00:00",
+   "a": "Yellow Submarine",
+   "b": "Monaspa",
+   "liga": "CIS Battle 5",
+   "placar": "2-0",
+   "na_base": "Yellow Submarine x V",
+   "nota": "'Monaspa' está na base como 'V' (2 mapas, placar 2-0)"
+  },
+  {
+   "inicio": "2026-12-20T08:00:00+00:00",
+   "a": "Monaspa",
+   "b": "Legends Gaming",
+   "liga": "CIS Battle 5",
+   "placar": "1-2",
+   "na_base": "Legends Gaming x V",
+   "nota": "'Monaspa' está na base como 'V' (3 mapas, placar 1-2)"
   }
  ]
 }
