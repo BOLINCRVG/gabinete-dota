@@ -1,27 +1,7 @@
 {
- "coletado_em": "2026-12-20T00:02:02+00:00",
+ "coletado_em": "2026-12-20T07:01:56+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "partidas": [
-  {
-   "time_a": "Indonesia",
-   "time_b": "Belarus",
-   "inicio_utc": "2026-12-20 03:00:00+00",
-   "bo": 3,
-   "torneio": "IESF WEC 2026",
-   "pagina": "IESF World Championship/2026",
-   "terminado": false,
-   "placar": ""
-  },
-  {
-   "time_a": "Execration",
-   "time_b": "Su4 Gaming",
-   "inicio_utc": "2026-12-20 04:00:00+00",
-   "bo": 3,
-   "torneio": "EPL World SEA S21",
-   "pagina": "EPL/World Series/Southeast Asia/21",
-   "terminado": false,
-   "placar": ""
-  },
   {
    "time_a": "Xtreme Gaming",
    "time_b": "Yakult Brothers",
@@ -30,7 +10,7 @@
    "torneio": "ESL Challenger CN S4",
    "pagina": "ESL/Challenger China/4",
    "terminado": false,
-   "placar": ""
+   "placar": "1-0"
   },
   {
    "time_a": "Cloud Rising",
@@ -40,7 +20,7 @@
    "torneio": "ESL Challenger CN S4",
    "pagina": "ESL/Challenger China/4",
    "terminado": false,
-   "placar": ""
+   "placar": "0-1"
   },
   {
    "time_a": "Execration",
@@ -393,22 +373,42 @@
    "placar": ""
   },
   {
-   "time_a": "Team Lynx",
-   "time_b": "CyberHero",
-   "inicio_utc": "2026-12-19 19:00:00+00",
+   "time_a": "Team Spirit Academy",
+   "time_b": "Legends Gaming",
+   "inicio_utc": "2026-12-23 08:00:00+00",
+   "bo": 3,
+   "torneio": "CIS Battle 5",
+   "pagina": "NarodCast/CIS Battle/5",
+   "terminado": false,
+   "placar": ""
+  },
+  {
+   "time_a": "Kalmychata",
+   "time_b": "Team Spirit Academy",
+   "inicio_utc": "2026-12-23 10:00:00+00",
    "bo": 3,
    "torneio": "EPL Masters IV",
    "pagina": "EPL/Masters/4",
+   "terminado": false,
+   "placar": ""
+  },
+  {
+   "time_a": "Execration",
+   "time_b": "Su4 Gaming",
+   "inicio_utc": "2026-12-20 04:00:00+00",
+   "bo": 3,
+   "torneio": "EPL World SEA S21",
+   "pagina": "EPL/World Series/Southeast Asia/21",
    "terminado": true,
    "placar": "2-0"
   },
   {
-   "time_a": "Stariy Bog Team (1win Streamers League)",
-   "time_b": "Gorgc Team (1win Streamers League)",
-   "inicio_utc": "2026-12-19 18:30:00+00",
+   "time_a": "Indonesia",
+   "time_b": "Belarus",
+   "inicio_utc": "2026-12-20 03:05:00+00",
    "bo": 3,
-   "torneio": "1w Streamers League 4",
-   "pagina": "1win Streamers League/4",
+   "torneio": "IESF WEC 2026",
+   "pagina": "IESF World Championship/2026",
    "terminado": true,
    "placar": "2-0"
   }
