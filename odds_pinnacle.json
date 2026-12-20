@@ -1,65 +1,14 @@
 {
-  "lido_em": "2026-12-20T17:16:24-03:00",
+  "lido_em": "2026-12-20T18:57:32-03:00",
   "fonte": "https://guest.api.arcadia.pinnacle.com/0.1/",
   "fuso": "America/Sao_Paulo",
-  "jogos": [
-    {
-      "id": 1642472406,
-      "liga": "EPL Masters",
-      "casa": "HULIGANI",
-      "fora": "CSOK Team",
-      "bo": 3,
-      "tem_mercado_no_mapa": false,
-      "inicio_utc": "2026-12-20T17:49:12Z"
-    }
-  ],
-  "linhas": [
-    {
-      "jogo": 1642472406,
-      "tipo": "moneyline",
-      "periodo": 3,
-      "alternativa": false,
-      "lado": "home",
-      "pontos": null,
-      "odd": 1.5128,
-      "americana": -195,
-      "limite": 375,
-      "margem_pct": 4.12,
-      "fecha_em": "2026-12-20T22:57:50.507000+00:00",
-      "mercado": "Vencedor - mapa 3",
-      "unidade": "",
-      "metrica": "ml",
-      "forma": "vence",
-      "mapa": 3,
-      "nome_pt": "Vencedor - mapa 3",
-      "chave": "1642472406|Vencedor - mapa 3|moneyline|3|home|"
-    },
-    {
-      "jogo": 1642472406,
-      "tipo": "moneyline",
-      "periodo": 3,
-      "alternativa": false,
-      "lado": "away",
-      "pontos": null,
-      "odd": 2.63,
-      "americana": 163,
-      "limite": 375,
-      "margem_pct": 4.12,
-      "fecha_em": "2026-12-20T22:57:50.507000+00:00",
-      "mercado": "Vencedor - mapa 3",
-      "unidade": "",
-      "metrica": "ml",
-      "forma": "vence",
-      "mapa": 3,
-      "nome_pt": "Vencedor - mapa 3",
-      "chave": "1642472406|Vencedor - mapa 3|moneyline|3|away|"
-    }
-  ],
+  "jogos": [],
+  "linhas": [],
   "descartes": {
-    "ao_vivo": 2,
+    "ao_vivo": 0,
     "filho": 0,
     "sem_mercado": 0,
-    "outro_jogo": 2,
+    "outro_jogo": 1,
     "sem_lados": 0
   }
 }
