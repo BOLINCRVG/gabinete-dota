@@ -1,13 +1,13 @@
 {
- "testes": 5645,
- "segundos": 279.07,
+ "testes": 5646,
+ "segundos": 310.792,
  "status": "FAILED",
  "falhas": 2,
  "erros": 2,
  "pulados": 238,
  "ok": false,
- "gerado_em": "2026-12-20T21:56:23",
- "duracao_total_s": 283.2,
+ "gerado_em": "2026-12-20T22:28:31",
+ "duracao_total_s": 314.8,
  "primeiras_falhas": [
   "test_run_walkforward_ignores_sparse_frames_without_concat_warning (test_walkforward_report.WalkForwardHelpersTest.test_run_walkforward_ignores_sparse_frames_without_concat_warning)",
   "test_run_walkforward_uses_active_model_when_artifacts_are_provided (test_walkforward_report.WalkForwardHelpersTest.test_run_walkforward_uses_active_model_when_artifacts_are_provided)",
