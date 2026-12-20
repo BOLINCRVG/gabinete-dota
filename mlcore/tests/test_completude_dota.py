@@ -30,6 +30,16 @@ class TestCompletudeDota(unittest.TestCase):
         self.assertIn("ainda não trouxe", f[1]["motivo"])
         self.assertIn("Time Novo", f[2]["motivo"])
 
+    def test_serie_velha_diz_que_nao_ha_fonte(self):
+        """20/12/2026: passados 7 dias, "ainda nao trouxe" vira "sem fonte gratuita"; antes disso, nao muda."""
+        s = [{"time_a": "Aurora Gaming", "time_b": "LGD Gaming", "inicio_utc": "2026-11-23 16:50:00+00", "placar": "2-0"}]
+        r = lambda n: RES(n) or ""
+        nova = CD.conferir(s, BASE, r, agora=pd.Timestamp("2026-11-26", tz="UTC"))
+        velha = CD.conferir(s, BASE, r, agora=pd.Timestamp("2026-12-05", tz="UTC"))
+        self.assertIn("ainda não trouxe", nova[0]["motivo"])
+        self.assertIn("sem fonte gratuita", velha[0]["motivo"])
+        self.assertIn("ainda não trouxe", CD.conferir(s, BASE, r)[0]["motivo"])
+
     def test_serie_com_todos_os_mapas_nao_falta(self):
         base = pd.DataFrame([{"gameid": g, "date": d, "teamname": t, "position": "team"}
                              for g, d in (("g1", "2026-11-21 18:07"), ("g2", "2026-11-21 19:14"), ("g3", "2026-11-21 22:34"))

@@ -23,6 +23,7 @@ except (AttributeError, OSError, ValueError):
 RAIZ = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(RAIZ))
 SAIDA = RAIZ / "evidence" / "completude_dota.json"
+DIAS_SEM_FONTE = 7
 from app_core.virada_ano_core import csv_atual  # noqa: E402  (virada do ano: era "2026_..." a mao)
 CSV = csv_atual(RAIZ, "dota")
 
@@ -68,7 +69,8 @@ def _outro_nome(conhecido: str, esperados: int, ini, t: pd.DataFrame, ocupados: 
     return cand[0] if len(cand) == 1 else ""
 
 
-def conferir(series: list, base: pd.DataFrame, resolver, bruto=None, ligas=None, outros=None, ruins=None) -> list:
+def conferir(series: list, base: pd.DataFrame, resolver, bruto=None, ligas=None, outros=None, ruins=None,
+             agora=None) -> list:
     """Pura: as series sem jogo na base (mesmos dois times, de 1 dia antes a 2 dias depois).
     06/12/2026: bruto = [(dt, {nomes}, league_id)] da COLETA BRUTA (data.csv). Jogo que esta la mas nao no modelo
     (liga de nivel baixo, ex.: EPC Season 4 com 32% de times profissionais) ganha o motivo certo -- antes a faixa
@@ -146,9 +148,15 @@ def conferir(series: list, base: pd.DataFrame, resolver, bruto=None, ligas=None,
             if fora:
                 faltam.append({**item, "motivo": fora})
                 continue
+            # 20/12/2026: "ainda nao trouxe" so e verdade nos primeiros dias. Depois de 7 dias a OpenDota nao tem a
+            # partida nem aceita o pedido de processamento (POST /request/{id} -> "match ID not found", testado em
+            # 9116081889) e a Valve nao entrega detalhes: nao ha fonte gratuita. O motivo diz isso.
+            velha = agora is not None and (pd.Timestamp(agora) - ini) > pd.Timedelta(days=DIAS_SEM_FONTE)
             faltam.append({**item, "motivo": "a Liquipedia não tem placar desta série (provável W.O. ou adiada) — sem "
                            "jogo para coletar" if sem_placar_de_verdade else
-                           "não está na base (a coleta da OpenDota ainda não trouxe)"})
+                           (f"não está na base: há mais de {DIAS_SEM_FONTE} dias a OpenDota não tem estas partidas "
+                            "(nem com pedido de processamento) e a Valve não entrega os detalhes — sem fonte gratuita"
+                            if velha else "não está na base (a coleta da OpenDota ainda não trouxe)")})
     return faltam
 
 
@@ -187,7 +195,8 @@ def main() -> int:
     except (OSError, ValueError, KeyError):
         bruto, ligas, ruins = [], {}, []
     outros: list = []
-    faltam = conferir(series, base, resolver_padrao(times, RAIZ), bruto, ligas, outros, ruins)
+    faltam = conferir(series, base, resolver_padrao(times, RAIZ), bruto, ligas, outros, ruins,
+                      agora=pd.Timestamp.now(tz="UTC"))
     doc = {"quando": datetime.now(timezone.utc).isoformat(timespec="seconds"), "fonte": "Liquipedia:Matches",
            "janela_dias": 21, "series_conferidas": len(series), "faltando": faltam, "com_outro_nome": outros}
     SAIDA.parent.mkdir(exist_ok=True)
