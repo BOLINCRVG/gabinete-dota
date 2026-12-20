@@ -25,7 +25,7 @@ if exist "requirements.txt" (
 if errorlevel 1 goto :fail
 
 echo Iniciando app...
-python -m streamlit run "GabineteDotaFINAL.py"
+python -m streamlit run "gabinete_dota_app.py" --server.port 8502
 goto :eof
 
 :fail
