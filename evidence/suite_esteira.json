@@ -1,12 +1,17 @@
 {
- "testes": 5644,
- "segundos": 326.33,
- "status": "OK",
- "falhas": 0,
- "erros": 0,
+ "testes": 5645,
+ "segundos": 279.07,
+ "status": "FAILED",
+ "falhas": 2,
+ "erros": 2,
  "pulados": 238,
- "ok": true,
- "gerado_em": "2026-12-20T21:11:25",
- "duracao_total_s": 330.9,
- "primeiras_falhas": []
+ "ok": false,
+ "gerado_em": "2026-12-20T21:56:23",
+ "duracao_total_s": 283.2,
+ "primeiras_falhas": [
+  "test_run_walkforward_ignores_sparse_frames_without_concat_warning (test_walkforward_report.WalkForwardHelpersTest.test_run_walkforward_ignores_sparse_frames_without_concat_warning)",
+  "test_run_walkforward_uses_active_model_when_artifacts_are_provided (test_walkforward_report.WalkForwardHelpersTest.test_run_walkforward_uses_active_model_when_artifacts_are_provided)",
+  "test_v3_markets_full_list_shape (test_v3_markets_registry.TestV3MarketsRegistry.test_v3_markets_full_list_shape)",
+  "test_anomalia_de_n_fica_registrada_para_diagnostico (test_visao_geral_runtime_core.VisaoGeralRuntimeCoreTests.test_anomalia_de_n_fica_registrada_para_diagnostico)"
+ ]
 }
