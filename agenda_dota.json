@@ -1,27 +1,7 @@
 {
- "coletado_em": "2026-12-20T21:57:33+00:00",
+ "coletado_em": "2026-12-20T23:49:50+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "partidas": [
-  {
-   "time_a": "Koma Club",
-   "time_b": "Rostik999 Club",
-   "inicio_utc": "2026-12-20 19:25:00+00",
-   "bo": 3,
-   "torneio": "WINLINE Star Series Season 5",
-   "pagina": "Winline Star Series/5",
-   "terminado": false,
-   "placar": "0-1"
-  },
-  {
-   "time_a": "Avice Team (1win Streamers League)",
-   "time_b": "Gorgc Team (1win Streamers League)",
-   "inicio_utc": "2026-12-20 19:30:00+00",
-   "bo": 3,
-   "torneio": "1w Streamers League 4",
-   "pagina": "1win Streamers League/4",
-   "terminado": false,
-   "placar": "1-0"
-  },
   {
    "time_a": "Team Spirit Academy",
    "time_b": "MODUS",
@@ -30,7 +10,7 @@
    "torneio": "EPL Masters IV",
    "pagina": "EPL/Masters/4",
    "terminado": false,
-   "placar": "0-0"
+   "placar": "0-1"
   },
   {
    "time_a": "Cloud Rising",
@@ -63,16 +43,6 @@
    "placar": ""
   },
   {
-   "time_a": "Stariy Bog Team (1win Streamers League)",
-   "time_b": "Lizok ssk Team (1win Streamers League)",
-   "inicio_utc": "2026-12-21 10:00:00+00",
-   "bo": 3,
-   "torneio": "1w Streamers League 4",
-   "pagina": "1win Streamers League/4",
-   "terminado": false,
-   "placar": ""
-  },
-  {
    "time_a": "CyberHero",
    "time_b": "V",
    "inicio_utc": "2026-12-21 10:00:00+00",
@@ -89,16 +59,6 @@
    "bo": 3,
    "torneio": "CIS Battle 5",
    "pagina": "NarodCast/CIS Battle/5",
-   "terminado": false,
-   "placar": ""
-  },
-  {
-   "time_a": "Stray Team (1win Streamers League)",
-   "time_b": "Gpk Team (1win Streamers League)",
-   "inicio_utc": "2026-12-21 13:00:00+00",
-   "bo": 3,
-   "torneio": "1w Streamers League 4",
-   "pagina": "1win Streamers League/4",
    "terminado": false,
    "placar": ""
   },
@@ -129,6 +89,26 @@
    "bo": 3,
    "torneio": "CIS Battle 5",
    "pagina": "NarodCast/CIS Battle/5",
+   "terminado": false,
+   "placar": ""
+  },
+  {
+   "time_a": "Stariy Bog Team (1win Streamers League)",
+   "time_b": "Lizok ssk Team (1win Streamers League)",
+   "inicio_utc": "2026-12-21 16:00:00+00",
+   "bo": 3,
+   "torneio": "1w Streamers League 4",
+   "pagina": "1win Streamers League/4",
+   "terminado": false,
+   "placar": ""
+  },
+  {
+   "time_a": "Stray Team (1win Streamers League)",
+   "time_b": "Gpk Team (1win Streamers League)",
+   "inicio_utc": "2026-12-21 16:00:00+00",
+   "bo": 3,
+   "torneio": "1w Streamers League 4",
+   "pagina": "1win Streamers League/4",
    "terminado": false,
    "placar": ""
   },
@@ -473,44 +453,34 @@
    "placar": ""
   },
   {
-   "time_a": "HULIGANI",
-   "time_b": "V",
-   "inicio_utc": "2026-12-20 17:30:00+00",
-   "bo": 3,
-   "torneio": "EPL Masters IV",
-   "pagina": "EPL/Masters/4",
-   "terminado": true,
-   "placar": "1-2"
-  },
-  {
-   "time_a": "Zero Tenacity",
-   "time_b": "4Pirates",
-   "inicio_utc": "2026-12-20 17:00:00+00",
+   "time_a": "MODUS",
+   "time_b": "Ggsel",
+   "inicio_utc": "2026-12-24 11:00:00+00",
    "bo": 3,
    "torneio": "CIS Battle 5",
    "pagina": "NarodCast/CIS Battle/5",
-   "terminado": true,
-   "placar": "2-1"
+   "terminado": false,
+   "placar": ""
   },
   {
-   "time_a": "Gpk Team (1win Streamers League)",
-   "time_b": "Avice Team (1win Streamers League)",
-   "inicio_utc": "2026-12-20 16:55:00+00",
+   "time_a": "Avice Team (1win Streamers League)",
+   "time_b": "Gorgc Team (1win Streamers League)",
+   "inicio_utc": "2026-12-20 19:30:00+00",
    "bo": 3,
    "torneio": "1w Streamers League 4",
    "pagina": "1win Streamers League/4",
    "terminado": true,
-   "placar": "2-0"
+   "placar": "2-1"
   },
   {
-   "time_a": "Daxak Club",
-   "time_b": "Koma Club",
-   "inicio_utc": "2026-12-20 16:20:00+00",
+   "time_a": "Koma Club",
+   "time_b": "Rostik999 Club",
+   "inicio_utc": "2026-12-20 19:25:00+00",
    "bo": 3,
    "torneio": "WINLINE Star Series Season 5",
    "pagina": "Winline Star Series/5",
    "terminado": true,
-   "placar": "2-1"
+   "placar": "0-2"
   }
  ],
  "jogos_na_pagina": 100
