@@ -1,33 +1,9 @@
 {
- "quando": "2026-12-21T01:31:45+00:00",
+ "quando": "2026-12-21T01:36:28+00:00",
  "fonte": "Liquipedia:Matches",
  "janela_dias": 21,
- "series_conferidas": 328,
+ "series_conferidas": 324,
  "faltando": [
-  {
-   "inicio": "2026-11-29T09:00:00+00:00",
-   "a": "Red John",
-   "b": "RyVex Esports",
-   "liga": "EPC Season 4",
-   "placar": "",
-   "motivo": "não está na base: há mais de 7 dias a OpenDota não tem estas partidas (nem com pedido de processamento) e a Valve não entrega os detalhes — sem fonte gratuita"
-  },
-  {
-   "inicio": "2026-11-29T15:00:00+00:00",
-   "a": "Legends Gaming",
-   "b": "Red John",
-   "liga": "EPC Season 4",
-   "placar": "",
-   "motivo": "coletado, mas a liga está FORA DO MODELO por regra: liga de nível mais baixo: 33% de times profissionais (corte: 50%)"
-  },
-  {
-   "inicio": "2026-11-29T18:10:00+00:00",
-   "a": "Hokori",
-   "b": "Troll Division",
-   "liga": "EPC Season 4",
-   "placar": "",
-   "motivo": "coletado, mas a liga está FORA DO MODELO por regra: liga de nível mais baixo: 33% de times profissionais (corte: 50%)"
-  },
   {
    "inicio": "2026-11-30T09:15:00+00:00",
    "a": "Red John",
@@ -922,6 +898,14 @@
    "b": "Gorgc Team (1win Streamers League)",
    "liga": "1w Streamers League 4",
    "placar": "2-1",
+   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
+  },
+  {
+   "inicio": "2026-12-20T21:25:00+00:00",
+   "a": "Team Spirit Academy",
+   "b": "MODUS",
+   "liga": "EPL Masters IV",
+   "placar": "0-2",
    "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
   }
  ],
