@@ -13,6 +13,11 @@ on:
   schedule:
     - cron: "40 10 * * *"   # ~07:40 BRT
     - cron: "40 22 * * *"   # ~19:40 BRT (2ª janela: se a cota travar de manhã)
+  # 21/12/2026: o GitHub atrasa 3 a 5 h e as vezes pula o horario (a rodada da manha nao saiu). O fim de outro
+  # robo tambem chama este, e o porteiro abaixo so deixa seguir se a ultima coleta boa tem 10 h ou mais.
+  workflow_run:
+    workflows: ["Placar das apostas", "Polymarket (preco de mercado)"]
+    types: [completed]
   workflow_dispatch: {}
 
 permissions:
@@ -24,7 +29,19 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  porteiro:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      seguir: ${{ steps.ver.outputs.seguir }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: ver
+        run: python3 tools/porteiro_coleta.py --arquivo status_coleta_dota.json --evento "${{ github.event_name }}" >> "$GITHUB_OUTPUT"
+
   sync:
+    needs: porteiro
+    if: needs.porteiro.outputs.seguir == 'sim'
     runs-on: ubuntu-latest
     # 150 (24/11/2026): com 4 dias de atraso a coleta passou de 100 e a rodada foi cortada no meio;
     # repo publico nao paga minuto. A coleta tem teto proprio (70) para sobrar tempo ao registro final.
@@ -104,6 +121,11 @@ jobs:
 
       - name: Regenerar CSVs no schema OracleElixir-like
         run: python dota_adapter.py
+
+      # O SEGUNDO NOME de cada time unido (21/12/2026): "Monaspa" na agenda = "V" na base.
+      - name: Outros nomes dos times (agenda x base)
+        continue-on-error: true
+        run: python tools/nomes_unidos_dota.py
 
       # KILLS POR JOGADOR (17/12/2026, pedido dele): as 10 linhas de jogador de cada partida da base, conferidas com
       # a linha do time. O que o sync ja baixou nao gasta chamada; o resto em lote e, por fim, uma a uma com teto.
@@ -271,7 +293,7 @@ jobs:
             echo "::warning::Trava de qualidade REPROVOU: os dados saem, o modelo publicado continua o anterior."
             git checkout HEAD -- ml_artifact.json
           fi
-          git add data.csv CSV_DIARIO CSV_JOGADORES CSV_HISTORICO CSV_DOTA ligas_promovidas_dota.json picks_dota.jsonl camada_draft_dota.json nomes_jogadores_dota.json posicoes_jogadores_dota.json uniao_ids_dota.json forma_recente_dota.json ml_artifact.json team_api_cache.json league_tiers.csv timeline_snapshots.csv elencos_times_dota.json escalacoes_dota.json nota_jogadores_dota.json evidence
+          git add data.csv CSV_DIARIO CSV_JOGADORES CSV_HISTORICO CSV_DOTA ligas_promovidas_dota.json nomes_unidos_dota.json picks_dota.jsonl camada_draft_dota.json nomes_jogadores_dota.json posicoes_jogadores_dota.json uniao_ids_dota.json forma_recente_dota.json ml_artifact.json team_api_cache.json league_tiers.csv timeline_snapshots.csv elencos_times_dota.json escalacoes_dota.json nota_jogadores_dota.json evidence
           git add -f evidence/contrato_dados_dota.json
           git add -f evidence/canario_candidato.json 2>/dev/null || true   # evidence/* e ignorado
           git add -f evidence/indice_valve_dota.json 2>/dev/null || true

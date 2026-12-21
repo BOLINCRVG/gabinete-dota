@@ -124,7 +124,19 @@ def conferir(series: list, base: pd.DataFrame, resolver, bruto=None, ligas=None,
                 continue
         if not a or not b:
             nao = [x for x, r in ((s["time_a"], a), (s["time_b"], b)) if not r]
-            faltam.append({**item, "motivo": _fora_do_modelo(s, item) or "time não reconhecido na base: " + ", ".join(nao)})
+            # 21/12/2026: time que nunca apareceu na coleta nao "espera" nada depois do prazo (ESL Challenger CN S4:
+            # a OpenDota nao registrou nenhuma partida do torneio); e 1x1 (Aurora Solo Mid Cup) nao e jogo de time
+            quais = " (time que nunca apareceu na coleta: " + ", ".join(nao) + ")"
+            if re.search(r"\b1\s*(?:x|v|vs)\s*1\b|solo mid", str(item["liga"]), re.I):
+                motivo = "torneio 1x1 (um jogador contra outro), não é jogo de time — FORA DO MODELO"
+            elif not item["placar"] and s.get("leitor") == 2:
+                motivo = "a Liquipedia não tem placar desta série (provável W.O. ou adiada) — sem jogo para coletar"
+            elif agora is not None and (pd.Timestamp(agora) - ini) > pd.Timedelta(days=DIAS_SEM_FONTE):
+                motivo = (f"não está na base: há mais de {DIAS_SEM_FONTE} dias a OpenDota não tem estas partidas — "
+                          "sem fonte gratuita" + quais)
+            else:
+                motivo = "não está na base (a coleta da OpenDota ainda não trouxe)" + quais
+            faltam.append({**item, "motivo": _fora_do_modelo(s, item) or motivo})
             continue
         # 07/12/2026: a serie estar na base nao basta -- Spirit 1x2 Xtreme (BLAST SLAM IX) tinha so 2 mapas e o
         # modelo via 1x1. Conta os mapas contra o placar da Liquipedia.

@@ -144,7 +144,7 @@ from app_core.lines_state import load_lines_for_matchup as _load_lines_for_match
 from app_core.navigation import TAB_ALL as _TAB_ALL, pick_tabs as _pick_tabs
 from app_core.navigation_state_core import (
     DEFAULT_UI_PAGE_MODE as NAV_DEFAULT_UI_PAGE_MODE,
-    TOP_NAV_OPTIONS as NAV_TOP_NAV_OPTIONS,
+    opcoes_de_pagina as nav_opcoes_de_pagina,
     get_ui_page_mode as core_get_ui_page_mode,
     resolve_nav_page as core_resolve_nav_page,
     set_flash_saved_profile_msg as core_set_flash_saved_profile_msg,
@@ -2016,7 +2016,7 @@ if bool(st.session_state.pop("_pending_save_settings_after_apply", False)):
 _boot_select_csvs(APP_ROOT)
 
 # Navegacao (centraliza calibracao/retreino em um lugar so)
-_nav_options = [o for o in NAV_TOP_NAV_OPTIONS if o not in ("Radar", "Meta")]
+_nav_options = list(nav_opcoes_de_pagina(_is_viewer_mode_cfg()))
 _nav_main_cur = core_resolve_nav_page(st.session_state)
 if str(st.session_state.get("nav_main", "") or "") not in _nav_options:
     st.session_state["nav_main"] = _nav_main_cur if _nav_main_cur in _nav_options else _nav_options[0]
@@ -2468,29 +2468,6 @@ if nav_page == "Live-Bet":
     st.stop()
 
 
-if nav_page == "Radar":
-    team_games = _load_team_games(csv_sig)
-    core_render_radar_tab(
-        st=st,
-        ctx={
-            "team_games": team_games,
-            "Filters": Filters,
-            "apply_filters_fn": apply_filters,
-            "csv_sig": csv_sig,
-            "load_player_rows_fn": _load_player_rows,
-            "format_num_fn": _format_num,
-            "min_to_mmss_fn": _min_to_mmss,
-            "artifact_path": str(artifact_path),
-        },
-    )
-    st.stop()
-
-
-if nav_page == "Meta":
-    core_render_meta_tab(st=st, ctx={"csv_sig": csv_sig})
-    st.stop()
-
-
 # Se pediu reset manual do confronto, aplica ANTES dos widgets (evita erro de session_state)
 if core_consume_pending_reset_matchup(st.session_state):
     _reset_flow(keep_config=True)
@@ -2508,371 +2485,6 @@ core_bind_schedule_store_path(st.session_state, _schedule_store_path)
 core_get_schedule_games(st.session_state)
 core_ensure_schedule_alias_state(st.session_state)
 core_set_schedule_unknown_aliases(st.session_state, core_has_schedule_unknown_aliases(st.session_state))
-
-import time as _dota_time
-if _dota_time.time() - float(st.session_state.get("dota_diaria_auto_ts", 0.0) or 0.0) > 900.0:
-    st.session_state["dota_diaria_auto_ts"] = _dota_time.time()
-    try:
-        from pandascore_client import upcoming_matches as _dota_up
-        from zoneinfo import ZoneInfo as _dota_zi
-        _fx = [f for f in _dota_up(hours_ahead=48) if f.get("tier") in ("s", "a", "b")]
-        _fx.sort(key=lambda f: str(f.get("scheduled_at") or ""))
-        _als = core_load_schedule_aliases(st.session_state, APP_ROOT / "user_team_aliases.json")
-        from app_core.schedule_state_core import save_schedule_games as _dota_save_ag
-        _games_now = list(core_get_schedule_games(st.session_state))
-        _auto, _pend = [], []
-        _updated = 0
-        _mutated = False
-        for _f in _fx:
-            _w = pd.Timestamp(_f["scheduled_at"])
-            _w = (_w.tz_localize("UTC") if _w.tzinfo is None else _w)
-            # jogos que ja comecaram FICAM (usuario consulta info com jogo rolando)
-            _wl = _w.tz_convert(_dota_zi("America/Sao_Paulo"))
-            _a, _ok_a = core_resolve_schedule_team(str(_f["team_a"]), teams, _als)
-            _b, _ok_b = core_resolve_schedule_team(str(_f["team_b"]), teams, _als)
-            _psid = str(_f.get("match_id") or "")
-            _g = {"date": _wl.strftime("%d/%m"), "time": _wl.strftime("%H:%M"),
-                  "league": str(_f.get("league") or ""), "teamA": _a, "teamB": _b,
-                  "bo": int(_f.get("bo") or 3) or 3, "lines": "", "ps_id": _psid}
-            if not (_ok_a and _ok_b):
-                _pend.append({"date": _g["date"], "time": _g["time"], "league": _g["league"],
-                              "teamA_raw": str(_f["team_a"]), "teamB_raw": str(_f["team_b"])})
-                continue
-            # Jogo ADIADO (pedido 13/07): rastreia pelo id do PandaScore —
-            # horario mudou -> ATUALIZA a entrada (a hora antiga sai), em vez
-            # de duplicar. Rebatida legitima do mesmo par no dia = id novo.
-            _hit = None
-            if _psid:
-                _hit = next((x for x in _games_now
-                             if str(x.get("ps_id") or "") == _psid), None)
-            if _hit is None:
-                _hit = next((x for x in _games_now
-                             if not str(x.get("ps_id") or "")
-                             and str(x.get("date")) == _g["date"]
-                             and str(x.get("teamA")) == _g["teamA"]
-                             and str(x.get("teamB")) == _g["teamB"]), None)
-            if _hit is not None:
-                if (str(_hit.get("time")) != _g["time"] or str(_hit.get("bo")) != str(_g["bo"])
-                        or str(_hit.get("ps_id") or "") != _psid):
-                    if str(_hit.get("time")) != _g["time"]:
-                        _updated += 1
-                    _hit["time"], _hit["bo"], _hit["ps_id"] = _g["time"], _g["bo"], _psid
-                    _mutated = True
-                # limpa duplicatas sem id do mesmo confronto/dia (horas antigas)
-                _dups = [x for x in _games_now if x is not _hit
-                         and not str(x.get("ps_id") or "")
-                         and str(x.get("date")) == _g["date"]
-                         and str(x.get("teamA")) == _g["teamA"]
-                         and str(x.get("teamB")) == _g["teamB"]]
-                if _dups:
-                    _games_now = [x for x in _games_now if x not in _dups]
-                    _mutated = True
-            else:
-                _auto.append(_g)
-        if _mutated:
-            _dota_save_ag(st.session_state, _games_now)
-        if _auto:
-            core_append_schedule_games(st.session_state, _auto)
-        if _pend:
-            _pp = core_get_pending_schedule_import(st.session_state)
-            _seen = {(str(p.get("date", "")), str(p.get("time", "")), str(p.get("teamA_raw", "")), str(p.get("teamB_raw", ""))) for p in _pp}
-            _pp.extend([p for p in _pend if (str(p["date"]), str(p["time"]), str(p["teamA_raw"]), str(p["teamB_raw"])) not in _seen])
-            core_save_pending_schedule_import(st.session_state, _pp)
-        _parts = []
-        if _auto:
-            _parts.append(f"{len(_auto)} jogo(s) carregados na agenda")
-        if _updated:
-            _parts.append(f"{_updated} horário(s) atualizado(s)")
-        if _pend:
-            _parts.append(f"{len(_pend)} aguardando mapeamento de nomes (abra 'Jogos (agenda)')")
-        st.session_state["dota_diaria_auto_msg"] = ("Diária automática: " + "; ".join(_parts) + ".") if _parts else ""
-    except Exception as _dota_exc:
-        st.session_state["dota_diaria_auto_msg"] = f"Diária automática indisponível: {_dota_exc}"
-_dota_msg = str(st.session_state.get("dota_diaria_auto_msg", "") or "")
-# 16/11/2026: a "Diaria" depende da PandaScore (chave nunca configurada no Dota): o aviso de
-# "indisponivel" so poluia a tela. Mostra so quando ela de fato trouxe jogo.
-if _dota_msg and "indisponível" not in _dota_msg:
-    st.info(_dota_msg)
-
-# --- painel DIÁRIA ANTIGO (escondido em 16/11/2026) ---------------------------------------
-# Ele: "nao sei se faz sentido ter isso aqui ainda, ja que tem a mesma coisa embaixo". A lista
-# "Jogos encontrados" (gaveta: Pinnacle + Polymarket, app_core/gaveta_jogos_core.py) faz o mesmo
-# e tem os jogos; este seletor (Dia / Jogos do dia / Carregar) dependia da PandaScore e ficava
-# vazio. Fica no codigo atras da chave abaixo; o "colar / adicionar" continua como reserva para
-# jogo que nao apareca na lista.
-_MOSTRAR_DIARIA_ANTIGA = False
-if _MOSTRAR_DIARIA_ANTIGA:
-    # Botão SEMPRE visível (pedido 13/07: "imprescindível conseguir ver os
-    # jogos") — força a busca na hora, ignorando o intervalo do auto-fetch.
-    _cbt, _cinfo = st.columns([1.4, 5])
-    with _cbt:
-        if st.button("🔄 Procurar jogos", key="dota_diaria_force"):
-            st.session_state["dota_diaria_auto_ts"] = 0.0
-            st.rerun()
-    with _cinfo:
-        _ts_last = float(st.session_state.get("dota_diaria_auto_ts", 0.0) or 0.0)
-        if _ts_last > 0:
-            _min_atras = max(0, int((_dota_time.time() - _ts_last) / 60))
-            st.caption(f"Agenda buscada há {_min_atras} min (auto a cada 15 min e ao abrir o app).")
-        else:
-            st.caption("Agenda ainda não buscada nesta sessão.")
-
-    _dota_games_all = core_get_schedule_games(st.session_state)
-    if not _dota_games_all:
-        st.info("Sem jogos T1/T2 na agenda — clique em 🔄 Procurar jogos ou aguarde a "
-                "próxima janela (busca cobre 48h à frente).")
-    if _dota_games_all:
-        from app_core.schedule_state_core import set_schedule_pending_load as _dota_set_pending
-        from app_core.schedule_state_core import save_schedule_games as _dota_save_games
-        from zoneinfo import ZoneInfo as _dota_zi2
-        _tz_now = pd.Timestamp.now(tz=_dota_zi2("America/Sao_Paulo"))
-        _hoje_d = _tz_now.normalize()
-
-        def _dota_parse_ddmm(s):
-            try:
-                _dd, _mm = str(s).strip().split("/")[:2]
-                cand = pd.Timestamp(year=_tz_now.year, month=int(_mm), day=int(_dd), tz=str(_tz_now.tz))
-                # virada de ano: dd/mm sem ano — muito no futuro = era do ano passado
-                if (cand - _hoje_d).days > 200:
-                    cand = cand.replace(year=_tz_now.year - 1)
-                elif (_hoje_d - cand).days > 200:
-                    cand = cand.replace(year=_tz_now.year + 1)
-                return cand
-            except Exception:
-                return None
-
-        # Pedido 13/07: dia que PASSOU sai da agenda; seletor mostra só hoje +48h
-        # (jogos de hoje seguem visíveis mesmo já iniciados — decisão anterior).
-        _keep = []
-        for _g in _dota_games_all:
-            _dt_g = _dota_parse_ddmm(_g.get("date"))
-            if _dt_g is not None and _dt_g < _hoje_d:
-                continue
-            _keep.append(_g)
-        if len(_keep) != len(_dota_games_all):
-            _dota_save_games(st.session_state, _keep)
-            _dota_games_all = _keep
-
-        _dota_dates = []
-        for _g in _dota_games_all:
-            _d = str(_g.get("date", "") or "")
-            _dt_g = _dota_parse_ddmm(_d)
-            if _dt_g is None or _dt_g > _hoje_d + pd.Timedelta(days=2):
-                continue
-            if _d and _d not in _dota_dates:
-                _dota_dates.append(_d)
-        _dota_dates.sort(key=lambda s: _dota_parse_ddmm(s) or _hoje_d)
-        _hoje = _tz_now.strftime("%d/%m")
-    if _dota_games_all and _dota_dates:
-        _c1, _c2, _c3 = st.columns([1, 3, 1])
-        with _c1:
-            if str(st.session_state.get("dota_diaria_day", "") or "") not in _dota_dates:
-                st.session_state["dota_diaria_day"] = _dota_dates[_dota_dates.index(_hoje) if _hoje in _dota_dates else 0]
-            _day = st.selectbox("📅 Dia", _dota_dates, key="dota_diaria_day")
-        _day_games = [g for g in _dota_games_all if str(g.get("date", "")) == _day]
-        _labels = [f"{g.get('time','')}  {g.get('teamA','')} x {g.get('teamB','')} (BO{g.get('bo','?')})"
-                   for g in _day_games]
-        with _c2:
-            _pick = st.selectbox("Jogos do dia", ["", *_labels], key="dota_diaria_pick")
-        with _c3:
-            st.markdown("<div style='height:1.75em'></div>", unsafe_allow_html=True)
-            _load_clicked = st.button("Carregar", key="dota_diaria_load", width='stretch')
-        if _load_clicked and _pick:
-            _g = _day_games[_labels.index(_pick)]
-            _payload = {"_reset_flow": True}
-            if _g.get("teamA") in teams:
-                _payload["teamA"] = _g.get("teamA")
-            if _g.get("teamB") in teams:
-                _payload["teamB"] = _g.get("teamB")
-            if str(_g.get("bo")) in ("1", "2", "3", "5"):
-                _payload["bo"] = int(_g.get("bo"))
-            _dota_set_pending(st.session_state, _payload)
-            st.rerun()
-
-with st.expander("Adicionar jogo à mão (se algum jogo não apareceu na lista)", expanded=False):
-    st.caption("Cole aqui um bloco de jogos (data, hora, time A, time B). O app tenta inferir a liga pelos cabeçalhos e te pede para mapear times desconhecidos.")
-
-    if st.button("🗓️ Buscar jogos do dia (Diária/PandaScore)", key="dota_diaria_fetch"):
-        try:
-            from pandascore_client import upcoming_matches as _dota_up
-            from zoneinfo import ZoneInfo as _dota_zi
-            import pandas as _dota_pd
-            _fx = [f for f in _dota_up(hours_ahead=48) if f.get("tier") in ("s", "a", "b")]
-            _fx.sort(key=lambda f: str(f.get("scheduled_at") or ""))
-            _ls, _prev = [], ""
-            for _f in _fx:
-                _w = _dota_pd.Timestamp(_f["scheduled_at"])
-                _w = (_w.tz_localize("UTC") if _w.tzinfo is None else _w).tz_convert(_dota_zi("America/Sao_Paulo"))
-                _d = _w.strftime("%d/%m")
-                if _d != _prev:
-                    _ls.append(_d); _prev = _d
-                _ls.extend([_w.strftime("%H:%M"), str(_f["team_a"]), "-", str(_f["team_b"])])
-            if _ls:
-                st.session_state["plays_schedule_text"] = "\n".join(_ls)
-                st.success(f"{len(_fx)} jogo(s) das próximas 36h (tier S/A/B). Agora clique em 'Processar texto'.")
-            else:
-                st.info("Sem jogos T1/T2 nas próximas 36h.")
-        except Exception as _dota_exc:
-            st.error(f"Diária indisponível: {_dota_exc}")
-
-    _alias_path = APP_ROOT / "user_team_aliases.json"
-
-    # ---- UI de importação ----
-    st.session_state.setdefault("plays_schedule_default_bo", 3)
-    default_bo = st.selectbox("BO padrão (para os jogos importados)", [1, 2, 3, 5], key="plays_schedule_default_bo")
-
-    txt = st.text_area(
-        "Cole os jogos aqui (formato livre)",
-        height=220,
-        key="plays_schedule_text",
-        placeholder="Ex.:\\nLeague IconLCKFlag Icon\\n22/01\\n05:00\\nBRION\\nHanwha Life Esports\\n-\\n-\\n..."
-    )
-    core_persist_schedule_runtime_state(st.session_state)
-
-    cA, cB, cC = st.columns([1,1,2])
-    with cA:
-        parse_clicked = st.button("Processar texto", width='stretch', key="plays_schedule_parse_btn")
-    with cB:
-        clear_clicked = st.button("Limpar texto", width='stretch', key="plays_schedule_clear_btn")
-    with cC:
-        if st.button("Limpar agenda (lista atual)", width='stretch', key="plays_schedule_clear_list"):
-            core_clear_schedule_games(st.session_state)
-            st.success("Agenda limpa.")
-
-    if clear_clicked:
-        core_clear_schedule_text(st.session_state)
-        st.rerun()
-
-
-    with st.expander("Adicionar 1 jogo manual", expanded=False):
-        st.session_state.setdefault("plays_manual_date", "")
-        st.session_state.setdefault("plays_manual_time", "")
-        st.session_state.setdefault("plays_manual_league", "")
-        st.session_state.setdefault("plays_manual_teamA", "")
-        st.session_state.setdefault("plays_manual_teamB", "")
-        st.session_state.setdefault("plays_manual_bo", 3)
-        cM1, cM2, cM3 = st.columns([1,1,1])
-        with cM1:
-            m_date = st.text_input("Data (DD/MM)", key="plays_manual_date", placeholder="22/01")
-        with cM2:
-            m_time = st.text_input("Hora (HH:MM)", key="plays_manual_time", placeholder="05:00")
-        with cM3:
-            m_league = st.text_input("Liga (opcional)", key="plays_manual_league", placeholder="LCK")
-
-        cM4, cM5, cM6 = st.columns([2,2,1])
-        with cM4:
-            m_teamA = st.text_input("Time A (como você tem)", key="plays_manual_teamA", placeholder="BRION")
-        with cM5:
-            m_teamB = st.text_input("Time B (como você tem)", key="plays_manual_teamB", placeholder="Hanwha Life Esports")
-        with cM6:
-            m_bo = st.selectbox("BO", [1, 2, 3, 5], key="plays_manual_bo")
-
-        if st.button("Adicionar (vai pedir mapeamento se precisar)", width='stretch', key="plays_manual_add"):
-            # valida mínimo
-            if not (m_date.strip() and m_time.strip() and m_teamA.strip() and m_teamB.strip()):
-                st.warning("Preencha pelo menos Data, Hora, Time A e Time B.")
-            else:
-                pending_now = core_get_pending_schedule_import(st.session_state)
-                pending_now.append({
-                    "date": m_date.strip(),
-                    "time": m_time.strip(),
-                    "league": m_league.strip(),
-                    "teamA_raw": m_teamA.strip(),
-                    "teamB_raw": m_teamB.strip(),
-                })
-                core_save_pending_schedule_import(st.session_state, pending_now)
-                st.success("Adicionado à prévia. Agora mapeie (se necessário) e clique em **Adicionar à agenda**.")
-                st.rerun()
-
-    if parse_clicked:
-        parsed = core_parse_schedule_text(txt)
-        if not parsed:
-            st.warning("Não consegui encontrar jogos nesse texto. Dica: precisa ter linhas com hora (HH:MM) e logo depois 2 linhas de times.")
-        else:
-            core_save_pending_schedule_import(st.session_state, parsed)
-            st.success(f"Encontrados: {len(parsed)} jogo(s). Agora confira o mapeamento e clique em **Adicionar à agenda**.")
-            st.rerun()
-
-    pending = core_get_pending_schedule_import(st.session_state)
-    core_set_schedule_unknown_aliases(st.session_state, False)
-    if isinstance(pending, list) and pending:
-        st.markdown("#### Prévia (antes de adicionar)")
-        st.dataframe(pd.DataFrame(pending), width='stretch', hide_index=True)
-
-        aliases = core_load_schedule_aliases(st.session_state, _alias_path)
-
-        # detecta times não resolvidos
-        unknowns: List[str] = []
-        for g in pending:
-            a_raw = str(g.get("teamA_raw", "") or "").strip()
-            b_raw = str(g.get("teamB_raw", "") or "").strip()
-            a_res, ok_a = core_resolve_schedule_team(a_raw, teams, aliases)
-            b_res, ok_b = core_resolve_schedule_team(b_raw, teams, aliases)
-            if not ok_a and a_raw:
-                unknowns.append(a_raw)
-            if not ok_b and b_raw:
-                unknowns.append(b_raw)
-        unknowns = sorted(list({u for u in unknowns}))
-        core_set_schedule_unknown_aliases(st.session_state, bool(unknowns))
-
-        mapping: Dict[str, str] = {}
-        if unknowns:
-            st.markdown("#### Mapear times desconhecidos")
-            st.caption("Se o nome do site não bater com o nome do CSV, escolha o time correto aqui. Isso fica salvo (apelido -> time do CSV).")
-            for raw in unknowns:
-                sug = core_suggest_schedule_teams(raw, teams)
-                pick = st.selectbox(
-                    f"Esse time '{raw}' seria qual",
-                    options=["", *sug],
-                    key=f"map_{core_normalize_schedule_team_key(raw)}",
-                )
-                if pick:
-                    mapping[raw] = pick
-
-        c1, c2 = st.columns([1,1])
-        with c1:
-            add_clicked = st.button("Adicionar à agenda", type="primary", width='stretch', key="plays_schedule_add_btn")
-        with c2:
-            cancel_clicked = st.button("Cancelar importação", width='stretch', key="plays_schedule_cancel_btn")
-
-        if cancel_clicked:
-            core_clear_pending_schedule_import(st.session_state)
-            st.info("Importação cancelada.")
-            st.rerun()
-
-        if add_clicked:
-            # aplica mapping + aliases existentes
-            aliases = core_load_schedule_aliases(st.session_state, _alias_path)
-            for raw, canon in mapping.items():
-                if canon:
-                    aliases[core_normalize_schedule_team_key(raw)] = canon
-            core_save_schedule_aliases(st.session_state, _alias_path, aliases)
-
-            out_games: List[Dict[str, Any]] = []
-            for g in pending:
-                a_raw = str(g.get("teamA_raw", "") or "").strip()
-                b_raw = str(g.get("teamB_raw", "") or "").strip()
-                a_res, ok_a = core_resolve_schedule_team(a_raw, teams, aliases)
-                b_res, ok_b = core_resolve_schedule_team(b_raw, teams, aliases)
-
-                # se ainda ficou desconhecido, mantém raw (não bloqueia), mas não vai carregar automático pro confronto
-                out_games.append({
-                    "date": str(g.get("date", "") or "").strip(),
-                    "time": str(g.get("time", "") or "").strip(),
-                    "league": str(g.get("league", "") or "").strip(),
-                    "teamA": a_res,
-                    "teamB": b_res,
-                    "bo": int(default_bo),
-                    "lines": "",
-                })
-
-            core_append_schedule_games(st.session_state, out_games)
-            core_clear_pending_schedule_import(st.session_state)
-            st.success(f"Adicionados: {len(out_games)} jogo(s) na agenda.")
-            st.rerun()
-
-    st.caption(f"Agenda atual: {len(core_get_schedule_games(st.session_state))} jogo(s).")
-
 
 teamA, teamB, bo = core_render_matchup_selection(
     st.session_state,
@@ -3593,15 +3205,16 @@ if (
 # -----------------------------
 # Main result tabs (formato dos prints)
 # -----------------------------
-with st.sidebar:
-    st.markdown("### Navega\u00e7\u00e3o")
+# Barra lateral "Modo de paginas": so no PC (21/12/2026). No site os cinco modos abriam quase as mesmas
+# abas, e a barra existia so para isso.
+if not _is_viewer_mode_cfg():
     _page_modes = ["Fluxo R\u00e1pido", "Mercados", "An\u00e1lise", "Completo", "Dev"]
     _page_mode_cur = _fix_mojibake_text(core_get_ui_page_mode(st.session_state, NAV_DEFAULT_UI_PAGE_MODE) or NAV_DEFAULT_UI_PAGE_MODE)
     if _page_mode_cur not in _page_modes:
         _page_mode_cur = NAV_DEFAULT_UI_PAGE_MODE
     if str(st.session_state.get("ui_page_mode", "") or "") not in _page_modes:
         st.session_state["ui_page_mode"] = _page_mode_cur
-    _page_mode_selected = st.radio(
+    _page_mode_selected = st.sidebar.radio(
         "Modo de p\u00e1ginas",
         options=_page_modes,
         key="ui_page_mode",
@@ -3618,18 +3231,15 @@ if flow_stage == "results":
         core_set_analysis_signature(st.session_state, _sig_now)
         _sig_last = int(_sig_now)
     _needs_reanalyze = int(_sig_last if _sig_last is not None else _sig_now) != int(_sig_now)
-    ga1, ga2 = st.columns([4, 1])
-    with ga1:
-        if _needs_reanalyze:
+    if _needs_reanalyze:   # 21/12/2026: com a analise em dia, o aviso e o botao nao diziam nem faziam nada
+        ga1, ga2 = st.columns([4, 1])
+        with ga1:
             st.warning("Par\u00e2metros/linhas mudaram. Clique em **Analisar confronto** para atualizar as odds.")
-        else:
-            st.caption("An\u00e1lise em dia para os par\u00e2metros atuais.")
-    with ga2:
-        if st.button("Analisar confronto", type="primary", width='stretch', key="analyze_gate_btn"):
-            core_set_analysis_signature(st.session_state, _sig_now)
-            core_set_consistency_analysis_signature(st.session_state, _consistency_analysis_signature())
-            _request_streamlit_rerun()
-    if _needs_reanalyze:
+        with ga2:
+            if st.button("Analisar confronto", type="primary", width='stretch', key="analyze_gate_btn"):
+                core_set_analysis_signature(st.session_state, _sig_now)
+                core_set_consistency_analysis_signature(st.session_state, _consistency_analysis_signature())
+                _request_streamlit_rerun()
         st.stop()
 
 _page_mode_now = _fix_mojibake_text(core_get_ui_page_mode(st.session_state, NAV_DEFAULT_UI_PAGE_MODE) or NAV_DEFAULT_UI_PAGE_MODE)
@@ -3653,6 +3263,9 @@ if _page_mode_now in ("Fluxo R\u00e1pido", "Mercados"):
 
 # Dedupe final por rótulo canônico (evita variantes quebradas/duplicadas no topo).
 _active_tabs = _canonicalize_tab_labels(_active_tabs, _TAB_ALL)
+# 21/12/2026: Players e Campeões abriam vazias no Dota (dependem do CSV de jogador do LoL). As kills por
+# jogador do Dota estão na Visão Geral.
+_active_tabs = [t for t in _active_tabs if _tab_norm(t) not in {_tab_norm("Players"), _tab_norm("Campeões")}]
 
 # NADA SOME CALADO (16/11/2026, regra dele: "os jogos tem que ser explicado o porque nao estarem
 # ali"). Para os dois times do confronto: as partidas recentes que estao na base bruta e NAO entram
