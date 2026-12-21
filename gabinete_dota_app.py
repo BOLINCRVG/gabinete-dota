@@ -3296,7 +3296,13 @@ try:
 except Exception as _e_fora:  # noqa: BLE001  (o aviso nunca derruba o app)
     st.caption(f"Conferência de jogos fora da análise indisponível ({type(_e_fora).__name__}).")
 
-tab_refs = {n: t for n, t in zip(_active_tabs, st.tabs(_active_tabs))}
+# 22/12/2026: ABAS SOB DEMANDA (Streamlit 1.55+): so a aba aberta e calculada (a Visao Geral, que grava a
+# chance do confronto que as outras leem, e desenhada direto logo abaixo e roda sempre). Streamlit antigo: todas.
+try:
+    _abas_main = st.tabs(_active_tabs, key="abas_principais", on_change="rerun")
+except TypeError:
+    _abas_main = st.tabs(_active_tabs)
+tab_refs = {n: t for n, t in zip(_active_tabs, _abas_main)}
 
 if _TAB_PARAMS in tab_refs:
  with tab_refs[_TAB_PARAMS]:
