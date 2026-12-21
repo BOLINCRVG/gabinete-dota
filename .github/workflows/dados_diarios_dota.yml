@@ -121,6 +121,9 @@ jobs:
         run: python tools/vigia_trocas_id_dota.py
 
       - name: Regenerar CSVs no schema OracleElixir-like
+        env:
+          DOTA_RENOVAR_NOMES: "1"   # renova os nomes vencidos (time que trocou de nome no mesmo ID)
+          OPENDOTA_API_KEY: ${{ secrets.OPENDOTA_API_KEY }}
         run: python dota_adapter.py
 
       # O SEGUNDO NOME de cada time unido (21/12/2026): "Monaspa" na agenda = "V" na base.

@@ -29,6 +29,7 @@ try:
     sys.stderr.reconfigure(encoding="utf-8")
 except (AttributeError, OSError, ValueError):
     pass
+import os
 import time
 from pathlib import Path
 
@@ -247,6 +248,7 @@ def canonical_team_names(m: pd.DataFrame,
 #    so os ativos cabe folgado na cota (a lista inteira nao caberia).
 TEAM_API_CACHE = Path(__file__).with_name("team_api_cache.json")
 TEAM_API_MAX_AGE_DAYS = 7.0
+TEAM_API_RENOVAR_POR_RODADA = 120   # 2 chamadas por time; ~245 ativos = tudo renovado em 2 a 3 rodadas
 API_JANELA_ATIVOS_DIAS = 90
 
 
@@ -264,28 +266,33 @@ def _api_team_fetch(tid: int) -> dict | None:
 def team_api_info(ids: set[int], *, permitir_rede: bool = True) -> dict[int, dict]:
     """{team_id: {"name":..., "roster":[account_id]}} para os ids pedidos.
 
-    Cache em disco com validade de 7 dias. Se a rede falhar, devolve o que tem —
+    Cache em disco com validade de 7 dias POR TIME (campo "em"). Ate 21/12/2026 a idade era a data do
+    arquivo: no robo todo arquivo acabou de ser baixado, entao nada vencia, e o ID 9409299 seguia "New
+    Zealand" depois de virar o Iran (e a Argentina, "Chile"). So o robo renova (DOTA_RENOVAR_NOMES=1), aos
+    poucos; vencido que nao renovou continua valendo. Se a rede falhar, devolve o que tem —
     identidade com dado velho e melhor que identidade nenhuma, e o chamador tem
     a inferencia por partidas como rede de seguranca.
     """
     cache: dict[str, dict] = {}
     if TEAM_API_CACHE.exists():
         try:
-            velho = float(time.time() - TEAM_API_CACHE.stat().st_mtime) / 86400.0
             cache = json.loads(TEAM_API_CACHE.read_text(encoding="utf-8"))
-            if velho > TEAM_API_MAX_AGE_DAYS:
-                cache = {}          # foto vencida: refaz
         except (OSError, ValueError):
             cache = {}
     faltando = [i for i in sorted(ids) if str(i) not in cache]
+    if os.environ.get("DOTA_RENOVAR_NOMES") == "1":
+        limite = time.time() - TEAM_API_MAX_AGE_DAYS * 86400.0
+        idade = {i: float(cache[str(i)].get("em") or 0.0) for i in ids if str(i) in cache}
+        vencidos = sorted((i for i, t in idade.items() if t < limite), key=lambda i: (idade[i], -i))
+        faltando += vencidos[:TEAM_API_RENOVAR_POR_RODADA]
     if faltando and permitir_rede:
         for i in faltando:
             try:
                 d = _api_team_fetch(int(i))
             except Exception:
                 d = None
-            if d is not None:
-                cache[str(i)] = d
+            if d is not None and (d.get("name") or str(i) not in cache):
+                cache[str(i)] = {**d, "em": round(time.time())}
         try:
             TEAM_API_CACHE.write_text(json.dumps(cache, ensure_ascii=False), encoding="utf-8")
         except OSError:
