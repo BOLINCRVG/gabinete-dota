@@ -16,17 +16,15 @@ on:
   # 21/12/2026: o GitHub atrasa 3 a 5 h e as vezes pula o horario (a rodada da manha nao saiu). O fim de outro
   # robo tambem chama este, e o porteiro abaixo so deixa seguir se a ultima coleta boa tem 10 h ou mais.
   workflow_run:
-    workflows: ["Placar das apostas", "Polymarket (preco de mercado)"]
+    workflows: ["Placar das apostas", "Polymarket (preco de mercado)", "Odds (preco da Pinnacle)", "Casas Dota 2 (OddsPapi)"]
     types: [completed]
+  push:
+    paths: [".github/workflows/dados_diarios_dota.yml"]
   workflow_dispatch: {}
 
 permissions:
   contents: write
   issues: write
-
-concurrency:
-  group: dados-diarios-dota
-  cancel-in-progress: false
 
 jobs:
   porteiro:
@@ -42,6 +40,9 @@ jobs:
   sync:
     needs: porteiro
     if: needs.porteiro.outputs.seguir == 'sim'
+    concurrency:
+      group: dados-diarios-dota
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     # 150 (24/11/2026): com 4 dias de atraso a coleta passou de 100 e a rodada foi cortada no meio;
     # repo publico nao paga minuto. A coleta tem teto proprio (70) para sobrar tempo ao registro final.
