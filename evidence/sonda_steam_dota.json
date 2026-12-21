@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-20T15:50:19+00:00",
+ "quando": "2026-12-21T01:32:21+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9155562261,
-  "data": "2026-12-19T20:24:56.000Z"
+  "match_id": 9157439430,
+  "data": "2026-12-20T15:13:33.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -26,22 +26,22 @@
   ]
  },
  "GetMatchHistory_por_liga": {
-  "20667": {
-   "status": 200,
-   "partidas": 27,
-   "mais_novas_que_a_base": 2,
-   "resultado": 1
-  },
   "20368": {
    "status": 200,
    "partidas": 34,
-   "mais_novas_que_a_base": 2,
+   "mais_novas_que_a_base": 0,
+   "resultado": 1
+  },
+  "20277": {
+   "status": 200,
+   "partidas": 47,
+   "mais_novas_que_a_base": 0,
    "resultado": 1
   },
   "20275": {
    "status": 200,
-   "partidas": 41,
-   "mais_novas_que_a_base": 12,
+   "partidas": 45,
+   "mais_novas_que_a_base": 8,
    "resultado": 1
   }
  },
@@ -68,8 +68,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 27,
-  "com_scoreboard": 24,
+  "jogos": 11,
+  "com_scoreboard": 11,
   "estrutura_jogo": {
    "players": [
     {
@@ -78,18 +78,6 @@
      "team": "int"
     }
    ],
-   "radiant_team": {
-    "team_name": "str",
-    "team_id": "int",
-    "team_logo": "int",
-    "complete": "bool"
-   },
-   "dire_team": {
-    "team_name": "str",
-    "team_id": "int",
-    "team_logo": "int",
-    "complete": "bool"
-   },
    "lobby_id": "int",
    "match_id": "int",
    "spectators": "int",
@@ -138,39 +126,47 @@
     }
    }
   },
-  "lidos_pelo_app": 18,
+  "lidos_pelo_app": 8,
   "exemplo_lido": {
-   "radiant": "Fountain Funnies",
-   "dire": "Bloodstone Meow",
+   "radiant": "",
+   "dire": "",
    "picks": [
     [
-     "10",
-     "69",
-     "14",
-     "86",
-     "87"
+     "43",
+     "98",
+     "32",
+     "119",
+     "30"
     ],
     [
-     "81",
      "120",
-     "97",
-     "72",
-     "68"
+     "19",
+     "92",
+     "131",
+     "100"
     ]
    ],
    "bans": [
     [
-     "88",
-     "92",
-     "41"
+     "126",
+     "102",
+     "67",
+     "50",
+     "97",
+     "93",
+     "4"
     ],
     [
+     "106",
+     "16",
      "38",
-     "49",
-     "13"
+     "77",
+     "74",
+     "7",
+     "54"
     ]
    ],
-   "duracao": 1912.766845703125
+   "duracao": 1038.83349609375
   }
  }
 }

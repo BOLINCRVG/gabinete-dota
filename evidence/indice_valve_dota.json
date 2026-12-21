@@ -1,10 +1,17 @@
 {
- "quando": "2026-12-20T16:09:13+00:00",
+ "quando": "2026-12-21T01:47:12+00:00",
  "janela_dias": 60,
  "fantasmas_fora_do_modelo": {
   "motivo": "sala sem jogo: 10+ min e 0 abates dos dois lados",
-  "total": 164,
+  "total": 165,
   "partidas": [
+   {
+    "match_id": 9157519731,
+    "data": "2026-12-20T15:43",
+    "liga": "EPL Masters 2026",
+    "times": "Team Lynx x Dire",
+    "minutos": 60
+   },
    {
     "match_id": 9155304987,
     "data": "2026-12-19T18:33",
@@ -1161,12 +1168,12 @@
   "so_opendota": 0,
   "so_valve": 0,
   "liga_sem_resposta": [],
-  "ok": 5,
+  "ok": 0,
   "fantasma": 0,
   "sem_dados": 0,
   "adiadas_cota": 0,
-  "conferidas": 6,
-  "trazidas": 5
+  "conferidas": 0,
+  "trazidas": 0
  },
  "partidas": {
   "9116081889": {
