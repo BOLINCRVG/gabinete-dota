@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-12-21T07:50:43+00:00",
+ "coletado_em": "2026-12-21T16:10:39+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=102366",
  "partidas": [
   {
@@ -9,7 +9,7 @@
    "p_b": 0.295,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 6946.00452677,
+   "liquidez": 7172.71757756,
    "volume": 10922.61669,
    "bo": 3,
    "torneio": "EPL Masters Group A",
@@ -27,7 +27,7 @@
      "p1": 0.63,
      "fonte_preco": "meio_do_livro",
      "spread": 0.1,
-     "liquidez": 3363.69461152
+     "liquidez": 3417.86441152
     },
     {
      "tipo": "child_moneyline",
@@ -37,10 +37,10 @@
       "HULIGANI",
       "Team Synapse"
      ],
-     "p1": 0.715,
+     "p1": 0.725,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.03,
-     "liquidez": 3454.55876655
+     "spread": 0.05,
+     "liquidez": 4333.9669662
     },
     {
      "tipo": "totals",
@@ -53,7 +53,7 @@
      "p1": 0.415,
      "fonte_preco": "meio_do_livro",
      "spread": 0.03,
-     "liquidez": 929.1998
+     "liquidez": 938.7401
     },
     {
      "tipo": "map_handicap",
@@ -66,19 +66,19 @@
      "p1": 0.555,
      "fonte_preco": "meio_do_livro",
      "spread": 0.03,
-     "liquidez": 710.858
+     "liquidez": 698.36058228
     }
    ]
   },
   {
    "time_a": "Zero Tenacity",
    "time_b": "Team Synapse",
-   "p_a": 0.555,
-   "p_b": 0.445,
+   "p_a": 0.58,
+   "p_b": 0.42,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 1242.46811015,
-   "volume": 964.744404,
+   "spread": 0.02,
+   "liquidez": 1398.75512248,
+   "volume": 1127.140263,
    "bo": 3,
    "torneio": "EPL Masters Group A",
    "inicio_utc": "2026-12-22 16:00:00+00",
@@ -95,7 +95,7 @@
      "p1": 0.535,
      "fonte_preco": "meio_do_livro",
      "spread": 0.09,
-     "liquidez": 292.7853
+     "liquidez": 301.5474
     },
     {
      "tipo": "child_moneyline",
@@ -108,7 +108,7 @@
      "p1": 0.535,
      "fonte_preco": "meio_do_livro",
      "spread": 0.09,
-     "liquidez": 292.7855
+     "liquidez": 301.5477
     },
     {
      "tipo": "totals",
@@ -118,10 +118,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.495,
+     "p1": 0.485,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.07,
-     "liquidez": 197.0243
+     "spread": 0.03,
+     "liquidez": 264.7006
     },
     {
      "tipo": "map_handicap",
@@ -134,294 +134,19 @@
      "p1": 0.455,
      "fonte_preco": "meio_do_livro",
      "spread": 0.03,
-     "liquidez": 484.2189
-    }
-   ]
-  },
-  {
-   "time_a": "Stariy Bog Club",
-   "time_b": "Recrent Club",
-   "p_a": 0.675,
-   "p_b": 0.325,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 2253.038,
-   "volume": 2945.619712,
-   "bo": 3,
-   "torneio": "Winline Star Series Group A",
-   "inicio_utc": "2026-12-21 13:00:00+00",
-   "evento": "dota2-stariy-recren1-2026-12-21",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "mapa": 1,
-     "linha": null,
-     "lados": [
-      "Stariy Bog Club",
-      "Recrent Club"
-     ],
-     "p1": 0.575,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.07,
-     "liquidez": 2003.7105
-    },
-    {
-     "tipo": "child_moneyline",
-     "mapa": 2,
-     "linha": null,
-     "lados": [
-      "Stariy Bog Club",
-      "Recrent Club"
-     ],
-     "p1": 0.57,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.06,
-     "liquidez": 3079.9302
-    },
-    {
-     "tipo": "totals",
-     "mapa": 0,
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.455,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.13,
-     "liquidez": 329.4849
-    }
-   ]
-  },
-  {
-   "time_a": "GPK Club",
-   "time_b": "Stariy Bog Club",
-   "p_a": 0.575,
-   "p_b": 0.425,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.05,
-   "liquidez": 2697.698,
-   "volume": 198.827693,
-   "bo": 3,
-   "torneio": "Winline Star Series Group A",
-   "inicio_utc": "2026-12-21 16:00:00+00",
-   "evento": "dota2-gpkclu-stariy-2026-12-21",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "mapa": 1,
-     "linha": null,
-     "lados": [
-      "GPK Club",
-      "Stariy Bog Club"
-     ],
-     "p1": 0.575,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.41,
-     "liquidez": 197.4728
-    },
-    {
-     "tipo": "child_moneyline",
-     "mapa": 2,
-     "linha": null,
-     "lados": [
-      "GPK Club",
-      "Stariy Bog Club"
-     ],
-     "p1": 0.545,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.39,
-     "liquidez": 232.7192
-    },
-    {
-     "tipo": "totals",
-     "mapa": 0,
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.51,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.96,
-     "liquidez": 10.3997
-    }
-   ]
-  },
-  {
-   "time_a": "Daxak Club",
-   "time_b": "Rostik999 Club",
-   "p_a": 0.455,
-   "p_b": 0.545,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.05,
-   "liquidez": 3109.2452,
-   "volume": 5.375,
-   "bo": 3,
-   "torneio": "Winline Star Series Group B",
-   "inicio_utc": "2026-12-21 16:00:00+00",
-   "evento": "dota2-daxakc-rostik1-2026-12-21",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "mapa": 1,
-     "linha": null,
-     "lados": [
-      "Daxak Club",
-      "Rostik999 Club"
-     ],
-     "p1": 0.515,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.19,
-     "liquidez": 523.4562
-    },
-    {
-     "tipo": "child_moneyline",
-     "mapa": 2,
-     "linha": null,
-     "lados": [
-      "Daxak Club",
-      "Rostik999 Club"
-     ],
-     "p1": 0.52,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.18,
-     "liquidez": 427.8121
-    },
-    {
-     "tipo": "totals",
-     "mapa": 0,
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.485,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.23,
-     "liquidez": 51.7185
-    }
-   ]
-  },
-  {
-   "time_a": "Cooman Club",
-   "time_b": "Daxak Club",
-   "p_a": 0.555,
-   "p_b": 0.445,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.07,
-   "liquidez": 995.4015,
-   "volume": null,
-   "bo": 3,
-   "torneio": "Winline Star Series Group B",
-   "inicio_utc": "2026-12-21 19:00:00+00",
-   "evento": "dota2-cooman-daxakc-2026-12-21",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "mapa": 1,
-     "linha": null,
-     "lados": [
-      "Cooman Club",
-      "Daxak Club"
-     ],
-     "p1": 0.485,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.21,
-     "liquidez": 324.0371
-    },
-    {
-     "tipo": "child_moneyline",
-     "mapa": 2,
-     "linha": null,
-     "lados": [
-      "Cooman Club",
-      "Daxak Club"
-     ],
-     "p1": 0.485,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.21,
-     "liquidez": 297.8651
-    },
-    {
-     "tipo": "totals",
-     "mapa": 0,
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.48,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.24,
-     "liquidez": 49.9968
-    }
-   ]
-  },
-  {
-   "time_a": "Troll Division",
-   "time_b": "V",
-   "p_a": 0.215,
-   "p_b": 0.785,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.05,
-   "liquidez": 2143.3916,
-   "volume": 83.137119,
-   "bo": 3,
-   "torneio": "Esports Pro Circuit  Seed Stage Group B",
-   "inicio_utc": "2026-12-21 15:00:00+00",
-   "evento": "dota2-trolld-v2-2026-12-21",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "mapa": 1,
-     "linha": null,
-     "lados": [
-      "Troll Division",
-      "V"
-     ],
-     "p1": 0.26,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.22,
-     "liquidez": 569.5638
-    },
-    {
-     "tipo": "child_moneyline",
-     "mapa": 2,
-     "linha": null,
-     "lados": [
-      "Troll Division",
-      "V"
-     ],
-     "p1": 0.26,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.22,
-     "liquidez": 556.571
-    },
-    {
-     "tipo": "totals",
-     "mapa": 0,
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.36,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.24,
-     "liquidez": 82.5476
+     "liquidez": 488.3184
     }
    ]
   },
   {
    "time_a": "Team Synapse",
    "time_b": "Team Lynx",
-   "p_a": 0.355,
-   "p_b": 0.645,
+   "p_a": 0.365,
+   "p_b": 0.635,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.05,
-   "liquidez": 1741.7822,
-   "volume": 6.898551,
+   "spread": 0.01,
+   "liquidez": 7805.168075,
+   "volume": 80.053065,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Seed Stage Group A",
    "inicio_utc": "2026-12-21 18:00:00+00",
@@ -435,10 +160,10 @@
       "Team Synapse",
       "Team Lynx"
      ],
-     "p1": 0.4,
+     "p1": 0.43,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.08,
-     "liquidez": 480.6685
+     "spread": 0.04,
+     "liquidez": 4240.272
     },
     {
      "tipo": "child_moneyline",
@@ -448,10 +173,10 @@
       "Team Synapse",
       "Team Lynx"
      ],
-     "p1": 0.4,
+     "p1": 0.43,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.08,
-     "liquidez": 407.867
+     "spread": 0.04,
+     "liquidez": 4409.3797
     },
     {
      "tipo": "totals",
@@ -461,80 +186,25 @@
       "Over",
       "Under"
      ],
-     "p1": 0.46,
+     "p1": 0.475,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.06,
-     "liquidez": 392.5509
-    }
-   ]
-  },
-  {
-   "time_a": "Stariy bog Team",
-   "time_b": "Lizok_ssk Team",
-   "p_a": 0.725,
-   "p_b": 0.275,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.03,
-   "liquidez": 2227.05494808,
-   "volume": 774.695342,
-   "bo": 3,
-   "torneio": "1win Streamers League #4 Playoffs",
-   "inicio_utc": "2026-12-21 16:00:00+00",
-   "evento": "dota2-sbt-lizoks-2026-12-21",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "mapa": 1,
-     "linha": null,
-     "lados": [
-      "Stariy bog Team",
-      "Lizok_ssk Team"
-     ],
-     "p1": 0.71,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.06,
-     "liquidez": 1345.5981
-    },
-    {
-     "tipo": "child_moneyline",
-     "mapa": 2,
-     "linha": null,
-     "lados": [
-      "Stariy bog Team",
-      "Lizok_ssk Team"
-     ],
-     "p1": 0.635,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.05,
-     "liquidez": 1262.0404
-    },
-    {
-     "tipo": "totals",
-     "mapa": 0,
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.445,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.17,
-     "liquidez": 128.2943
+     "spread": 0.03,
+     "liquidez": 2362.4596553
     }
    ]
   },
   {
    "time_a": "Stray Team",
    "time_b": "gpk Team",
-   "p_a": 0.305,
-   "p_b": 0.695,
+   "p_a": 0.25,
+   "p_b": 0.75,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 2487.8236,
-   "volume": 75.0,
+   "spread": 0.12,
+   "liquidez": 2334.2853,
+   "volume": 4116.488945,
    "bo": 3,
    "torneio": "1win Streamers League #4 Playoffs",
-   "inicio_utc": "2026-12-21 16:00:00+00",
+   "inicio_utc": "2026-12-21 16:30:00+00",
    "evento": "dota2-st1-gpktea-2026-12-21",
    "mercados": [
     {
@@ -545,10 +215,10 @@
       "Stray Team",
       "gpk Team"
      ],
-     "p1": 0.36,
+     "p1": 0.34,
      "fonte_preco": "meio_do_livro",
      "spread": 0.2,
-     "liquidez": 947.698
+     "liquidez": 734.2719
     },
     {
      "tipo": "child_moneyline",
@@ -558,10 +228,10 @@
       "Stray Team",
       "gpk Team"
      ],
-     "p1": 0.36,
+     "p1": 0.31,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.2,
-     "liquidez": 764.8116
+     "spread": 0.12,
+     "liquidez": 693.3726
     },
     {
      "tipo": "totals",
@@ -571,214 +241,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.405,
+     "p1": 0.425,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.15,
-     "liquidez": 170.3901
-    }
-   ]
-  },
-  {
-   "time_a": "Monaspa",
-   "time_b": "Level UP",
-   "p_a": 0.855,
-   "p_b": 0.145,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 7447.13083123,
-   "volume": 1662.179266,
-   "bo": 3,
-   "torneio": "CIS Battle Group Stage",
-   "inicio_utc": "2026-12-21 08:00:00+00",
-   "evento": "dota2-mnsp-lvlup1-2026-12-21",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "mapa": 1,
-     "linha": null,
-     "lados": [
-      "Monaspa",
-      "Level UP"
-     ],
-     "p1": 0.8,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.06,
-     "liquidez": 4999.73984604
-    },
-    {
-     "tipo": "child_moneyline",
-     "mapa": 2,
-     "linha": null,
-     "lados": [
-      "Monaspa",
-      "Level UP"
-     ],
-     "p1": 0.74,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.06,
-     "liquidez": 3749.01844412
-    },
-    {
-     "tipo": "totals",
-     "mapa": 0,
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.37,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.2,
-     "liquidez": 1711.522628
-    },
-    {
-     "tipo": "map_handicap",
-     "mapa": 0,
-     "linha": -1.5,
-     "lados": [
-      "Monaspa",
-      "Level UP"
-     ],
-     "p1": 0.525,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.55,
-     "liquidez": 75.1395
-    }
-   ]
-  },
-  {
-   "time_a": "MODUS",
-   "time_b": "Legends Gaming",
-   "p_a": 0.775,
-   "p_b": 0.225,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 13032.26669634,
-   "volume": 622.619295,
-   "bo": 3,
-   "torneio": "CIS Battle Group Stage",
-   "inicio_utc": "2026-12-21 11:00:00+00",
-   "evento": "dota2-modus-legend1-2026-12-21",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "mapa": 1,
-     "linha": null,
-     "lados": [
-      "MODUS",
-      "Legends Gaming"
-     ],
-     "p1": 0.705,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.03,
-     "liquidez": 4585.6506
-    },
-    {
-     "tipo": "child_moneyline",
-     "mapa": 2,
-     "linha": null,
-     "lados": [
-      "MODUS",
-      "Legends Gaming"
-     ],
-     "p1": 0.705,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.03,
-     "liquidez": 4458.158
-    },
-    {
-     "tipo": "totals",
-     "mapa": 0,
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.365,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.07,
-     "liquidez": 1280.4725
-    },
-    {
-     "tipo": "map_handicap",
-     "mapa": 0,
-     "linha": -1.5,
-     "lados": [
-      "MODUS",
-      "Legends Gaming"
-     ],
-     "p1": 0.56,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.04,
-     "liquidez": 1500.2558
-    }
-   ]
-  },
-  {
-   "time_a": "Yellow Submarine",
-   "time_b": "7Hope eSports",
-   "p_a": 0.925,
-   "p_b": 0.075,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 12081.37523201,
-   "volume": 358.184218,
-   "bo": 3,
-   "torneio": "CIS Battle Group Stage",
-   "inicio_utc": "2026-12-21 14:00:00+00",
-   "evento": "dota2-yes-7hopee-2026-12-21",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "mapa": 1,
-     "linha": null,
-     "lados": [
-      "Yellow Submarine",
-      "7Hope eSports"
-     ],
-     "p1": 0.88,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.1,
-     "liquidez": 7516.4248
-    },
-    {
-     "tipo": "child_moneyline",
-     "mapa": 2,
-     "linha": null,
-     "lados": [
-      "Yellow Submarine",
-      "7Hope eSports"
-     ],
-     "p1": 0.86,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.06,
-     "liquidez": 7851.8931
-    },
-    {
-     "tipo": "totals",
-     "mapa": 0,
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.235,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.09,
-     "liquidez": 6693.2484
-    },
-    {
-     "tipo": "map_handicap",
-     "mapa": 0,
-     "linha": -1.5,
-     "lados": [
-      "Yellow Submarine",
-      "7Hope eSports"
-     ],
-     "p1": 0.705,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.27,
-     "liquidez": 198.5494
+     "spread": 0.23,
+     "liquidez": 61.5651
     }
    ]
   },
@@ -789,8 +255,8 @@
    "p_b": 0.415,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 7083.0544788,
-   "volume": 8815.493576,
+   "liquidez": 37551.4483903,
+   "volume": 9416.00634,
    "bo": 3,
    "torneio": "CIS Battle Group Stage",
    "inicio_utc": "2026-12-21 17:00:00+00",
@@ -804,10 +270,10 @@
       "Zero Tenacity",
       "Spirit Academy"
      ],
-     "p1": 0.56,
+     "p1": 0.575,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.04,
-     "liquidez": 3218.4152
+     "spread": 0.03,
+     "liquidez": 6366.4091
     },
     {
      "tipo": "child_moneyline",
@@ -817,10 +283,10 @@
       "Zero Tenacity",
       "Spirit Academy"
      ],
-     "p1": 0.545,
+     "p1": 0.58,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.07,
-     "liquidez": 3067.6617
+     "spread": 0.02,
+     "liquidez": 5979.06154565
     },
     {
      "tipo": "totals",
@@ -830,10 +296,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.49,
+     "p1": 0.465,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.12,
-     "liquidez": 1852.1621
+     "spread": 0.05,
+     "liquidez": 2212.383
     },
     {
      "tipo": "map_handicap",
@@ -843,226 +309,22 @@
       "Zero Tenacity",
       "Spirit Academy"
      ],
-     "p1": 0.32,
+     "p1": 0.345,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.06,
-     "liquidez": 467.754
-    }
-   ]
-  },
-  {
-   "time_a": "CyberHero",
-   "time_b": "V",
-   "p_a": 0.705,
-   "p_b": 0.295,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.03,
-   "liquidez": 4477.88,
-   "volume": 603.912959,
-   "bo": 3,
-   "torneio": "EPL Masters Group A",
-   "inicio_utc": "2026-12-21 10:00:00+00",
-   "evento": "dota2-ch1-v2-2026-12-21",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "mapa": 1,
-     "linha": null,
-     "lados": [
-      "CyberHero",
-      "V"
-     ],
-     "p1": 0.63,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.08,
-     "liquidez": 2508.1478
-    },
-    {
-     "tipo": "child_moneyline",
-     "mapa": 2,
-     "linha": null,
-     "lados": [
-      "CyberHero",
-      "V"
-     ],
-     "p1": 0.64,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.08,
-     "liquidez": 2107.8374
-    },
-    {
-     "tipo": "totals",
-     "mapa": 0,
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.455,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.09,
-     "liquidez": 414.2861
-    },
-    {
-     "tipo": "map_handicap",
-     "mapa": 0,
-     "linha": -1.5,
-     "lados": [
-      "CyberHero",
-      "V"
-     ],
-     "p1": 0.38,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.02,
-     "liquidez": 1207.238
-    }
-   ]
-  },
-  {
-   "time_a": "Team Lynx",
-   "time_b": "HULIGANI",
-   "p_a": 0.405,
-   "p_b": 0.595,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 11982.50618653,
-   "volume": 2626.624418,
-   "bo": 3,
-   "torneio": "EPL Masters Group A",
-   "inicio_utc": "2026-12-21 13:00:00+00",
-   "evento": "dota2-lynx-huliga-2026-12-21",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "mapa": 1,
-     "linha": null,
-     "lados": [
-      "Team Lynx",
-      "HULIGANI"
-     ],
-     "p1": 0.42,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.02,
-     "liquidez": 9294.354
-    },
-    {
-     "tipo": "child_moneyline",
-     "mapa": 2,
-     "linha": null,
-     "lados": [
-      "Team Lynx",
-      "HULIGANI"
-     ],
-     "p1": 0.42,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.02,
-     "liquidez": 5176.8055
-    },
-    {
-     "tipo": "totals",
-     "mapa": 0,
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.48,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.02,
-     "liquidez": 8870.4807
-    },
-    {
-     "tipo": "map_handicap",
-     "mapa": 0,
-     "linha": -1.5,
-     "lados": [
-      "HULIGANI",
-      "Team Lynx"
-     ],
-     "p1": 0.34,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.02,
-     "liquidez": 7916.299
-    }
-   ]
-  },
-  {
-   "time_a": "Yellow Submarine",
-   "time_b": "MODUS",
-   "p_a": 0.535,
-   "p_b": 0.465,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 13824.24355517,
-   "volume": 768.850982,
-   "bo": 3,
-   "torneio": "EPL Masters Group B",
-   "inicio_utc": "2026-12-21 16:00:00+00",
-   "evento": "dota2-yes-modus-2026-12-21",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "mapa": 1,
-     "linha": null,
-     "lados": [
-      "Yellow Submarine",
-      "MODUS"
-     ],
-     "p1": 0.545,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.03,
-     "liquidez": 7215.5546
-    },
-    {
-     "tipo": "child_moneyline",
-     "mapa": 2,
-     "linha": null,
-     "lados": [
-      "Yellow Submarine",
-      "MODUS"
-     ],
-     "p1": 0.545,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.03,
-     "liquidez": 7226.733
-    },
-    {
-     "tipo": "totals",
-     "mapa": 0,
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.495,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.03,
-     "liquidez": 7969.0681
-    },
-    {
-     "tipo": "map_handicap",
-     "mapa": 0,
-     "linha": -1.5,
-     "lados": [
-      "Yellow Submarine",
-      "MODUS"
-     ],
-     "p1": 0.305,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.03,
-     "liquidez": 3900.8425
+     "spread": 0.01,
+     "liquidez": 1268.99524832
     }
    ]
   },
   {
    "time_a": "Spirit Academy",
    "time_b": "Inner Circle",
-   "p_a": 0.37,
-   "p_b": 0.63,
+   "p_a": 0.335,
+   "p_b": 0.665,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.02,
-   "liquidez": 3561.6796,
-   "volume": 20.192709,
+   "spread": 0.01,
+   "liquidez": 5649.4699053,
+   "volume": 1373.317288,
    "bo": 3,
    "torneio": "EPL Masters Group B",
    "inicio_utc": "2026-12-21 19:00:00+00",
@@ -1076,10 +338,10 @@
       "Spirit Academy",
       "Inner Circle"
      ],
-     "p1": 0.405,
+     "p1": 0.355,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.05,
-     "liquidez": 2132.699
+     "spread": 0.03,
+     "liquidez": 3233.4677
     },
     {
      "tipo": "child_moneyline",
@@ -1089,10 +351,10 @@
       "Spirit Academy",
       "Inner Circle"
      ],
-     "p1": 0.405,
+     "p1": 0.37,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.05,
-     "liquidez": 2029.5014
+     "spread": 0.02,
+     "liquidez": 2756.5612
     },
     {
      "tipo": "totals",
@@ -1102,10 +364,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.46,
+     "p1": 0.445,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.04,
-     "liquidez": 2178.0861
+     "spread": 0.05,
+     "liquidez": 749.3956
     },
     {
      "tipo": "map_handicap",
@@ -1115,65 +377,10 @@
       "Inner Circle",
       "Spirit Academy"
      ],
-     "p1": 0.375,
+     "p1": 0.405,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.07,
-     "liquidez": 2040.6775
-    }
-   ]
-  },
-  {
-   "time_a": "Zero Tenacity",
-   "time_b": "Eclipse",
-   "p_a": 0.73,
-   "p_b": 0.27,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.04,
-   "liquidez": 3285.211,
-   "volume": null,
-   "bo": 3,
-   "torneio": "Esports Pro Circuit  Seed Stage Group B",
-   "inicio_utc": "2026-12-21 12:00:00+00",
-   "evento": "dota2-z10-ecp-2026-12-21",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "mapa": 1,
-     "linha": null,
-     "lados": [
-      "Zero Tenacity",
-      "Eclipse"
-     ],
-     "p1": 0.575,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.43,
-     "liquidez": 120.573
-    },
-    {
-     "tipo": "child_moneyline",
-     "mapa": 2,
-     "linha": null,
-     "lados": [
-      "Zero Tenacity",
-      "Eclipse"
-     ],
-     "p1": 0.595,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.41,
-     "liquidez": 123.5573
-    },
-    {
-     "tipo": "totals",
-     "mapa": 0,
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.475,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.41,
-     "liquidez": 43.2953
+     "spread": 0.03,
+     "liquidez": 698.6252
     }
    ]
   }
