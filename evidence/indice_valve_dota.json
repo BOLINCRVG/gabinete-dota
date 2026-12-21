@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-21T01:47:12+00:00",
+ "quando": "2026-12-21T19:03:16+00:00",
  "janela_dias": 60,
  "fantasmas_fora_do_modelo": {
   "motivo": "sala sem jogo: 10+ min e 0 abates dos dois lados",
@@ -1167,7 +1167,9 @@
   "ligas": 28,
   "so_opendota": 0,
   "so_valve": 0,
-  "liga_sem_resposta": [],
+  "liga_sem_resposta": [
+   "20208 OpenDota (HTTPError)"
+  ],
   "ok": 0,
   "fantasma": 0,
   "sem_dados": 0,
