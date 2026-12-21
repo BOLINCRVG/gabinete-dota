@@ -352,7 +352,6 @@ from app_core.settings_core import (
     init_settings_once as core_init_settings_once,
 )
 from app_core.settings_ui import render_settings_sidebar as core_render_settings_sidebar
-from app_core.rankings_tab_core import render_rankings_tab as core_render_rankings_tab
 from app_core.schedule_tab_core import render_schedule_tab as core_render_schedule_tab
 from app_core.series_tab_core import render_series_tab as core_render_series_tab
 from app_core.statscamps_tab_core import render_statscamps_tab as core_render_statscamps_tab
@@ -3458,19 +3457,6 @@ _secondary_tab_renderers = {
     # ela ficou VAZIA ate 25/10, quando isto foi visto.
     "Modelo × Mercado": lambda: _render_oportunidades_dota("jogo"),
     "Melhores apostas": lambda: _render_oportunidades_dota("apostas"),
-    "Rankings": lambda: core_render_rankings_tab(
-        st=st,
-        team_games=team_games,
-        Filters=Filters,
-        artifact_path=artifact_path,
-        as_of_date=as_of_date,
-        half_life_days=float(half_life_days),
-        mlcore_rank_table_v2_fn=_mlcore_rank_table_v2,
-        elo_rank_table_fn=_elo_rank_table,
-        format_num_fn=_format_num,
-        team_a=teamA,
-        team_b=teamB,
-    ),
     "Jogos": lambda: core_render_schedule_tab(st=st, bo=int(bo), teams=teams),
     "Series": lambda: core_render_series_tab(
         st=st,
