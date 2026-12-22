@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-21T18:48:43+00:00",
+ "quando": "2026-12-22T12:01:51+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9158357870,
-  "data": "2026-12-20T22:46:59.000Z"
+  "match_id": 9159989351,
+  "data": "2026-12-21T17:50:20.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -26,22 +26,22 @@
   ]
  },
  "GetMatchHistory_por_liga": {
-  "20368": {
+  "20275": {
    "status": 200,
-   "partidas": 34,
-   "mais_novas_que_a_base": 0,
+   "partidas": 39,
+   "mais_novas_que_a_base": 7,
    "resultado": 1
   },
   "20277": {
    "status": 200,
    "partidas": 48,
-   "mais_novas_que_a_base": 3,
+   "mais_novas_que_a_base": 5,
    "resultado": 1
   },
-  "20275": {
+  "19635": {
    "status": 200,
-   "partidas": 38,
-   "mais_novas_que_a_base": 10,
+   "partidas": 56,
+   "mais_novas_que_a_base": 3,
    "resultado": 1
   }
  },
@@ -68,8 +68,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 19,
-  "com_scoreboard": 19,
+  "jogos": 18,
+  "com_scoreboard": 17,
   "estrutura_jogo": {
    "players": [
     {
@@ -78,12 +78,6 @@
      "team": "int"
     }
    ],
-   "radiant_team": {
-    "team_name": "str",
-    "team_id": "int",
-    "team_logo": "int",
-    "complete": "bool"
-   },
    "lobby_id": "int",
    "match_id": "int",
    "spectators": "int",
@@ -94,22 +88,16 @@
    "dire_series_wins": "int",
    "series_type": "int",
    "scoreboard": {
-    "duration": "float",
+    "duration": "int",
     "roshan_respawn_timer": "int",
     "radiant": {
      "score": "int",
      "tower_state": "int",
      "barracks_state": "int",
-     "picks": [
-      "dict"
-     ],
      "bans": [
       "dict"
      ],
      "players": [
-      "dict"
-     ],
-     "abilities": [
       "dict"
      ]
     },
@@ -117,62 +105,56 @@
      "score": "int",
      "tower_state": "int",
      "barracks_state": "int",
-     "picks": [
-      "dict"
-     ],
      "bans": [
       "dict"
      ],
      "players": [
       "dict"
-     ],
-     "abilities": [
-      "dict"
      ]
     }
    }
   },
-  "lidos_pelo_app": 10,
+  "lidos_pelo_app": 6,
   "exemplo_lido": {
-   "radiant": "Cream Esports",
+   "radiant": "",
    "dire": "",
    "picks": [
     [
-     "70",
-     "25",
-     "29",
-     "110",
-     "30"
+     "62",
+     "57",
+     "121",
+     "1",
+     "49"
     ],
     [
-     "48",
-     "97",
-     "59",
-     "119",
-     "71"
+     "88",
+     "102",
+     "72",
+     "126",
+     "36"
     ]
    ],
    "bans": [
     [
-     "106",
-     "135",
-     "100",
-     "16",
-     "19",
-     "96",
-     "108"
+     "137",
+     "55",
+     "51",
+     "38",
+     "114",
+     "95",
+     "93"
     ],
     [
-     "87",
-     "93",
-     "54",
-     "129",
-     "46",
-     "109",
-     "10"
+     "16",
+     "18",
+     "42",
+     "58",
+     "21",
+     "15",
+     "39"
     ]
    ],
-   "duracao": 1367.33349609375
+   "duracao": 0.0
   }
  }
 }
