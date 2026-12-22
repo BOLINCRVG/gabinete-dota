@@ -3463,6 +3463,7 @@ _secondary_tab_renderers = {
     # ela ficou VAZIA ate 25/10, quando isto foi visto.
     "Modelo × Mercado": lambda: _render_oportunidades_dota("jogo"),
     "Melhores apostas": lambda: _render_oportunidades_dota("apostas"),
+    "Planilha": lambda: __import__("app_core.planilha_tab_core", fromlist=["x"]).render_planilha_tab(st=st),
     "Jogos": lambda: core_render_schedule_tab(st=st, bo=int(bo), teams=teams),
     "Series": lambda: core_render_series_tab(
         st=st,
