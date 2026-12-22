@@ -1,26 +1,16 @@
 {
- "coletado_em": "2026-12-22T12:03:33+00:00",
+ "coletado_em": "2026-12-22T14:39:57+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "partidas": [
   {
-   "time_a": "Yellow Submarine",
-   "time_b": "Team Spirit Academy",
-   "inicio_utc": "2026-12-22 10:10:00+00",
-   "bo": 3,
-   "torneio": "EPL Masters IV",
-   "pagina": "EPL/Masters/4",
-   "terminado": false,
-   "placar": "1-0"
-  },
-  {
    "time_a": "Stray Team (1win Streamers League)",
    "time_b": "Avice Team (1win Streamers League)",
-   "inicio_utc": "2026-12-22 12:00:00+00",
+   "inicio_utc": "2026-12-22 12:20:00+00",
    "bo": 3,
    "torneio": "1w Streamers League 4",
    "pagina": "1win Streamers League/4",
    "terminado": false,
-   "placar": ""
+   "placar": "0-1"
   },
   {
    "time_a": "MODUS",
@@ -30,7 +20,17 @@
    "torneio": "EPL Masters IV",
    "pagina": "EPL/Masters/4",
    "terminado": false,
-   "placar": ""
+   "placar": "1-0"
+  },
+  {
+   "time_a": "Yellow Submarine",
+   "time_b": "Team Spirit Academy",
+   "inicio_utc": "2026-12-22 13:00:00+00",
+   "bo": 3,
+   "torneio": "CIS Battle 5",
+   "pagina": "NarodCast/CIS Battle/5",
+   "terminado": false,
+   "placar": "1-0"
   },
   {
    "time_a": "NS Club",
@@ -49,16 +49,6 @@
    "bo": 3,
    "torneio": "WINLINE Star Series Season 5",
    "pagina": "Winline Star Series/5",
-   "terminado": false,
-   "placar": ""
-  },
-  {
-   "time_a": "Yellow Submarine",
-   "time_b": "Team Spirit Academy",
-   "inicio_utc": "2026-12-22 14:00:00+00",
-   "bo": 3,
-   "torneio": "CIS Battle 5",
-   "pagina": "NarodCast/CIS Battle/5",
    "terminado": false,
    "placar": ""
   },
@@ -373,22 +363,12 @@
    "placar": ""
   },
   {
-   "time_a": "Monaspa",
-   "time_b": "4Pirates",
-   "inicio_utc": "2026-12-22 08:05:00+00",
+   "time_a": "Yellow Submarine",
+   "time_b": "Team Spirit Academy",
+   "inicio_utc": "2026-12-22 10:10:00+00",
    "bo": 3,
-   "torneio": "CIS Battle 5",
-   "pagina": "NarodCast/CIS Battle/5",
-   "terminado": true,
-   "placar": "2-0"
-  },
-  {
-   "time_a": "Direborn Esports",
-   "time_b": "Team Nemesis Academy",
-   "inicio_utc": "2026-12-22 07:40:00+00",
-   "bo": 3,
-   "torneio": "EPL World SEA S21",
-   "pagina": "EPL/World Series/Southeast Asia/21",
+   "torneio": "EPL Masters IV",
+   "pagina": "EPL/Masters/4",
    "terminado": true,
    "placar": "2-0"
   }
