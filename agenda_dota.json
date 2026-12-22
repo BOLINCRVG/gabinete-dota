@@ -1,27 +1,7 @@
 {
- "coletado_em": "2026-12-22T20:35:20+00:00",
+ "coletado_em": "2026-12-22T23:57:25+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "partidas": [
-  {
-   "time_a": "V",
-   "time_b": "Zero Tenacity",
-   "inicio_utc": "2026-12-22 19:10:00+00",
-   "bo": 3,
-   "torneio": "EPL Masters IV",
-   "pagina": "EPL/Masters/4",
-   "terminado": false,
-   "placar": "1-0"
-  },
-  {
-   "time_a": "Stariy Bog Club",
-   "time_b": "Stray Club",
-   "inicio_utc": "2026-12-22 20:25:00+00",
-   "bo": 3,
-   "torneio": "WINLINE Star Series Season 5",
-   "pagina": "Winline Star Series/5",
-   "terminado": false,
-   "placar": "0-0"
-  },
   {
    "time_a": "Direborn Esports",
    "time_b": "Execration",
@@ -123,6 +103,16 @@
    "placar": ""
   },
   {
+   "time_a": "GPK Club",
+   "time_b": "Stariy Bog Club",
+   "inicio_utc": "2026-12-23 16:00:00+00",
+   "bo": 3,
+   "torneio": "WINLINE Star Series Season 5",
+   "pagina": "Winline Star Series/5",
+   "terminado": false,
+   "placar": ""
+  },
+  {
    "time_a": "Zero Tenacity",
    "time_b": "MODUS",
    "inicio_utc": "2026-12-23 17:00:00+00",
@@ -133,8 +123,8 @@
    "placar": ""
   },
   {
-   "time_a": "Cooman Club",
-   "time_b": "Rostik999 Club",
+   "time_a": "Rostikfacekid Club",
+   "time_b": "Stray Club",
    "inicio_utc": "2026-12-23 19:00:00+00",
    "bo": 3,
    "torneio": "WINLINE Star Series Season 5",
@@ -143,8 +133,8 @@
    "placar": ""
   },
   {
-   "time_a": "Rostikfacekid Club",
-   "time_b": "Stray Club",
+   "time_a": "Cooman Club",
+   "time_b": "Rostik999 Club",
    "inicio_utc": "2026-12-23 19:00:00+00",
    "bo": 3,
    "torneio": "WINLINE Star Series Season 5",
@@ -175,6 +165,16 @@
   {
    "time_a": "GPK Club",
    "time_b": "Rostikfacekid Club",
+   "inicio_utc": "2026-12-24 13:00:00+00",
+   "bo": 3,
+   "torneio": "WINLINE Star Series Season 5",
+   "pagina": "Winline Star Series/5",
+   "terminado": false,
+   "placar": ""
+  },
+  {
+   "time_a": "Koma Club",
+   "time_b": "Cooman Club",
    "inicio_utc": "2026-12-24 13:00:00+00",
    "bo": 3,
    "torneio": "WINLINE Star Series Season 5",
@@ -283,42 +283,22 @@
    "placar": ""
   },
   {
-   "time_a": "Gpk Team (1win Streamers League)",
-   "time_b": "Stray Team (1win Streamers League)",
-   "inicio_utc": "2026-12-22 16:25:00+00",
-   "bo": 5,
-   "torneio": "1w Streamers League 4",
-   "pagina": "1win Streamers League/4",
-   "terminado": true,
-   "placar": "0-3"
-  },
-  {
-   "time_a": "NS Club",
-   "time_b": "Rostik999 Club",
-   "inicio_utc": "2026-12-22 16:20:00+00",
+   "time_a": "Stariy Bog Club",
+   "time_b": "Stray Club",
+   "inicio_utc": "2026-12-22 20:25:00+00",
    "bo": 3,
    "torneio": "WINLINE Star Series Season 5",
    "pagina": "Winline Star Series/5",
    "terminado": true,
-   "placar": "2-1"
+   "placar": "2-0"
   },
   {
-   "time_a": "Zero Tenacity",
-   "time_b": "Team Synapse",
-   "inicio_utc": "2026-12-22 16:00:00+00",
-   "bo": null,
+   "time_a": "V",
+   "time_b": "Zero Tenacity",
+   "inicio_utc": "2026-12-22 19:10:00+00",
+   "bo": 3,
    "torneio": "EPL Masters IV",
    "pagina": "EPL/Masters/4",
-   "terminado": true,
-   "placar": ""
-  },
-  {
-   "time_a": "Zero Tenacity",
-   "time_b": "Level UP",
-   "inicio_utc": "2026-12-22 16:00:00+00",
-   "bo": 3,
-   "torneio": "CIS Battle 5",
-   "pagina": "NarodCast/CIS Battle/5",
    "terminado": true,
    "placar": "2-0"
   }
