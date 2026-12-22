@@ -1,28 +1,12 @@
 {
  "testes": 5716,
- "segundos": 159.836,
- "status": "FAILED",
- "falhas": 15,
+ "segundos": 108.126,
+ "status": "OK",
+ "falhas": 0,
  "erros": 0,
  "pulados": 238,
- "ok": false,
- "gerado_em": "2026-12-22T14:23:57",
- "duracao_total_s": 164.9,
- "primeiras_falhas": [
-  "test_expected_markets_present (test_stats_config.TestStatsMarketConfig.test_expected_markets_present)",
-  "test_combined_col_map_matches_historic (test_stats_config_registry.TestRegistryEquivalence.test_combined_col_map_matches_historic)",
-  "test_default_lines_map_matches_historic (test_stats_config_registry.TestRegistryEquivalence.test_default_lines_map_matches_historic)",
-  "test_line_analysis_metric_col_derives_from_registry (test_stats_config_registry.TestRegistryEquivalence.test_line_analysis_metric_col_derives_from_registry)",
-  "test_a_coluna_de_tempo_aparece_por_padrao (test_statscamps_tempo.TestColunaNaTabela.test_a_coluna_de_tempo_aparece_por_padrao)",
-  "test_linha_digitada_SOMA_a_padrao_em_vez_de_substituir (test_statscamps_tempo.TestColunaNaTabela.test_linha_digitada_SOMA_a_padrao_em_vez_de_substituir)",
-  "test_o_default_do_app_vem_do_registro (test_statscamps_tempo.TestLinhaPadrao.test_o_default_do_app_vem_do_registro)",
-  "test_o_mercado_tempo_tem_3230_como_padrao (test_statscamps_tempo.TestLinhaPadrao.test_o_mercado_tempo_tem_3230_como_padrao)",
-  "test_o_padrao_bate_com_a_linha_padrao_do_mercado (test_statscamps_tempo.TestLinhaPadrao.test_o_padrao_bate_com_a_linha_padrao_do_mercado)",
-  "test_barons (test_ui_labels.TestMetricLabelPt.test_barons)",
-  "test_dragons (test_ui_labels.TestMetricLabelPt.test_dragons)",
-  "test_inhibitors (test_ui_labels.TestMetricLabelPt.test_inhibitors)",
-  "test_barons (test_ui_labels_fns.TestMetricLabelPt.test_barons)",
-  "test_dragons (test_ui_labels_fns.TestMetricLabelPt.test_dragons)",
-  "test_inhibitors (test_ui_labels_fns.TestMetricLabelPt.test_inhibitors)"
- ]
+ "ok": true,
+ "gerado_em": "2026-12-22T14:38:20",
+ "duracao_total_s": 112.3,
+ "primeiras_falhas": []
 }
