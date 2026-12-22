@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-22T12:03:42+00:00",
+ "quando": "2026-12-22T12:58:34+00:00",
  "fonte": "Liquipedia:Matches",
  "janela_dias": 21,
  "series_conferidas": 337,
@@ -755,97 +755,108 @@
    "liga": "Aurora 1x1 Solo Mid Cup",
    "placar": "0-2",
    "motivo": "torneio 1x1 (um jogador contra outro), não é jogo de time — FORA DO MODELO"
-  },
-  {
-   "inicio": "2026-12-20T19:25:00+00:00",
-   "a": "Koma Club",
-   "b": "Rostik999 Club",
-   "liga": "WINLINE Star Series Season 5",
-   "placar": "0-2",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe) (time que nunca apareceu na coleta: Koma Club, Rostik999 Club)"
-  },
-  {
-   "inicio": "2026-12-21T16:00:00+00:00",
-   "a": "Yellow Submarine",
-   "b": "MODUS",
-   "liga": "EPL Masters IV",
-   "placar": "2-1",
-   "motivo": "faltam 1 de 3 mapas na base (placar 2-1) — o conferente de ligas (OpenDota + Valve) busca na próxima rodada"
-  },
-  {
-   "inicio": "2026-12-21T16:00:00+00:00",
-   "a": "Daxak Club",
-   "b": "Rostik999 Club",
-   "liga": "WINLINE Star Series Season 5",
-   "placar": "2-1",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe) (time que nunca apareceu na coleta: Rostik999 Club)"
-  },
-  {
-   "inicio": "2026-12-21T16:15:00+00:00",
-   "a": "Stray Team (1win Streamers League)",
-   "b": "Gpk Team (1win Streamers League)",
-   "liga": "1w Streamers League 4",
-   "placar": "1-2",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
-  },
-  {
-   "inicio": "2026-12-21T16:25:00+00:00",
-   "a": "Stariy Bog Team (1win Streamers League)",
-   "b": "Lizok ssk Team (1win Streamers League)",
-   "liga": "1w Streamers League 4",
-   "placar": "0-2",
-   "motivo": "faltam 1 de 2 mapas na base (placar 0-2) — o conferente de ligas (OpenDota + Valve) busca na próxima rodada"
-  },
-  {
-   "inicio": "2026-12-21T17:00:00+00:00",
-   "a": "Zero Tenacity",
-   "b": "Team Spirit Academy",
-   "liga": "CIS Battle 5",
-   "placar": "2-0",
-   "motivo": "faltam 1 de 2 mapas na base (placar 2-0) — o conferente de ligas (OpenDota + Valve) busca na próxima rodada"
-  },
-  {
-   "inicio": "2026-12-21T19:20:00+00:00",
-   "a": "Team Spirit Academy",
-   "b": "Inner Circle x Insanity",
-   "liga": "EPL Masters IV",
-   "placar": "1-2",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
-  },
-  {
-   "inicio": "2026-12-21T20:00:00+00:00",
-   "a": "Lizok ssk Team (1win Streamers League)",
-   "b": "Avice Team (1win Streamers League)",
-   "liga": "1w Streamers League 4",
-   "placar": "0-2",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
-  },
-  {
-   "inicio": "2026-12-22T04:20:00+00:00",
-   "a": "Cloud Rising",
-   "b": "Resp Gaming",
-   "liga": "EPL World SEA S21",
-   "placar": "2-1",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
-  },
-  {
-   "inicio": "2026-12-22T07:40:00+00:00",
-   "a": "Direborn Esports",
-   "b": "Team Nemesis Academy",
-   "liga": "EPL World SEA S21",
-   "placar": "2-0",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
-  },
-  {
-   "inicio": "2026-12-22T08:05:00+00:00",
-   "a": "Monaspa",
-   "b": "4Pirates",
-   "liga": "CIS Battle 5",
-   "placar": "2-0",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
   }
  ],
  "com_outro_nome": [
+  {
+   "inicio": "2026-12-02T14:25:00+00:00",
+   "a": "1w Team",
+   "b": "Froglings",
+   "liga": "DreamLeague S30",
+   "placar": "2-1",
+   "na_base": "Froglings x 1win",
+   "nota": "'1w Team' está na base como '1win' (3 mapas, placar 2-1)"
+  },
+  {
+   "inicio": "2026-12-03T14:25:00+00:00",
+   "a": "Natus Vincere",
+   "b": "1w Team",
+   "liga": "DreamLeague S30",
+   "placar": "2-1",
+   "na_base": "Natus Vincere x 1win",
+   "nota": "'1w Team' está na base como '1win' (3 mapas, placar 2-1)"
+  },
+  {
+   "inicio": "2026-12-04T14:25:00+00:00",
+   "a": "1w Team",
+   "b": "CyberHero",
+   "liga": "DreamLeague S30",
+   "placar": "2-0",
+   "na_base": "CyberHero x 1win",
+   "nota": "'1w Team' está na base como '1win' (2 mapas, placar 2-0)"
+  },
+  {
+   "inicio": "2026-12-05T18:00:00+00:00",
+   "a": "PARIVISION",
+   "b": "1w Team",
+   "liga": "DreamLeague S30",
+   "placar": "1-2",
+   "na_base": "PVISION x 1win",
+   "nota": "'1w Team' está na base como '1win' (3 mapas, placar 1-2)"
+  },
+  {
+   "inicio": "2026-12-06T14:25:00+00:00",
+   "a": "OG",
+   "b": "1w Team",
+   "liga": "DreamLeague S30",
+   "placar": "1-2",
+   "na_base": "OG x 1win",
+   "nota": "'1w Team' está na base como '1win' (3 mapas, placar 1-2)"
+  },
+  {
+   "inicio": "2026-12-07T10:55:00+00:00",
+   "a": "Team Yandex",
+   "b": "1w Team",
+   "liga": "DreamLeague S30",
+   "placar": "2-0",
+   "na_base": "Team Yandex x 1win",
+   "nota": "'1w Team' está na base como '1win' (2 mapas, placar 2-0)"
+  },
+  {
+   "inicio": "2026-12-09T10:55:00+00:00",
+   "a": "1w Team",
+   "b": "Xtreme Gaming",
+   "liga": "DreamLeague S30",
+   "placar": "2-0",
+   "na_base": "Xtreme Gaming x 1win",
+   "nota": "'1w Team' está na base como '1win' (2 mapas, placar 2-0)"
+  },
+  {
+   "inicio": "2026-12-10T14:25:00+00:00",
+   "a": "Team Yandex",
+   "b": "1w Team",
+   "liga": "DreamLeague S30",
+   "placar": "2-0",
+   "na_base": "Team Yandex x 1win",
+   "nota": "'1w Team' está na base como '1win' (2 mapas, placar 2-0)"
+  },
+  {
+   "inicio": "2026-12-12T10:55:00+00:00",
+   "a": "1w Team",
+   "b": "Team Spirit",
+   "liga": "DreamLeague S30",
+   "placar": "2-1",
+   "na_base": "Team Spirit x 1win",
+   "nota": "'1w Team' está na base como '1win' (3 mapas, placar 2-1)"
+  },
+  {
+   "inicio": "2026-12-12T18:15:00+00:00",
+   "a": "DO KONCA",
+   "b": "1w Team",
+   "liga": "DreamLeague S30",
+   "placar": "0-2",
+   "na_base": "DO KONCA x 1win",
+   "nota": "'1w Team' está na base como '1win' (2 mapas, placar 0-2)"
+  },
+  {
+   "inicio": "2026-12-13T10:55:00+00:00",
+   "a": "Team Liquid",
+   "b": "1w Team",
+   "liga": "DreamLeague S30",
+   "placar": "2-1",
+   "na_base": "Team Liquid x 1win",
+   "nota": "'1w Team' está na base como '1win' (3 mapas, placar 2-1)"
+  },
   {
    "inicio": "2026-12-14T11:50:00+00:00",
    "a": "Level UP",
@@ -910,13 +921,13 @@
    "nota": "'Stray Team (1win Streamers League)' está na base como 'Stray228 Team' (3 mapas, placar 2-1)"
   },
   {
-   "inicio": "2026-12-20T16:20:00+00:00",
-   "a": "Daxak Club",
-   "b": "Koma Club",
+   "inicio": "2026-12-20T19:25:00+00:00",
+   "a": "Koma Club",
+   "b": "Rostik999 Club",
    "liga": "WINLINE Star Series Season 5",
-   "placar": "2-1",
-   "na_base": "Daxak Club x YBN Club",
-   "nota": "'Koma Club' está na base como 'YBN Club' (3 mapas, placar 2-1)"
+   "placar": "0-2",
+   "na_base": "Koma Club x Rostik Club",
+   "nota": "'Rostik999 Club' está na base como 'Rostik Club' (2 mapas, placar 0-2)"
   },
   {
    "inicio": "2026-12-21T08:10:00+00:00",
@@ -924,8 +935,26 @@
    "b": "Level UP",
    "liga": "CIS Battle 5",
    "placar": "2-0",
-   "na_base": "V x LVL UP",
+   "na_base": "Monaspa x LVL UP",
    "nota": "'Level UP' está na base como 'LVL UP' (2 mapas, placar 2-0)"
+  },
+  {
+   "inicio": "2026-12-21T16:00:00+00:00",
+   "a": "Daxak Club",
+   "b": "Rostik999 Club",
+   "liga": "WINLINE Star Series Season 5",
+   "placar": "2-1",
+   "na_base": "Daxak Club x Rostik Club",
+   "nota": "'Rostik999 Club' está na base como 'Rostik Club' (3 mapas, placar 2-1)"
+  },
+  {
+   "inicio": "2026-12-21T16:15:00+00:00",
+   "a": "Stray Team (1win Streamers League)",
+   "b": "Gpk Team (1win Streamers League)",
+   "liga": "1w Streamers League 4",
+   "placar": "1-2",
+   "na_base": "gpk Team x Stray228 Team",
+   "nota": "'Stray Team (1win Streamers League)' está na base como 'Stray228 Team' (3 mapas, placar 1-2)"
   }
  ]
 }
