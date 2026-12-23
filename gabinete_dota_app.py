@@ -142,6 +142,7 @@ from app_core.lineup_state import (
 )
 from app_core.lines_state import load_lines_for_matchup as _load_lines_for_matchup_impl, save_lines_for_matchup as _save_lines_for_matchup_impl
 from app_core.navigation import TAB_ALL as _TAB_ALL, pick_tabs as _pick_tabs
+from app_core.kills_dota_tab_core import render as core_render_kills_dota_tab
 from app_core.navigation_state_core import (
     DEFAULT_UI_PAGE_MODE as NAV_DEFAULT_UI_PAGE_MODE,
     opcoes_de_pagina as nav_opcoes_de_pagina,
@@ -3262,9 +3263,9 @@ if _page_mode_now in ("Fluxo R\u00e1pido", "Mercados"):
 
 # Dedupe final por rótulo canônico (evita variantes quebradas/duplicadas no topo).
 _active_tabs = _canonicalize_tab_labels(_active_tabs, _TAB_ALL)
-# 21/12/2026: Players e Campeões abriam vazias no Dota (dependem do CSV de jogador do LoL). As kills por
-# jogador do Dota estão na Visão Geral.
-_active_tabs = [t for t in _active_tabs if _tab_norm(t) not in {_tab_norm("Players"), _tab_norm("Campeões")}]
+# 21/12/2026: Players e Campeões abriam vazias no Dota (dependem do CSV de jogador do LoL).
+# 23/12/2026 (ele): Players volta, mas SO com os cartoes de kills de jogadores (sairam da Visao Geral, como no LoL).
+_active_tabs = [t for t in _active_tabs if _tab_norm(t) != _tab_norm("Campeões")]
 
 # NADA SOME CALADO (16/11/2026, regra dele: "os jogos tem que ser explicado o porque nao estarem
 # ali"). Para os dois times do confronto: as partidas recentes que estao na base bruta e NAO entram
@@ -3600,50 +3601,7 @@ _secondary_tab_renderers = {
             "sync_blue_side_choice_fn": core_sync_blue_side_choice,
         },
     ),
-    "Players": lambda: core_render_players_tab(
-        st=st,
-        ctx={
-            "team_games": team_games,
-            "Filters": Filters,
-            "csv_sig": csv_sig,
-            "teamA": teamA,
-            "teamB": teamB,
-            "load_player_rows_fn": _load_player_rows,
-            "apply_filters_players_fn": core_apply_filters_players,
-            "latest_lineup_names_fn": core_latest_lineup_names,
-            "norm_pos_fn": _norm_pos,
-            "parse_players_text_fn": core_parse_players_text,
-            "resolve_players_fn": core_resolve_players,
-            "fuzzy_match_one_fn": core_fuzzy_match_one,
-            "build_lane_rows_fn": core_build_lane_rows,
-            "ensure_players_filter_state_fn": core_ensure_players_filter_state,
-            "ensure_players_text_state_fn": core_ensure_players_text_state,
-            "apply_players_autofill_state_fn": core_apply_players_autofill_state,
-            "ensure_player_line_input_state_fn": core_ensure_player_line_input_state,
-            "apply_players_submission_state_fn": core_apply_players_submission_state,
-            "build_per_player_lines_by_idx_fn": core_build_per_player_lines_by_idx,
-            "build_player_means_rows_fn": core_build_player_means_rows,
-            "build_recent_player_stats_rows_fn": core_build_recent_player_stats_rows,
-            "build_player_market_rows_fn": core_build_player_market_rows,
-            "append_players_recent_stats_panel_trace_fn": core_append_players_recent_stats_panel_trace,
-            "append_players_fair_panel_trace_fn": core_append_players_fair_panel_trace,
-            "append_players_markets_panel_trace_fn": core_append_players_markets_panel_trace,
-            "append_players_panels_bundle_trace_fn": core_append_players_panels_bundle_trace,
-            "append_feature_trace_fn": _append_feature_trace,
-            "feature_flag_enabled_fn": _feature_flag_enabled,
-            "df_contract_view_fn": _df_contract_view,
-            "format_num_fn": _format_num,
-            "format_pct_fn": _format_pct,
-            "format_pct1_fn": _format_pct,
-            "odd_from_prob_fn": _odd_from_p,
-            "state_get_float_fn": state_get_float,
-            "state_get_int_fn": state_get_int,
-            "parse_lines_fn": parse_lines_text,
-            "fuse_probs_by_precision_fn": _fuse_probs_by_precision,
-            "persist_combined_trace_file_fn": _persist_combined_trace_file,
-            "playoffs_opt": playoffs_opt,
-        },
-    ),
+    "Players": lambda: core_render_kills_dota_tab(st, time_a=teamA, time_b=teamB),
     "Identidade": lambda: core_render_identity_tab(
         st=st,
         ctx={
