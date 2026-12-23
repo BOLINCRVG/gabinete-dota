@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T01:00:15",
+ "gerado_em": "2026-12-23T12:28:20",
  "reguas": [
   {
    "arquivo": "dota_scorecard.json",
@@ -19,7 +19,21 @@
    "arquivo": "regua_pinnacle_vencedor_dota.json",
    "rotulo": "(nao declarada)",
    "cadencia_dias": null,
-   "idade_dias": 28.6,
+   "idade_dias": 29.0,
+   "estado": "frequencia nao declarada"
+  },
+  {
+   "arquivo": "desempenho.json",
+   "rotulo": "(nao declarada)",
+   "cadencia_dias": null,
+   "idade_dias": 0.7,
+   "estado": "frequencia nao declarada"
+  },
+  {
+   "arquivo": "suite_esteira.json",
+   "rotulo": "(nao declarada)",
+   "cadencia_dias": null,
+   "idade_dias": 0.7,
    "estado": "frequencia nao declarada"
   },
   {
@@ -27,20 +41,6 @@
    "rotulo": "(nao declarada)",
    "cadencia_dias": null,
    "idade_dias": 0.5,
-   "estado": "frequencia nao declarada"
-  },
-  {
-   "arquivo": "desempenho.json",
-   "rotulo": "(nao declarada)",
-   "cadencia_dias": null,
-   "idade_dias": 0.2,
-   "estado": "frequencia nao declarada"
-  },
-  {
-   "arquivo": "suite_esteira.json",
-   "rotulo": "(nao declarada)",
-   "cadencia_dias": null,
-   "idade_dias": 0.2,
    "estado": "frequencia nao declarada"
   },
   {
