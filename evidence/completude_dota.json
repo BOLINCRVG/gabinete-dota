@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-23T00:48:00+00:00",
+ "quando": "2026-12-23T01:00:54+00:00",
  "fonte": "Liquipedia:Matches",
  "janela_dias": 21,
  "series_conferidas": 345,
@@ -725,92 +725,12 @@
    "motivo": "torneio 1x1 (um jogador contra outro), não é jogo de time — FORA DO MODELO"
   },
   {
-   "inicio": "2026-12-22T10:10:00+00:00",
-   "a": "Yellow Submarine",
-   "b": "Team Spirit Academy",
-   "liga": "EPL Masters IV",
-   "placar": "2-0",
-   "motivo": "faltam 1 de 2 mapas na base (placar 2-0) — o conferente de ligas (OpenDota + Valve) busca na próxima rodada"
-  },
-  {
-   "inicio": "2026-12-22T12:20:00+00:00",
-   "a": "Stray Team (1win Streamers League)",
-   "b": "Avice Team (1win Streamers League)",
-   "liga": "1w Streamers League 4",
-   "placar": "2-1",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
-  },
-  {
-   "inicio": "2026-12-22T13:00:00+00:00",
-   "a": "MODUS",
-   "b": "Kalmychata",
-   "liga": "EPL Masters IV",
-   "placar": "1-2",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
-  },
-  {
-   "inicio": "2026-12-22T13:00:00+00:00",
-   "a": "Yellow Submarine",
-   "b": "Team Spirit Academy",
-   "liga": "CIS Battle 5",
-   "placar": "2-0",
-   "motivo": "faltam 1 de 2 mapas na base (placar 2-0) — o conferente de ligas (OpenDota + Valve) busca na próxima rodada"
-  },
-  {
-   "inicio": "2026-12-22T13:25:00+00:00",
-   "a": "NS Club",
-   "b": "Koma Club",
-   "liga": "WINLINE Star Series Season 5",
-   "placar": "2-0",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe) (time que nunca apareceu na coleta: NS Club)"
-  },
-  {
    "inicio": "2026-12-22T16:00:00+00:00",
    "a": "Zero Tenacity",
    "b": "Team Synapse",
    "liga": "EPL Masters IV",
    "placar": "",
    "motivo": "a Liquipedia não tem placar desta série (provável W.O. ou adiada) — sem jogo para coletar"
-  },
-  {
-   "inicio": "2026-12-22T16:00:00+00:00",
-   "a": "Zero Tenacity",
-   "b": "Level UP",
-   "liga": "CIS Battle 5",
-   "placar": "2-0",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
-  },
-  {
-   "inicio": "2026-12-22T16:20:00+00:00",
-   "a": "NS Club",
-   "b": "Rostik999 Club",
-   "liga": "WINLINE Star Series Season 5",
-   "placar": "2-1",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe) (time que nunca apareceu na coleta: NS Club, Rostik999 Club)"
-  },
-  {
-   "inicio": "2026-12-22T16:25:00+00:00",
-   "a": "Gpk Team (1win Streamers League)",
-   "b": "Stray Team (1win Streamers League)",
-   "liga": "1w Streamers League 4",
-   "placar": "0-3",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
-  },
-  {
-   "inicio": "2026-12-22T19:10:00+00:00",
-   "a": "V",
-   "b": "Zero Tenacity",
-   "liga": "EPL Masters IV",
-   "placar": "2-0",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
-  },
-  {
-   "inicio": "2026-12-22T20:25:00+00:00",
-   "a": "Stariy Bog Club",
-   "b": "Stray Club",
-   "liga": "WINLINE Star Series Season 5",
-   "placar": "2-0",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe) (time que nunca apareceu na coleta: Stray Club)"
   }
  ],
  "com_outro_nome": [
@@ -847,7 +767,7 @@
    "b": "1w Team",
    "liga": "DreamLeague S30",
    "placar": "1-2",
-   "na_base": "PVISION x 1win",
+   "na_base": "PARIVISION x 1win",
    "nota": "'1w Team' está na base como '1win' (3 mapas, placar 1-2)"
   },
   {
@@ -991,7 +911,7 @@
    "b": "Level UP",
    "liga": "CIS Battle 5",
    "placar": "2-0",
-   "na_base": "Monaspa x LVL UP",
+   "na_base": "V x LVL UP",
    "nota": "'Level UP' está na base como 'LVL UP' (2 mapas, placar 2-0)"
   },
   {
@@ -1011,6 +931,42 @@
    "placar": "1-2",
    "na_base": "gpk Team x Stray228 Team",
    "nota": "'Stray Team (1win Streamers League)' está na base como 'Stray228 Team' (3 mapas, placar 1-2)"
+  },
+  {
+   "inicio": "2026-12-22T12:20:00+00:00",
+   "a": "Stray Team (1win Streamers League)",
+   "b": "Avice Team (1win Streamers League)",
+   "liga": "1w Streamers League 4",
+   "placar": "2-1",
+   "na_base": "avice Team x Stray228 Team",
+   "nota": "'Stray Team (1win Streamers League)' está na base como 'Stray228 Team' (3 mapas, placar 2-1)"
+  },
+  {
+   "inicio": "2026-12-22T16:00:00+00:00",
+   "a": "Zero Tenacity",
+   "b": "Level UP",
+   "liga": "CIS Battle 5",
+   "placar": "2-0",
+   "na_base": "Zero Tenacity x LVL UP",
+   "nota": "'Level UP' está na base como 'LVL UP' (2 mapas, placar 2-0)"
+  },
+  {
+   "inicio": "2026-12-22T16:20:00+00:00",
+   "a": "NS Club",
+   "b": "Rostik999 Club",
+   "liga": "WINLINE Star Series Season 5",
+   "placar": "2-1",
+   "na_base": "NS Club x Rostik Club",
+   "nota": "'Rostik999 Club' está na base como 'Rostik Club' (3 mapas, placar 2-1)"
+  },
+  {
+   "inicio": "2026-12-22T16:25:00+00:00",
+   "a": "Gpk Team (1win Streamers League)",
+   "b": "Stray Team (1win Streamers League)",
+   "liga": "1w Streamers League 4",
+   "placar": "0-3",
+   "na_base": "gpk Team x Stray228 Team",
+   "nota": "'Stray Team (1win Streamers League)' está na base como 'Stray228 Team' (3 mapas, placar 0-3)"
   }
  ]
 }
