@@ -1,8 +1,8 @@
 {
- "quando": "2026-12-23T06:31:28+00:00",
+ "quando": "2026-12-23T11:47:14+00:00",
  "fonte": "Liquipedia:Matches",
  "janela_dias": 21,
- "series_conferidas": 345,
+ "series_conferidas": 348,
  "faltando": [
   {
    "inicio": "2026-12-02T09:10:00+00:00",
@@ -434,7 +434,7 @@
    "b": "Argentina",
    "liga": "IESF WEC 2026",
    "placar": "1-0",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
+   "motivo": "não está na base: há mais de 7 dias a OpenDota não tem estas partidas (nem com pedido de processamento) e a Valve não entrega os detalhes — sem fonte gratuita"
   },
   {
    "inicio": "2026-12-16T07:30:00+00:00",
@@ -442,7 +442,7 @@
    "b": "Iran",
    "liga": "IESF WEC 2026",
    "placar": "0-1",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
+   "motivo": "não está na base: há mais de 7 dias a OpenDota não tem estas partidas (nem com pedido de processamento) e a Valve não entrega os detalhes — sem fonte gratuita"
   },
   {
    "inicio": "2026-12-16T09:40:00+00:00",
@@ -450,7 +450,7 @@
    "b": "Belarus",
    "liga": "IESF WEC 2026",
    "placar": "0-1",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
+   "motivo": "não está na base: há mais de 7 dias a OpenDota não tem estas partidas (nem com pedido de processamento) e a Valve não entrega os detalhes — sem fonte gratuita"
   },
   {
    "inicio": "2026-12-16T09:45:00+00:00",
@@ -458,7 +458,7 @@
    "b": "South Africa",
    "liga": "IESF WEC 2026",
    "placar": "0-1",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
+   "motivo": "não está na base: há mais de 7 dias a OpenDota não tem estas partidas (nem com pedido de processamento) e a Valve não entrega os detalhes — sem fonte gratuita"
   },
   {
    "inicio": "2026-12-16T12:10:00+00:00",
@@ -729,6 +729,30 @@
    "a": "Zero Tenacity",
    "b": "Team Synapse",
    "liga": "EPL Masters IV",
+   "placar": "",
+   "motivo": "a Liquipedia não tem placar desta série (provável W.O. ou adiada) — sem jogo para coletar"
+  },
+  {
+   "inicio": "2026-12-23T07:15:00+00:00",
+   "a": "Direborn Esports",
+   "b": "Execration",
+   "liga": "EPL World SEA S21",
+   "placar": "2-1",
+   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
+  },
+  {
+   "inicio": "2026-12-23T10:00:00+00:00",
+   "a": "Kalmychata",
+   "b": "Team Spirit Academy",
+   "liga": "EPL Masters IV",
+   "placar": "",
+   "motivo": "a Liquipedia não tem placar desta série (provável W.O. ou adiada) — sem jogo para coletar"
+  },
+  {
+   "inicio": "2026-12-23T10:00:00+00:00",
+   "a": "Cloud Rising",
+   "b": "Execration",
+   "liga": "EPL World SEA S21",
    "placar": "",
    "motivo": "a Liquipedia não tem placar desta série (provável W.O. ou adiada) — sem jogo para coletar"
   }
