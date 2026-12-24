@@ -1,33 +1,9 @@
 {
- "quando": "2026-12-24T00:29:04+00:00",
+ "quando": "2026-12-24T00:47:13+00:00",
  "fonte": "Liquipedia:Matches",
  "janela_dias": 21,
- "series_conferidas": 358,
+ "series_conferidas": 345,
  "faltando": [
-  {
-   "inicio": "2026-12-02T09:10:00+00:00",
-   "a": "Team Allied",
-   "b": "4ikibamboni",
-   "liga": "EPC Season 4",
-   "placar": "",
-   "motivo": "coletado, mas a liga está FORA DO MODELO por regra: liga de nível mais baixo: 33% de times profissionais (corte: 50%)"
-  },
-  {
-   "inicio": "2026-12-02T12:10:00+00:00",
-   "a": "Old blood",
-   "b": "Legends Gaming",
-   "liga": "EPC Season 4",
-   "placar": "1-2",
-   "motivo": "coletado, mas a liga está FORA DO MODELO por regra: liga de nível mais baixo: 33% de times profissionais (corte: 50%)"
-  },
-  {
-   "inicio": "2026-12-02T18:00:00+00:00",
-   "a": "Zero Tenacity",
-   "b": "Team Synapse",
-   "liga": "EPC Season 4",
-   "placar": "2-1",
-   "motivo": "coletado, mas a liga está FORA DO MODELO por regra: liga de nível mais baixo: 33% de times profissionais (corte: 50%)"
-  },
   {
    "inicio": "2026-12-03T12:00:00+00:00",
    "a": "Team Synapse",
@@ -671,15 +647,6 @@
  ],
  "com_outro_nome": [
   {
-   "inicio": "2026-12-02T14:25:00+00:00",
-   "a": "1w Team",
-   "b": "Froglings",
-   "liga": "DreamLeague S30",
-   "placar": "2-1",
-   "na_base": "Froglings x 1win",
-   "nota": "'1w Team' está na base como '1win' (3 mapas, placar 2-1)"
-  },
-  {
    "inicio": "2026-12-03T14:25:00+00:00",
    "a": "Natus Vincere",
    "b": "1w Team",
@@ -903,6 +870,15 @@
    "placar": "1-2",
    "na_base": "ggsel x LVL UP",
    "nota": "'Level UP' está na base como 'LVL UP' (3 mapas, placar 1-2)"
+  },
+  {
+   "inicio": "2026-12-23T19:40:00+00:00",
+   "a": "Cooman Club",
+   "b": "Rostik999 Club",
+   "liga": "WINLINE Star Series Season 5",
+   "placar": "0-2",
+   "na_base": "Cooman Club x Rostik Club",
+   "nota": "'Rostik999 Club' está na base como 'Rostik Club' (2 mapas, placar 0-2)"
   }
  ]
 }
