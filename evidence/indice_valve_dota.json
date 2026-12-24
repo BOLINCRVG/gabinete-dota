@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-24T00:09:21+00:00",
+ "quando": "2026-12-24T12:12:14+00:00",
  "janela_dias": 60,
  "fantasmas_fora_do_modelo": {
   "motivo": "sala sem jogo: 10+ min e 0 abates dos dois lados",
@@ -1171,7 +1171,7 @@
  },
  "como": "lista de cada liga ativa = OpenDota matchIds + Valve GetMatchHistory; detalhe na OpenDota",
  "ultima_rodada": {
-  "ligas": 28,
+  "ligas": 27,
   "so_opendota": 0,
   "so_valve": 0,
   "liga_sem_resposta": [],
