@@ -1,66 +1,16 @@
 {
- "coletado_em": "2026-12-24T15:54:37+00:00",
+ "coletado_em": "2026-12-24T19:38:56+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "partidas": [
   {
-   "time_a": "LEGION",
-   "time_b": "Yellow Submarine",
-   "inicio_utc": "2026-12-24 13:00:00+00",
-   "bo": 3,
-   "torneio": "EPL Masters IV",
-   "pagina": "EPL/Masters/4",
-   "terminado": false,
-   "placar": "1-1"
-  },
-  {
-   "time_a": "MODUS",
-   "time_b": "Ggsel",
-   "inicio_utc": "2026-12-24 14:00:00+00",
-   "bo": 3,
-   "torneio": "CIS Battle 5",
-   "pagina": "NarodCast/CIS Battle/5",
-   "terminado": false,
-   "placar": "1-0"
-  },
-  {
-   "time_a": "GPK Club",
-   "time_b": "Stray Club",
-   "inicio_utc": "2026-12-24 16:00:00+00",
-   "bo": 3,
-   "torneio": "WINLINE Star Series Season 5",
-   "pagina": "Winline Star Series/5",
-   "terminado": false,
-   "placar": ""
-  },
-  {
    "time_a": "Cooman Club",
    "time_b": "NS Club",
-   "inicio_utc": "2026-12-24 16:00:00+00",
+   "inicio_utc": "2026-12-24 16:20:00+00",
    "bo": 3,
    "torneio": "WINLINE Star Series Season 5",
    "pagina": "Winline Star Series/5",
    "terminado": false,
-   "placar": ""
-  },
-  {
-   "time_a": "Froglings",
-   "time_b": "Kalmychata",
-   "inicio_utc": "2026-12-24 16:30:00+00",
-   "bo": 3,
-   "torneio": "EPL Masters IV",
-   "pagina": "EPL/Masters/4",
-   "terminado": false,
-   "placar": ""
-  },
-  {
-   "time_a": "Zero Tenacity",
-   "time_b": "Legends Gaming",
-   "inicio_utc": "2026-12-24 17:00:00+00",
-   "bo": 3,
-   "torneio": "CIS Battle 5",
-   "pagina": "NarodCast/CIS Battle/5",
-   "terminado": false,
-   "placar": ""
+   "placar": "1-1"
   },
   {
    "time_a": "Natus Vincere",
@@ -70,7 +20,7 @@
    "torneio": "EPL Masters IV",
    "pagina": "EPL/Masters/4",
    "terminado": false,
-   "placar": ""
+   "placar": "0-0"
   },
   {
    "time_a": "Recrent Club",
@@ -80,7 +30,7 @@
    "torneio": "WINLINE Star Series Season 5",
    "pagina": "Winline Star Series/5",
    "terminado": false,
-   "placar": ""
+   "placar": "0-0"
   },
   {
    "time_a": "Yangon Galacticos",
@@ -109,6 +59,26 @@
    "bo": 3,
    "torneio": "CIS Battle 5",
    "pagina": "NarodCast/CIS Battle/5",
+   "terminado": false,
+   "placar": ""
+  },
+  {
+   "time_a": "V",
+   "time_b": "Yellow Submarine",
+   "inicio_utc": "2026-12-25 10:00:00+00",
+   "bo": 3,
+   "torneio": "EPL Masters IV",
+   "pagina": "EPL/Masters/4",
+   "terminado": false,
+   "placar": ""
+  },
+  {
+   "time_a": "RISE",
+   "time_b": "LEGION",
+   "inicio_utc": "2026-12-25 16:00:00+00",
+   "bo": 3,
+   "torneio": "EPL Masters IV",
+   "pagina": "EPL/Masters/4",
    "terminado": false,
    "placar": ""
   },
@@ -153,35 +123,45 @@
    "placar": ""
   },
   {
-   "time_a": "GPK Club",
-   "time_b": "Rostikfacekid Club",
-   "inicio_utc": "2026-12-24 13:30:00+00",
+   "time_a": "Zero Tenacity",
+   "time_b": "Legends Gaming",
+   "inicio_utc": "2026-12-24 17:00:00+00",
    "bo": 3,
-   "torneio": "WINLINE Star Series Season 5",
-   "pagina": "Winline Star Series/5",
+   "torneio": "CIS Battle 5",
+   "pagina": "NarodCast/CIS Battle/5",
    "terminado": true,
    "placar": "2-0"
   },
   {
-   "time_a": "Koma Club",
-   "time_b": "Cooman Club",
-   "inicio_utc": "2026-12-24 13:30:00+00",
-   "bo": 3,
-   "torneio": "WINLINE Star Series Season 5",
-   "pagina": "Winline Star Series/5",
-   "terminado": true,
-   "placar": "0-2"
-  },
-  {
-   "time_a": "RISE",
-   "time_b": "V",
-   "inicio_utc": "2026-12-24 10:00:00+00",
+   "time_a": "Froglings",
+   "time_b": "Kalmychata",
+   "inicio_utc": "2026-12-24 16:40:00+00",
    "bo": 3,
    "torneio": "EPL Masters IV",
    "pagina": "EPL/Masters/4",
    "terminado": true,
+   "placar": "0-2"
+  },
+  {
+   "time_a": "GPK Club",
+   "time_b": "Stray Club",
+   "inicio_utc": "2026-12-24 16:20:00+00",
+   "bo": 3,
+   "torneio": "WINLINE Star Series Season 5",
+   "pagina": "Winline Star Series/5",
+   "terminado": true,
+   "placar": "2-0"
+  },
+  {
+   "time_a": "MODUS",
+   "time_b": "Ggsel",
+   "inicio_utc": "2026-12-24 14:00:00+00",
+   "bo": 3,
+   "torneio": "CIS Battle 5",
+   "pagina": "NarodCast/CIS Battle/5",
+   "terminado": true,
    "placar": "2-0"
   }
  ],
- "jogos_na_pagina": 97
+ "jogos_na_pagina": 92
 }
