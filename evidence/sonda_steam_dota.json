@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-23T11:48:19+00:00",
+ "quando": "2026-12-23T23:53:13+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9162494278,
-  "data": "2026-12-22T21:43:59.000Z"
+  "match_id": 9163277319,
+  "data": "2026-12-23T10:48:23.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -28,20 +28,20 @@
  "GetMatchHistory_por_liga": {
   "20275": {
    "status": 200,
-   "partidas": 35,
-   "mais_novas_que_a_base": 7,
+   "partidas": 38,
+   "mais_novas_que_a_base": 11,
    "resultado": 1
   },
   "20277": {
    "status": 200,
    "partidas": 50,
-   "mais_novas_que_a_base": 3,
+   "mais_novas_que_a_base": 0,
    "resultado": 1
   },
   "19635": {
    "status": 200,
-   "partidas": 57,
-   "mais_novas_que_a_base": 3,
+   "partidas": 58,
+   "mais_novas_que_a_base": 7,
    "resultado": 1
   }
  },
@@ -68,8 +68,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 12,
-  "com_scoreboard": 12,
+  "jogos": 11,
+  "com_scoreboard": 10,
   "estrutura_jogo": {
    "players": [
     {
@@ -94,6 +94,12 @@
      "score": "int",
      "tower_state": "int",
      "barracks_state": "int",
+     "picks": [
+      "dict"
+     ],
+     "bans": [
+      "dict"
+     ],
      "players": [
       "dict"
      ]
@@ -102,53 +108,59 @@
      "score": "int",
      "tower_state": "int",
      "barracks_state": "int",
+     "picks": [
+      "dict"
+     ],
+     "bans": [
+      "dict"
+     ],
      "players": [
       "dict"
      ]
     }
    }
   },
-  "lidos_pelo_app": 6,
+  "lidos_pelo_app": 5,
   "exemplo_lido": {
-   "radiant": "大香蕉",
-   "dire": "要打就来",
+   "radiant": "",
+   "dire": "",
    "picks": [
     [
-     "93",
-     "36",
-     "136",
-     "90",
-     "30"
+     "126",
+     "59",
+     "98",
+     "21",
+     "111"
     ],
     [
-     "18",
-     "57",
-     "19",
-     "119",
-     "5"
+     "48",
+     "29",
+     "120",
+     "86",
+     "131"
     ]
    ],
    "bans": [
     [
-     "16",
-     "137",
-     "38",
-     "121",
-     "126",
+     "7",
+     "114",
+     "77",
+     "74",
      "60",
-     "77"
+     "12",
+     "89"
     ],
     [
-     "21",
-     "114",
-     "86",
-     "120",
-     "79",
-     "76",
-     "39"
+     "97",
+     "80",
+     "38",
+     "16",
+     "61",
+     "93",
+     "145"
     ]
    ],
-   "duracao": 1867.36669921875
+   "duracao": 1604.566650390625
   }
  }
 }
