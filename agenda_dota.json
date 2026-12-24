@@ -1,27 +1,7 @@
 {
- "coletado_em": "2026-12-24T11:54:31+00:00",
+ "coletado_em": "2026-12-24T14:26:55+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "partidas": [
-  {
-   "time_a": "RISE",
-   "time_b": "V",
-   "inicio_utc": "2026-12-24 10:05:00+00",
-   "bo": 3,
-   "torneio": "EPL Masters IV",
-   "pagina": "EPL/Masters/4",
-   "terminado": false,
-   "placar": "1-0"
-  },
-  {
-   "time_a": "Yellow Submarine",
-   "time_b": "4Pirates",
-   "inicio_utc": "2026-12-24 12:00:00+00",
-   "bo": 3,
-   "torneio": "CIS Battle 5",
-   "pagina": "NarodCast/CIS Battle/5",
-   "terminado": false,
-   "placar": ""
-  },
   {
    "time_a": "LEGION",
    "time_b": "Yellow Submarine",
@@ -30,27 +10,27 @@
    "torneio": "EPL Masters IV",
    "pagina": "EPL/Masters/4",
    "terminado": false,
-   "placar": ""
+   "placar": "0-1"
   },
   {
    "time_a": "GPK Club",
    "time_b": "Rostikfacekid Club",
-   "inicio_utc": "2026-12-24 13:00:00+00",
+   "inicio_utc": "2026-12-24 13:30:00+00",
    "bo": 3,
    "torneio": "WINLINE Star Series Season 5",
    "pagina": "Winline Star Series/5",
    "terminado": false,
-   "placar": ""
+   "placar": "1-0"
   },
   {
    "time_a": "Koma Club",
    "time_b": "Cooman Club",
-   "inicio_utc": "2026-12-24 13:00:00+00",
+   "inicio_utc": "2026-12-24 13:30:00+00",
    "bo": 3,
    "torneio": "WINLINE Star Series Season 5",
    "pagina": "Winline Star Series/5",
    "terminado": false,
-   "placar": ""
+   "placar": "0-0"
   },
   {
    "time_a": "MODUS",
@@ -60,7 +40,7 @@
    "torneio": "CIS Battle 5",
    "pagina": "NarodCast/CIS Battle/5",
    "terminado": false,
-   "placar": ""
+   "placar": "0-0"
   },
   {
    "time_a": "Froglings",
@@ -153,6 +133,16 @@
    "placar": ""
   },
   {
+   "time_a": "Yellow Submarine",
+   "time_b": "4Pirates",
+   "inicio_utc": "2026-12-25 16:00:00+00",
+   "bo": 3,
+   "torneio": "CIS Battle 5",
+   "pagina": "NarodCast/CIS Battle/5",
+   "terminado": false,
+   "placar": ""
+  },
+  {
    "time_a": "Zero Tenacity",
    "time_b": "Monaspa",
    "inicio_utc": "2026-12-25 17:00:00+00",
@@ -183,15 +173,15 @@
    "placar": ""
   },
   {
-   "time_a": "Team Spirit Academy",
-   "time_b": "4Pirates",
-   "inicio_utc": "2026-12-24 08:00:00+00",
+   "time_a": "RISE",
+   "time_b": "V",
+   "inicio_utc": "2026-12-24 10:00:00+00",
    "bo": 3,
-   "torneio": "CIS Battle 5",
-   "pagina": "NarodCast/CIS Battle/5",
+   "torneio": "EPL Masters IV",
+   "pagina": "EPL/Masters/4",
    "terminado": true,
-   "placar": "1-2"
+   "placar": "2-0"
   }
  ],
- "jogos_na_pagina": 100
+ "jogos_na_pagina": 99
 }
