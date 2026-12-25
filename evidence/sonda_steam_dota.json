@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-24T23:49:43+00:00",
+ "quando": "2026-12-25T11:46:49+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9165388931,
-  "data": "2026-12-24T11:05:10.000Z"
+  "match_id": 9166522313,
+  "data": "2026-12-24T20:19:55.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -29,19 +29,19 @@
   "20275": {
    "status": 200,
    "partidas": 39,
-   "mais_novas_que_a_base": 10,
+   "mais_novas_que_a_base": 7,
    "resultado": 1
   },
   "19635": {
    "status": 200,
-   "partidas": 59,
-   "mais_novas_que_a_base": 4,
+   "partidas": 58,
+   "mais_novas_que_a_base": 2,
    "resultado": 1
   },
   "20212": {
    "status": 200,
    "partidas": 58,
-   "mais_novas_que_a_base": 5,
+   "mais_novas_que_a_base": 0,
    "resultado": 1
   }
  },
@@ -69,7 +69,7 @@
  "GetLiveLeagueGames": {
   "status": 200,
   "jogos": 11,
-  "com_scoreboard": 10,
+  "com_scoreboard": 9,
   "estrutura_jogo": {
    "players": [
     {
@@ -78,18 +78,6 @@
      "team": "int"
     }
    ],
-   "radiant_team": {
-    "team_name": "str",
-    "team_id": "int",
-    "team_logo": "int",
-    "complete": "bool"
-   },
-   "dire_team": {
-    "team_name": "str",
-    "team_id": "int",
-    "team_logo": "int",
-    "complete": "bool"
-   },
    "lobby_id": "int",
    "match_id": "int",
    "spectators": "int",
@@ -138,47 +126,47 @@
     }
    }
   },
-  "lidos_pelo_app": 7,
+  "lidos_pelo_app": 6,
   "exemplo_lido": {
-   "radiant": "HELLBEAR HEROES",
-   "dire": "Vitality Warriors",
+   "radiant": "",
+   "dire": "",
    "picks": [
     [
-     "16",
-     "36",
-     "87",
-     "26",
-     "11"
+     "86",
+     "102",
+     "38",
+     "57",
+     "39"
     ],
     [
-     "108",
-     "21",
-     "45",
-     "86",
-     "107"
+     "31",
+     "65",
+     "7",
+     "18",
+     "135"
     ]
    ],
    "bans": [
     [
-     "65",
-     "43",
-     "136",
-     "120",
-     "90",
-     "97",
-     "91"
+     "33",
+     "137",
+     "62",
+     "121",
+     "71",
+     "36",
+     "69"
     ],
     [
-     "66",
-     "55",
-     "5",
+     "58",
+     "123",
+     "14",
+     "16",
      "119",
-     "102",
-     "4",
-     "54"
+     "8",
+     "20"
     ]
    ],
-   "duracao": 254.16668701171875
+   "duracao": 240.20001220703125
   }
  }
 }
