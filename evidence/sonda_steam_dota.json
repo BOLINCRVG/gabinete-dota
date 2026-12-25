@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-24T11:55:52+00:00",
+ "quando": "2026-12-24T23:49:43+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9164648984,
-  "data": "2026-12-23T22:40:10.000Z"
+  "match_id": 9165388931,
+  "data": "2026-12-24T11:05:10.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -28,20 +28,20 @@
  "GetMatchHistory_por_liga": {
   "20275": {
    "status": 200,
-   "partidas": 33,
-   "mais_novas_que_a_base": 7,
-   "resultado": 1
-  },
-  "20277": {
-   "status": 200,
-   "partidas": 50,
-   "mais_novas_que_a_base": 0,
+   "partidas": 39,
+   "mais_novas_que_a_base": 10,
    "resultado": 1
   },
   "19635": {
    "status": 200,
    "partidas": 59,
-   "mais_novas_que_a_base": 3,
+   "mais_novas_que_a_base": 4,
+   "resultado": 1
+  },
+  "20212": {
+   "status": 200,
+   "partidas": 58,
+   "mais_novas_que_a_base": 5,
    "resultado": 1
   }
  },
@@ -68,8 +68,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 18,
-  "com_scoreboard": 18,
+  "jogos": 11,
+  "com_scoreboard": 10,
   "estrutura_jogo": {
    "players": [
     {
@@ -138,47 +138,47 @@
     }
    }
   },
-  "lidos_pelo_app": 11,
+  "lidos_pelo_app": 7,
   "exemplo_lido": {
-   "radiant": "Celestials",
-   "dire": "Nethercore",
+   "radiant": "HELLBEAR HEROES",
+   "dire": "Vitality Warriors",
    "picks": [
     [
-     "62",
-     "13",
-     "126",
-     "112",
-     "29"
+     "16",
+     "36",
+     "87",
+     "26",
+     "11"
     ],
     [
-     "66",
-     "19",
-     "47",
-     "78",
-     "131"
+     "108",
+     "21",
+     "45",
+     "86",
+     "107"
     ]
    ],
    "bans": [
     [
-     "120",
      "65",
-     "58",
-     "114",
-     "121",
-     "1",
-     "15"
+     "43",
+     "136",
+     "120",
+     "90",
+     "97",
+     "91"
     ],
     [
-     "7",
-     "16",
-     "79",
-     "77",
-     "93",
-     "23",
-     "17"
+     "66",
+     "55",
+     "5",
+     "119",
+     "102",
+     "4",
+     "54"
     ]
    ],
-   "duracao": 33.8333740234375
+   "duracao": 254.16668701171875
   }
  }
 }
