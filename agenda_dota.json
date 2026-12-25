@@ -1,56 +1,26 @@
 {
- "coletado_em": "2026-12-25T02:44:51+00:00",
+ "coletado_em": "2026-12-25T14:20:30+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "partidas": [
   {
-   "time_a": "Yangon Galacticos",
-   "time_b": "Cloud Rising",
-   "inicio_utc": "2026-12-25 04:00:00+00",
+   "time_a": "RyVex Esports",
+   "time_b": "Resp Gaming",
+   "inicio_utc": "2026-12-25 11:35:00+00",
    "bo": 3,
    "torneio": "EPL World SEA S21",
    "pagina": "EPL/World Series/Southeast Asia/21",
    "terminado": false,
-   "placar": ""
-  },
-  {
-   "time_a": "Direborn Esports",
-   "time_b": "RyVex Esports",
-   "inicio_utc": "2026-12-25 07:00:00+00",
-   "bo": 3,
-   "torneio": "EPL World SEA S21",
-   "pagina": "EPL/World Series/Southeast Asia/21",
-   "terminado": false,
-   "placar": ""
-  },
-  {
-   "time_a": "Team Spirit Academy",
-   "time_b": "Ggsel",
-   "inicio_utc": "2026-12-25 08:00:00+00",
-   "bo": 3,
-   "torneio": "CIS Battle 5",
-   "pagina": "NarodCast/CIS Battle/5",
-   "terminado": false,
-   "placar": ""
-  },
-  {
-   "time_a": "RISE",
-   "time_b": "LEGION",
-   "inicio_utc": "2026-12-25 10:00:00+00",
-   "bo": 3,
-   "torneio": "EPL Masters IV",
-   "pagina": "EPL/Masters/4",
-   "terminado": false,
-   "placar": ""
+   "placar": "1-1"
   },
   {
    "time_a": "V",
    "time_b": "Yellow Submarine",
-   "inicio_utc": "2026-12-25 13:00:00+00",
+   "inicio_utc": "2026-12-25 13:05:00+00",
    "bo": 3,
    "torneio": "EPL Masters IV",
    "pagina": "EPL/Masters/4",
    "terminado": false,
-   "placar": ""
+   "placar": "0-1"
   },
   {
    "time_a": "Kalmychata",
@@ -94,11 +64,31 @@
   },
   {
    "time_a": "Cloud Rising",
+   "time_b": "Execration",
+   "inicio_utc": "2026-12-26 04:00:00+00",
+   "bo": 3,
+   "torneio": "EPL World SEA S21",
+   "pagina": "EPL/World Series/Southeast Asia/21",
+   "terminado": false,
+   "placar": ""
+  },
+  {
+   "time_a": "Cloud Rising",
    "time_b": "Team Resilience",
    "inicio_utc": "2026-12-26 05:00:00+00",
    "bo": 3,
    "torneio": "ESL Challenger CN S4",
    "pagina": "ESL/Challenger China/4",
+   "terminado": false,
+   "placar": ""
+  },
+  {
+   "time_a": "Direborn Esports",
+   "time_b": "Yangon Galacticos",
+   "inicio_utc": "2026-12-26 07:00:00+00",
+   "bo": 3,
+   "torneio": "EPL World SEA S21",
+   "pagina": "EPL/World Series/Southeast Asia/21",
    "terminado": false,
    "placar": ""
   },
@@ -111,7 +101,27 @@
    "pagina": "ESL/Challenger China/4",
    "terminado": false,
    "placar": ""
+  },
+  {
+   "time_a": "Yellow Submarine",
+   "time_b": "Level UP",
+   "inicio_utc": "2026-12-25 11:00:00+00",
+   "bo": null,
+   "torneio": "CIS Battle 5",
+   "pagina": "NarodCast/CIS Battle/5",
+   "terminado": true,
+   "placar": ""
+  },
+  {
+   "time_a": "RISE",
+   "time_b": "LEGION",
+   "inicio_utc": "2026-12-25 10:05:00+00",
+   "bo": 3,
+   "torneio": "EPL Masters IV",
+   "pagina": "EPL/Masters/4",
+   "terminado": true,
+   "placar": "0-2"
   }
  ],
- "jogos_na_pagina": 89
+ "jogos_na_pagina": 85
 }
