@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-25T14:20:30+00:00",
+ "atualizado_em": "2026-12-25T16:50:25+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
   {
@@ -3774,6 +3774,17 @@
   {
    "time_a": "Direborn Esports",
    "time_b": "RyVex Esports",
+   "inicio_utc": "2026-12-25 08:00:00+00",
+   "bo": 3,
+   "torneio": "EPL World SEA S21",
+   "pagina": "EPL/World Series/Southeast Asia/21",
+   "terminado": true,
+   "placar": "2-1",
+   "leitor": 2
+  },
+  {
+   "time_a": "Direborn Esports",
+   "time_b": "RyVex Esports",
    "inicio_utc": "2026-12-25 08:05:00+00",
    "bo": 3,
    "torneio": "EPL World SEA S21",
@@ -3796,6 +3807,17 @@
   {
    "time_a": "RISE",
    "time_b": "LEGION",
+   "inicio_utc": "2026-12-25 10:00:00+00",
+   "bo": 3,
+   "torneio": "EPL Masters IV",
+   "pagina": "EPL/Masters/4",
+   "terminado": true,
+   "placar": "0-2",
+   "leitor": 2
+  },
+  {
+   "time_a": "RISE",
+   "time_b": "LEGION",
    "inicio_utc": "2026-12-25 10:05:00+00",
    "bo": 3,
    "torneio": "EPL Masters IV",
@@ -3813,6 +3835,50 @@
    "pagina": "NarodCast/CIS Battle/5",
    "terminado": true,
    "placar": "",
+   "leitor": 2
+  },
+  {
+   "time_a": "RyVex Esports",
+   "time_b": "Resp Gaming",
+   "inicio_utc": "2026-12-25 11:30:00+00",
+   "bo": 3,
+   "torneio": "EPL World SEA S21",
+   "pagina": "EPL/World Series/Southeast Asia/21",
+   "terminado": true,
+   "placar": "2-1",
+   "leitor": 2
+  },
+  {
+   "time_a": "V",
+   "time_b": "Yellow Submarine",
+   "inicio_utc": "2026-12-25 13:00:00+00",
+   "bo": 3,
+   "torneio": "EPL Masters IV",
+   "pagina": "EPL/Masters/4",
+   "terminado": true,
+   "placar": "0-2",
+   "leitor": 2
+  },
+  {
+   "time_a": "NS Club",
+   "time_b": "GPK Club",
+   "inicio_utc": "2026-12-25 13:20:00+00",
+   "bo": 3,
+   "torneio": "WINLINE Star Series Season 5",
+   "pagina": "Winline Star Series/5",
+   "terminado": true,
+   "placar": "0-2",
+   "leitor": 2
+  },
+  {
+   "time_a": "Stariy Bog Club",
+   "time_b": "Daxak Club",
+   "inicio_utc": "2026-12-25 13:30:00+00",
+   "bo": 3,
+   "torneio": "WINLINE Star Series Season 5",
+   "pagina": "Winline Star Series/5",
+   "terminado": true,
+   "placar": "0-2",
    "leitor": 2
   }
  ]

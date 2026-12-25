@@ -1,27 +1,7 @@
 {
- "coletado_em": "2026-12-25T14:20:30+00:00",
+ "coletado_em": "2026-12-25T16:50:25+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "partidas": [
-  {
-   "time_a": "RyVex Esports",
-   "time_b": "Resp Gaming",
-   "inicio_utc": "2026-12-25 11:35:00+00",
-   "bo": 3,
-   "torneio": "EPL World SEA S21",
-   "pagina": "EPL/World Series/Southeast Asia/21",
-   "terminado": false,
-   "placar": "1-1"
-  },
-  {
-   "time_a": "V",
-   "time_b": "Yellow Submarine",
-   "inicio_utc": "2026-12-25 13:05:00+00",
-   "bo": 3,
-   "torneio": "EPL Masters IV",
-   "pagina": "EPL/Masters/4",
-   "terminado": false,
-   "placar": "0-1"
-  },
   {
    "time_a": "Kalmychata",
    "time_b": "Natus Vincere",
@@ -30,7 +10,7 @@
    "torneio": "EPL Masters IV",
    "pagina": "EPL/Masters/4",
    "terminado": false,
-   "placar": ""
+   "placar": "0-0"
   },
   {
    "time_a": "Yellow Submarine",
@@ -39,6 +19,16 @@
    "bo": 3,
    "torneio": "CIS Battle 5",
    "pagina": "NarodCast/CIS Battle/5",
+   "terminado": false,
+   "placar": "0-0"
+  },
+  {
+   "time_a": "NS Club",
+   "time_b": "Rostik999 Club",
+   "inicio_utc": "2026-12-25 16:00:00+00",
+   "bo": 3,
+   "torneio": "WINLINE Star Series Season 5",
+   "pagina": "Winline Star Series/5",
    "terminado": false,
    "placar": ""
   },
@@ -63,8 +53,18 @@
    "placar": ""
   },
   {
-   "time_a": "Cloud Rising",
-   "time_b": "Execration",
+   "time_a": "Stariy Bog Club",
+   "time_b": "Rostikfacekid Club",
+   "inicio_utc": "2026-12-25 19:00:00+00",
+   "bo": 3,
+   "torneio": "WINLINE Star Series Season 5",
+   "pagina": "Winline Star Series/5",
+   "terminado": false,
+   "placar": ""
+  },
+  {
+   "time_a": "Direborn Esports",
+   "time_b": "Yangon Galacticos",
    "inicio_utc": "2026-12-26 04:00:00+00",
    "bo": 3,
    "torneio": "EPL World SEA S21",
@@ -83,12 +83,22 @@
    "placar": ""
   },
   {
-   "time_a": "Direborn Esports",
-   "time_b": "Yangon Galacticos",
+   "time_a": "Cloud Rising",
+   "time_b": "Execration",
    "inicio_utc": "2026-12-26 07:00:00+00",
    "bo": 3,
    "torneio": "EPL World SEA S21",
    "pagina": "EPL/World Series/Southeast Asia/21",
+   "terminado": false,
+   "placar": ""
+  },
+  {
+   "time_a": "Legends Gaming",
+   "time_b": "Monaspa",
+   "inicio_utc": "2026-12-26 08:00:00+00",
+   "bo": 3,
+   "torneio": "CIS Battle 5",
+   "pagina": "NarodCast/CIS Battle/5",
    "terminado": false,
    "placar": ""
   },
@@ -103,6 +113,46 @@
    "placar": ""
   },
   {
+   "time_a": "Stariy Bog Club",
+   "time_b": "Daxak Club",
+   "inicio_utc": "2026-12-25 13:30:00+00",
+   "bo": 3,
+   "torneio": "WINLINE Star Series Season 5",
+   "pagina": "Winline Star Series/5",
+   "terminado": true,
+   "placar": "0-2"
+  },
+  {
+   "time_a": "NS Club",
+   "time_b": "GPK Club",
+   "inicio_utc": "2026-12-25 13:20:00+00",
+   "bo": 3,
+   "torneio": "WINLINE Star Series Season 5",
+   "pagina": "Winline Star Series/5",
+   "terminado": true,
+   "placar": "0-2"
+  },
+  {
+   "time_a": "V",
+   "time_b": "Yellow Submarine",
+   "inicio_utc": "2026-12-25 13:00:00+00",
+   "bo": 3,
+   "torneio": "EPL Masters IV",
+   "pagina": "EPL/Masters/4",
+   "terminado": true,
+   "placar": "0-2"
+  },
+  {
+   "time_a": "RyVex Esports",
+   "time_b": "Resp Gaming",
+   "inicio_utc": "2026-12-25 11:30:00+00",
+   "bo": 3,
+   "torneio": "EPL World SEA S21",
+   "pagina": "EPL/World Series/Southeast Asia/21",
+   "terminado": true,
+   "placar": "2-1"
+  },
+  {
    "time_a": "Yellow Submarine",
    "time_b": "Level UP",
    "inicio_utc": "2026-12-25 11:00:00+00",
@@ -111,16 +161,6 @@
    "pagina": "NarodCast/CIS Battle/5",
    "terminado": true,
    "placar": ""
-  },
-  {
-   "time_a": "RISE",
-   "time_b": "LEGION",
-   "inicio_utc": "2026-12-25 10:05:00+00",
-   "bo": 3,
-   "torneio": "EPL Masters IV",
-   "pagina": "EPL/Masters/4",
-   "terminado": true,
-   "placar": "0-2"
   }
  ],
  "jogos_na_pagina": 85
