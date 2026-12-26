@@ -1,84 +1,16 @@
 {
- "coletado_em": "2026-12-26T16:37:55+00:00",
+ "coletado_em": "2026-12-26T18:29:31+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=102366",
  "partidas": [
   {
-   "time_a": "MODUS",
-   "time_b": "ggsel",
-   "p_a": 0.945,
-   "p_b": 0.055,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 9676.00257501,
-   "volume": 898.572593,
-   "bo": 3,
-   "torneio": "CIS Battle Playoffs",
-   "inicio_utc": "2026-12-26 17:00:00+00",
-   "evento": "dota2-modus-ggs-2026-12-26",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "mapa": 1,
-     "linha": null,
-     "lados": [
-      "MODUS",
-      "ggsel"
-     ],
-     "p1": 0.88,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.04,
-     "liquidez": 5345.1779271
-    },
-    {
-     "tipo": "child_moneyline",
-     "mapa": 2,
-     "linha": null,
-     "lados": [
-      "MODUS",
-      "ggsel"
-     ],
-     "p1": 0.86,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.08,
-     "liquidez": 1921.5368
-    },
-    {
-     "tipo": "totals",
-     "mapa": 0,
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.21,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.04,
-     "liquidez": 449.5006
-    },
-    {
-     "tipo": "map_handicap",
-     "mapa": 0,
-     "linha": -1.5,
-     "lados": [
-      "MODUS",
-      "ggsel"
-     ],
-     "p1": 0.79,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.02,
-     "liquidez": 4361.13457548
-    }
-   ]
-  },
-  {
    "time_a": "Xtreme Gaming",
    "time_b": "Team Tidebound",
-   "p_a": 0.845,
-   "p_b": 0.155,
+   "p_a": 0.855,
+   "p_b": 0.145,
    "fonte_preco": "meio_do_livro",
    "spread": 0.03,
-   "liquidez": 1715.66069209,
-   "volume": 6.509485,
+   "liquidez": 4894.7803,
+   "volume": 1242.509485,
    "bo": 5,
    "torneio": "ESL Challenger China Playoffs",
    "inicio_utc": "2026-12-27 09:00:00+00",
@@ -92,10 +24,10 @@
       "Xtreme Gaming",
       "Team Tidebound"
      ],
-     "p1": 0.69,
+     "p1": 0.66,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.26,
-     "liquidez": 456.8734
+     "spread": 0.42,
+     "liquidez": 954.6858
     },
     {
      "tipo": "child_moneyline",
@@ -105,10 +37,10 @@
       "Xtreme Gaming",
       "Team Tidebound"
      ],
-     "p1": 0.605,
+     "p1": 0.705,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.43,
-     "liquidez": 189.2851
+     "spread": 0.21,
+     "liquidez": 224.2298
     },
     {
      "tipo": "child_moneyline",
@@ -118,10 +50,10 @@
       "Xtreme Gaming",
       "Team Tidebound"
      ],
-     "p1": 0.605,
+     "p1": 0.7,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.43,
-     "liquidez": 129.0361
+     "spread": 0.2,
+     "liquidez": 170.1339
     },
     {
      "tipo": "totals",
@@ -131,10 +63,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.61,
+     "p1": 0.625,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.32,
-     "liquidez": 116.5749
+     "spread": 0.27,
+     "liquidez": 111.6362
     },
     {
      "tipo": "totals",
@@ -144,10 +76,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.31,
+     "p1": 0.305,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.34,
-     "liquidez": 95.4974
+     "spread": 0.29,
+     "liquidez": 93.5585
     },
     {
      "tipo": "map_handicap",
@@ -157,10 +89,10 @@
       "Xtreme Gaming",
       "Team Tidebound"
      ],
-     "p1": 0.55,
+     "p1": 0.58,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.4,
-     "liquidez": 152.0867
+     "spread": 0.52,
+     "liquidez": 122.2128
     },
     {
      "tipo": "map_handicap",
@@ -170,10 +102,10 @@
       "Xtreme Gaming",
       "Team Tidebound"
      ],
-     "p1": 0.385,
+     "p1": 0.305,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.65,
-     "liquidez": 36.9846
+     "spread": 0.49,
+     "liquidez": 57.9505
     }
    ]
   }
