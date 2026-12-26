@@ -1,66 +1,26 @@
 {
- "coletado_em": "2026-12-26T09:03:09+00:00",
+ "coletado_em": "2026-12-26T13:47:21+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "partidas": [
   {
-   "time_a": "Legends Gaming",
-   "time_b": "Monaspa",
-   "inicio_utc": "2026-12-26 08:00:00+00",
-   "bo": 3,
-   "torneio": "CIS Battle 5",
-   "pagina": "NarodCast/CIS Battle/5",
-   "terminado": false,
-   "placar": ""
-  },
-  {
-   "time_a": "Xtreme Gaming",
-   "time_b": "Team Tidebound",
-   "inicio_utc": "2026-12-26 08:30:00+00",
+   "time_a": "Team Tidebound",
+   "time_b": "Team Resilience",
+   "inicio_utc": "2026-12-26 11:35:00+00",
    "bo": 3,
    "torneio": "ESL Challenger CN S4",
    "pagina": "ESL/Challenger China/4",
    "terminado": false,
-   "placar": ""
-  },
-  {
-   "time_a": "RISE",
-   "time_b": "Froglings",
-   "inicio_utc": "2026-12-26 10:00:00+00",
-   "bo": 3,
-   "torneio": "EPL Masters IV",
-   "pagina": "EPL/Masters/4",
-   "terminado": false,
-   "placar": ""
-  },
-  {
-   "time_a": "RyVex Esports",
-   "time_b": "Execration",
-   "inicio_utc": "2026-12-26 10:00:00+00",
-   "bo": 3,
-   "torneio": "EPL World SEA S21",
-   "pagina": "EPL/World Series/Southeast Asia/21",
-   "terminado": false,
-   "placar": ""
+   "placar": "1-0"
   },
   {
    "time_a": "Yellow Submarine",
    "time_b": "4Pirates",
-   "inicio_utc": "2026-12-26 11:00:00+00",
+   "inicio_utc": "2026-12-26 11:55:00+00",
    "bo": 3,
    "torneio": "CIS Battle 5",
    "pagina": "NarodCast/CIS Battle/5",
    "terminado": false,
-   "placar": ""
-  },
-  {
-   "time_a": "LEGION",
-   "time_b": "Natus Vincere",
-   "inicio_utc": "2026-12-26 13:00:00+00",
-   "bo": 3,
-   "torneio": "EPL Masters IV",
-   "pagina": "EPL/Masters/4",
-   "terminado": false,
-   "placar": ""
+   "placar": "1-0"
   },
   {
    "time_a": "Daxak Club",
@@ -69,6 +29,16 @@
    "bo": 3,
    "torneio": "WINLINE Star Series Season 5",
    "pagina": "Winline Star Series/5",
+   "terminado": false,
+   "placar": "0-0"
+  },
+  {
+   "time_a": "LEGION",
+   "time_b": "Natus Vincere",
+   "inicio_utc": "2026-12-26 14:00:00+00",
+   "bo": 3,
+   "torneio": "EPL Masters IV",
+   "pagina": "EPL/Masters/4",
    "terminado": false,
    "placar": ""
   },
@@ -100,7 +70,7 @@
    "torneio": "WINLINE Star Series Season 5",
    "pagina": "Winline Star Series/5",
    "terminado": false,
-   "placar": ""
+   "placar": "0-1"
   },
   {
    "time_a": "MODUS",
@@ -113,35 +83,55 @@
    "placar": ""
   },
   {
-   "time_a": "Cloud Rising",
-   "time_b": "Execration",
-   "inicio_utc": "2026-12-26 07:00:00+00",
-   "bo": null,
+   "time_a": "Yangon Galacticos",
+   "time_b": "RyVex Esports",
+   "inicio_utc": "2026-12-27 04:00:00+00",
+   "bo": 3,
    "torneio": "EPL World SEA S21",
    "pagina": "EPL/World Series/Southeast Asia/21",
-   "terminado": true,
+   "terminado": false,
    "placar": ""
   },
   {
-   "time_a": "Cloud Rising",
-   "time_b": "Team Resilience",
-   "inicio_utc": "2026-12-26 05:00:00+00",
+   "time_a": "RyVex Esports",
+   "time_b": "Execration",
+   "inicio_utc": "2026-12-26 10:05:00+00",
+   "bo": 3,
+   "torneio": "EPL World SEA S21",
+   "pagina": "EPL/World Series/Southeast Asia/21",
+   "terminado": true,
+   "placar": "2-1"
+  },
+  {
+   "time_a": "RISE",
+   "time_b": "Froglings",
+   "inicio_utc": "2026-12-26 10:00:00+00",
+   "bo": 3,
+   "torneio": "EPL Masters IV",
+   "pagina": "EPL/Masters/4",
+   "terminado": true,
+   "placar": "2-1"
+  },
+  {
+   "time_a": "Xtreme Gaming",
+   "time_b": "Team Tidebound",
+   "inicio_utc": "2026-12-26 08:45:00+00",
    "bo": 3,
    "torneio": "ESL Challenger CN S4",
    "pagina": "ESL/Challenger China/4",
    "terminado": true,
-   "placar": "1-2"
+   "placar": "2-0"
   },
   {
-   "time_a": "Direborn Esports",
-   "time_b": "Yangon Galacticos",
-   "inicio_utc": "2026-12-26 04:15:00+00",
+   "time_a": "Legends Gaming",
+   "time_b": "Monaspa",
+   "inicio_utc": "2026-12-26 08:05:00+00",
    "bo": 3,
-   "torneio": "EPL World SEA S21",
-   "pagina": "EPL/World Series/Southeast Asia/21",
+   "torneio": "CIS Battle 5",
+   "pagina": "NarodCast/CIS Battle/5",
    "terminado": true,
-   "placar": "2-0"
+   "placar": "2-1"
   }
  ],
- "jogos_na_pagina": 80
+ "jogos_na_pagina": 76
 }
