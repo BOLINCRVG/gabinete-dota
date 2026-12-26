@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-25T11:46:49+00:00",
+ "quando": "2026-12-25T23:33:33+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9166522313,
-  "data": "2026-12-24T20:19:55.000Z"
+  "match_id": 9167394538,
+  "data": "2026-12-25T10:06:47.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -28,20 +28,20 @@
  "GetMatchHistory_por_liga": {
   "20275": {
    "status": 200,
-   "partidas": 39,
-   "mais_novas_que_a_base": 7,
+   "partidas": 38,
+   "mais_novas_que_a_base": 11,
+   "resultado": 1
+  },
+  "20277": {
+   "status": 200,
+   "partidas": 50,
+   "mais_novas_que_a_base": 3,
    "resultado": 1
   },
   "19635": {
    "status": 200,
-   "partidas": 58,
-   "mais_novas_que_a_base": 2,
-   "resultado": 1
-  },
-  "20212": {
-   "status": 200,
-   "partidas": 58,
-   "mais_novas_que_a_base": 0,
+   "partidas": 59,
+   "mais_novas_que_a_base": 5,
    "resultado": 1
   }
  },
@@ -68,8 +68,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 11,
-  "com_scoreboard": 9,
+  "jogos": 10,
+  "com_scoreboard": 10,
   "estrutura_jogo": {
    "players": [
     {
@@ -78,6 +78,18 @@
      "team": "int"
     }
    ],
+   "radiant_team": {
+    "team_name": "str",
+    "team_id": "int",
+    "team_logo": "int",
+    "complete": "bool"
+   },
+   "dire_team": {
+    "team_name": "str",
+    "team_id": "int",
+    "team_logo": "int",
+    "complete": "bool"
+   },
    "lobby_id": "int",
    "match_id": "int",
    "spectators": "int",
@@ -88,7 +100,7 @@
    "dire_series_wins": "int",
    "series_type": "int",
    "scoreboard": {
-    "duration": "float",
+    "duration": "int",
     "roshan_respawn_timer": "int",
     "radiant": {
      "score": "int",
@@ -101,9 +113,6 @@
       "dict"
      ],
      "players": [
-      "dict"
-     ],
-     "abilities": [
       "dict"
      ]
     },
@@ -119,54 +128,43 @@
      ],
      "players": [
       "dict"
-     ],
-     "abilities": [
-      "dict"
      ]
     }
    }
   },
-  "lidos_pelo_app": 6,
+  "lidos_pelo_app": 5,
   "exemplo_lido": {
    "radiant": "",
    "dire": "",
    "picks": [
     [
-     "86",
-     "102",
-     "38",
-     "57",
-     "39"
+     "73",
+     "16",
+     "58",
+     "79",
+     "131"
     ],
     [
-     "31",
-     "65",
+     "53",
+     "38",
      "7",
-     "18",
-     "135"
+     "30",
+     "123"
     ]
    ],
    "bans": [
     [
-     "33",
-     "137",
-     "62",
-     "121",
-     "71",
-     "36",
-     "69"
+     "12",
+     "89",
+     "91"
     ],
     [
-     "58",
-     "123",
-     "14",
-     "16",
-     "119",
-     "8",
-     "20"
+     "19",
+     "11",
+     "94"
     ]
    ],
-   "duracao": 240.20001220703125
+   "duracao": 1693.2666015625
   }
  }
 }

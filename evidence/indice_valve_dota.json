@@ -1,10 +1,17 @@
 {
- "quando": "2026-12-25T12:01:20+00:00",
+ "quando": "2026-12-25T23:48:17+00:00",
  "janela_dias": 60,
  "fantasmas_fora_do_modelo": {
   "motivo": "sala sem jogo: 10+ min e 0 abates dos dois lados",
-  "total": 166,
+  "total": 167,
   "partidas": [
+   {
+    "match_id": 9168319788,
+    "data": "2026-12-25T17:21",
+    "liga": "WINLINE Star Series Season 5",
+    "times": "Rostik Club x NS Club",
+    "minutos": 64
+   },
    {
     "match_id": 9163380926,
     "data": "2026-12-23T11:51",
@@ -1171,7 +1178,7 @@
  },
  "como": "lista de cada liga ativa = OpenDota matchIds + Valve GetMatchHistory; detalhe na OpenDota",
  "ultima_rodada": {
-  "ligas": 27,
+  "ligas": 26,
   "so_opendota": 0,
   "so_valve": 0,
   "liga_sem_resposta": [],
