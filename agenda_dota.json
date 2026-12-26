@@ -1,37 +1,7 @@
 {
- "coletado_em": "2026-12-26T18:29:20+00:00",
+ "coletado_em": "2026-12-26T20:25:50+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "partidas": [
-  {
-   "time_a": "Kalmychata",
-   "time_b": "Yellow Submarine",
-   "inicio_utc": "2026-12-26 16:00:00+00",
-   "bo": 3,
-   "torneio": "EPL Masters IV",
-   "pagina": "EPL/Masters/4",
-   "terminado": false,
-   "placar": "1-1"
-  },
-  {
-   "time_a": "Daxak Club",
-   "time_b": "GPK Club",
-   "inicio_utc": "2026-12-26 16:15:00+00",
-   "bo": 3,
-   "torneio": "WINLINE Star Series Season 5",
-   "pagina": "Winline Star Series/5",
-   "terminado": false,
-   "placar": "0-1"
-  },
-  {
-   "time_a": "MODUS",
-   "time_b": "Ggsel",
-   "inicio_utc": "2026-12-26 17:55:00+00",
-   "bo": 3,
-   "torneio": "CIS Battle 5",
-   "pagina": "NarodCast/CIS Battle/5",
-   "terminado": false,
-   "placar": "0-0"
-  },
   {
    "time_a": "Yangon Galacticos",
    "time_b": "RyVex Esports",
@@ -43,8 +13,8 @@
    "placar": ""
   },
   {
-   "time_a": "Monaspa",
-   "time_b": "4Pirates",
+   "time_a": "Legends Gaming",
+   "time_b": "Yellow Submarine",
    "inicio_utc": "2026-12-27 08:00:00+00",
    "bo": 3,
    "torneio": "CIS Battle 5",
@@ -63,8 +33,38 @@
    "placar": ""
   },
   {
-   "time_a": "Legends Gaming",
-   "time_b": "Yellow Submarine",
+   "time_a": "Daxak Club",
+   "time_b": "NS Club",
+   "inicio_utc": "2026-12-27 10:00:00+00",
+   "bo": 3,
+   "torneio": "WINLINE Star Series Season 5",
+   "pagina": "Winline Star Series/5",
+   "terminado": false,
+   "placar": ""
+  },
+  {
+   "time_a": "Zero Tenacity",
+   "time_b": "MODUS",
+   "inicio_utc": "2026-12-27 11:00:00+00",
+   "bo": 3,
+   "torneio": "CIS Battle 5",
+   "pagina": "NarodCast/CIS Battle/5",
+   "terminado": false,
+   "placar": ""
+  },
+  {
+   "time_a": "Yellow Submarine",
+   "time_b": "RISE",
+   "inicio_utc": "2026-12-27 13:00:00+00",
+   "bo": 3,
+   "torneio": "EPL Masters IV",
+   "pagina": "EPL/Masters/4",
+   "terminado": false,
+   "placar": ""
+  },
+  {
+   "time_a": "Monaspa",
+   "time_b": "4Pirates",
    "inicio_utc": "2026-12-27 14:00:00+00",
    "bo": 3,
    "torneio": "CIS Battle 5",
@@ -73,35 +73,45 @@
    "placar": ""
   },
   {
-   "time_a": "Zero Tenacity",
-   "time_b": "Team Spirit Academy",
-   "inicio_utc": "2026-12-26 14:15:00+00",
+   "time_a": "Team Spirit Academy",
+   "time_b": "Ggsel",
+   "inicio_utc": "2026-12-27 17:00:00+00",
+   "bo": 3,
+   "torneio": "CIS Battle 5",
+   "pagina": "NarodCast/CIS Battle/5",
+   "terminado": false,
+   "placar": ""
+  },
+  {
+   "time_a": "MODUS",
+   "time_b": "Ggsel",
+   "inicio_utc": "2026-12-26 17:55:00+00",
    "bo": 3,
    "torneio": "CIS Battle 5",
    "pagina": "NarodCast/CIS Battle/5",
    "terminado": true,
-   "placar": "2-1"
+   "placar": "2-0"
   },
   {
-   "time_a": "LEGION",
-   "time_b": "Natus Vincere",
-   "inicio_utc": "2026-12-26 13:55:00+00",
-   "bo": 3,
-   "torneio": "EPL Masters IV",
-   "pagina": "EPL/Masters/4",
-   "terminado": true,
-   "placar": "0-2"
-  },
-  {
-   "time_a": "Stariy Bog Club",
-   "time_b": "NS Club",
-   "inicio_utc": "2026-12-26 13:00:00+00",
+   "time_a": "Daxak Club",
+   "time_b": "GPK Club",
+   "inicio_utc": "2026-12-26 16:15:00+00",
    "bo": 3,
    "torneio": "WINLINE Star Series Season 5",
    "pagina": "Winline Star Series/5",
    "terminado": true,
-   "placar": "0-2"
+   "placar": "1-2"
+  },
+  {
+   "time_a": "Kalmychata",
+   "time_b": "Yellow Submarine",
+   "inicio_utc": "2026-12-26 16:00:00+00",
+   "bo": 3,
+   "torneio": "EPL Masters IV",
+   "pagina": "EPL/Masters/4",
+   "terminado": true,
+   "placar": "1-2"
   }
  ],
- "jogos_na_pagina": 71
+ "jogos_na_pagina": 68
 }
