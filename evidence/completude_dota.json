@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-25T23:32:28+00:00",
+ "quando": "2026-12-26T00:27:04+00:00",
  "fonte": "Liquipedia:Matches",
  "janela_dias": 21,
  "series_conferidas": 359,
@@ -621,22 +621,6 @@
    "motivo": "a Liquipedia não tem placar desta série (provável W.O. ou adiada) — sem jogo para coletar"
   },
   {
-   "inicio": "2026-12-25T10:00:00+00:00",
-   "a": "RISE",
-   "b": "LEGION",
-   "liga": "EPL Masters IV",
-   "placar": "0-2",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
-  },
-  {
-   "inicio": "2026-12-25T10:05:00+00:00",
-   "a": "RISE",
-   "b": "LEGION",
-   "liga": "EPL Masters IV",
-   "placar": "0-2",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
-  },
-  {
    "inicio": "2026-12-25T11:00:00+00:00",
    "a": "Yellow Submarine",
    "b": "Level UP",
@@ -645,84 +629,12 @@
    "motivo": "a Liquipedia não tem placar desta série (provável W.O. ou adiada) — sem jogo para coletar"
   },
   {
-   "inicio": "2026-12-25T11:30:00+00:00",
-   "a": "RyVex Esports",
-   "b": "Resp Gaming",
-   "liga": "EPL World SEA S21",
-   "placar": "2-1",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
-  },
-  {
    "inicio": "2026-12-25T13:00:00+00:00",
    "a": "V",
    "b": "Yellow Submarine",
    "liga": "EPL Masters IV",
    "placar": "0-2",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
-  },
-  {
-   "inicio": "2026-12-25T13:20:00+00:00",
-   "a": "NS Club",
-   "b": "GPK Club",
-   "liga": "WINLINE Star Series Season 5",
-   "placar": "0-2",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
-  },
-  {
-   "inicio": "2026-12-25T13:30:00+00:00",
-   "a": "Stariy Bog Club",
-   "b": "Daxak Club",
-   "liga": "WINLINE Star Series Season 5",
-   "placar": "0-2",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
-  },
-  {
-   "inicio": "2026-12-25T16:00:00+00:00",
-   "a": "Kalmychata",
-   "b": "Natus Vincere",
-   "liga": "EPL Masters IV",
-   "placar": "0-2",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
-  },
-  {
-   "inicio": "2026-12-25T16:00:00+00:00",
-   "a": "Yellow Submarine",
-   "b": "4Pirates",
-   "liga": "CIS Battle 5",
-   "placar": "2-1",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
-  },
-  {
-   "inicio": "2026-12-25T16:20:00+00:00",
-   "a": "NS Club",
-   "b": "Rostik999 Club",
-   "liga": "WINLINE Star Series Season 5",
-   "placar": "2-0",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe) (time que nunca apareceu na coleta: Rostik999 Club)"
-  },
-  {
-   "inicio": "2026-12-25T19:00:00+00:00",
-   "a": "Froglings",
-   "b": "CyberHero",
-   "liga": "EPL Masters IV",
-   "placar": "2-1",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
-  },
-  {
-   "inicio": "2026-12-25T19:25:00+00:00",
-   "a": "Stariy Bog Club",
-   "b": "Rostikfacekid Club",
-   "liga": "WINLINE Star Series Season 5",
-   "placar": "2-1",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
-  },
-  {
-   "inicio": "2026-12-25T19:45:00+00:00",
-   "a": "Zero Tenacity",
-   "b": "Monaspa",
-   "liga": "CIS Battle 5",
-   "placar": "2-0",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
+   "motivo": "faltam 1 de 2 mapas na base (placar 0-2) — o conferente de ligas (OpenDota + Valve) busca na próxima rodada"
   }
  ],
  "com_outro_nome": [
@@ -876,7 +788,7 @@
    "b": "Level UP",
    "liga": "CIS Battle 5",
    "placar": "2-0",
-   "na_base": "V x LVL UP",
+   "na_base": "Monaspa x LVL UP",
    "nota": "'Level UP' está na base como 'LVL UP' (2 mapas, placar 2-0)"
   },
   {
@@ -959,6 +871,33 @@
    "placar": "2-0",
    "na_base": "RISE x Team V",
    "nota": "'V' está na base como 'Team V' (2 mapas, placar 2-0)"
+  },
+  {
+   "inicio": "2026-12-25T10:00:00+00:00",
+   "a": "RISE",
+   "b": "LEGION",
+   "liga": "EPL Masters IV",
+   "placar": "0-2",
+   "na_base": "RISE x Pipsqueak + 4",
+   "nota": "'LEGION' está na base como 'Pipsqueak + 4' (2 mapas, placar 0-2)"
+  },
+  {
+   "inicio": "2026-12-25T10:05:00+00:00",
+   "a": "RISE",
+   "b": "LEGION",
+   "liga": "EPL Masters IV",
+   "placar": "0-2",
+   "na_base": "RISE x Pipsqueak + 4",
+   "nota": "'LEGION' está na base como 'Pipsqueak + 4' (2 mapas, placar 0-2)"
+  },
+  {
+   "inicio": "2026-12-25T16:20:00+00:00",
+   "a": "NS Club",
+   "b": "Rostik999 Club",
+   "liga": "WINLINE Star Series Season 5",
+   "placar": "2-0",
+   "na_base": "NS Club x Rostik Club",
+   "nota": "'Rostik999 Club' está na base como 'Rostik Club' (2 mapas, placar 2-0)"
   }
  ]
 }
