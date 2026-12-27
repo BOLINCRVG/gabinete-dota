@@ -1,6 +1,6 @@
 {
  "_como": "ligas que a OpenDota marca fora de professional/premium; promovida = entra no produto como professional (ligas_dota.classificar). acompanhar = ligas cujas partidas o robo traz pelo /leagues/{id}/matchIds. julgadas = ligas ja olhadas pela varredura.",
- "gerado_em": "2026-12-27T02:06:20",
+ "gerado_em": "2026-12-27T14:11:13",
  "ligas": {
   "16110": {
    "nome": "Dota 2 Space League",
@@ -402,11 +402,11 @@
   "20212": {
    "nome": "Esportsprocircuit",
    "tier": "excluded",
-   "partidas": 373,
-   "pct_pro": 34.2,
-   "ate": "2026-12-26",
+   "partidas": 377,
+   "pct_pro": 34.9,
+   "ate": "2026-12-27",
    "promovida": false,
-   "motivo": "liga de nível mais baixo: 34% de times profissionais (corte: 50%)",
+   "motivo": "liga de nível mais baixo: 35% de times profissionais (corte: 50%)",
    "nivel_baixo": true
   },
   "20247": {
@@ -422,11 +422,11 @@
   "20275": {
    "nome": "Ultras Dota Pro League  2026-2027",
    "tier": "excluded",
-   "partidas": 861,
-   "pct_pro": 49.6,
-   "ate": "2026-12-26",
+   "partidas": 874,
+   "pct_pro": 49.4,
+   "ate": "2026-12-27",
    "promovida": true,
-   "motivo": "50% das participacoes sao de times do universo profissional (861 partidas; rodada 2); ja promovida: so sai abaixo de 40%"
+   "motivo": "49% das participacoes sao de times do universo profissional (874 partidas; rodada 2); ja promovida: so sai abaixo de 40%"
   },
   "20276": {
    "nome": "European Pro League  2026-2027 Season",
@@ -440,11 +440,11 @@
   "20277": {
    "nome": "EPL World Series: Southeast Asia 2026-2027 Season",
    "tier": "excluded",
-   "partidas": 179,
-   "pct_pro": 55.0,
-   "ate": "2026-12-26",
+   "partidas": 185,
+   "pct_pro": 54.9,
+   "ate": "2026-12-27",
    "promovida": true,
-   "motivo": "55% das participacoes sao de times do universo profissional (179 partidas; rodada 2)"
+   "motivo": "55% das participacoes sao de times do universo profissional (185 partidas; rodada 2)"
   },
   "20334": {
    "nome": "NEXUS SERIES II",
