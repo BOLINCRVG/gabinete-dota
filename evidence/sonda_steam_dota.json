@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-26T13:48:29+00:00",
+ "quando": "2026-12-27T01:53:37+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9168841116,
-  "data": "2026-12-25T21:42:08.000Z"
+  "match_id": 9170049956,
+  "data": "2026-12-26T12:26:03.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -28,20 +28,20 @@
  "GetMatchHistory_por_liga": {
   "20275": {
    "status": 200,
-   "partidas": 41,
-   "mais_novas_que_a_base": 8,
+   "partidas": 43,
+   "mais_novas_que_a_base": 6,
    "resultado": 1
   },
   "20277": {
    "status": 200,
    "partidas": 51,
-   "mais_novas_que_a_base": 5,
+   "mais_novas_que_a_base": 0,
    "resultado": 1
   },
   "19635": {
    "status": 200,
-   "partidas": 57,
-   "mais_novas_que_a_base": 4,
+   "partidas": 59,
+   "mais_novas_que_a_base": 6,
    "resultado": 1
   }
  },
@@ -68,8 +68,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 44,
-  "com_scoreboard": 42,
+  "jogos": 7,
+  "com_scoreboard": 7,
   "estrutura_jogo": {
    "players": [
     {
@@ -78,7 +78,7 @@
      "team": "int"
     }
    ],
-   "dire_team": {
+   "radiant_team": {
     "team_name": "str",
     "team_id": "int",
     "team_logo": "int",
@@ -94,7 +94,7 @@
    "dire_series_wins": "int",
    "series_type": "int",
    "scoreboard": {
-    "duration": "int",
+    "duration": "float",
     "roshan_respawn_timer": "int",
     "radiant": {
      "score": "int",
@@ -120,47 +120,39 @@
     }
    }
   },
-  "lidos_pelo_app": 23,
+  "lidos_pelo_app": 4,
   "exemplo_lido": {
-   "radiant": "鲜郡花火锅诚招加盟商",
+   "radiant": "",
    "dire": "",
    "picks": [
     [
-     "36",
-     "102",
-     "93",
-     "88",
-     "68"
+     "14",
+     "48",
+     "13",
+     "119",
+     "63"
     ],
     [
-     "97",
-     "54",
-     "39",
-     "123",
-     "87"
+     "42",
+     "52",
+     "67",
+     "110",
+     "136"
     ]
    ],
    "bans": [
     [
-     "86",
-     "5",
-     "76",
-     "1",
-     "60",
      "65",
-     "47"
+     "99",
+     "38"
     ],
     [
-     "31",
-     "22",
-     "16",
-     "7",
-     "99",
-     "49",
-     "25"
+     "114",
+     "126",
+     "55"
     ]
    ],
-   "duracao": 565.7666015625
+   "duracao": 718.3666381835938
   }
  }
 }
