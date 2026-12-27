@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-27T01:58:00+00:00",
+ "quando": "2026-12-27T02:28:01+00:00",
  "fonte": "Liquipedia:Matches",
  "janela_dias": 21,
  "series_conferidas": 338,
@@ -549,14 +549,6 @@
    "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
   },
   {
-   "inicio": "2026-12-26T10:05:00+00:00",
-   "a": "RyVex Esports",
-   "b": "Execration",
-   "liga": "EPL World SEA S21",
-   "placar": "2-1",
-   "motivo": "faltam 2 de 3 mapas na base (placar 2-1) — o conferente de ligas (OpenDota + Valve) busca na próxima rodada"
-  },
-  {
    "inicio": "2026-12-26T11:35:00+00:00",
    "a": "Team Tidebound",
    "b": "Team Resilience",
@@ -570,47 +562,7 @@
    "b": "NS Club",
    "liga": "WINLINE Star Series Season 5",
    "placar": "0-2",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
-  },
-  {
-   "inicio": "2026-12-26T13:55:00+00:00",
-   "a": "LEGION",
-   "b": "Natus Vincere",
-   "liga": "EPL Masters IV",
-   "placar": "0-2",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
-  },
-  {
-   "inicio": "2026-12-26T14:15:00+00:00",
-   "a": "Zero Tenacity",
-   "b": "Team Spirit Academy",
-   "liga": "CIS Battle 5",
-   "placar": "2-1",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
-  },
-  {
-   "inicio": "2026-12-26T16:00:00+00:00",
-   "a": "Kalmychata",
-   "b": "Yellow Submarine",
-   "liga": "EPL Masters IV",
-   "placar": "1-2",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
-  },
-  {
-   "inicio": "2026-12-26T16:15:00+00:00",
-   "a": "Daxak Club",
-   "b": "GPK Club",
-   "liga": "WINLINE Star Series Season 5",
-   "placar": "1-2",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
-  },
-  {
-   "inicio": "2026-12-26T17:55:00+00:00",
-   "a": "MODUS",
-   "b": "Ggsel",
-   "liga": "CIS Battle 5",
-   "placar": "2-0",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
+   "motivo": "faltam 1 de 2 mapas na base (placar 0-2) — o conferente de ligas (OpenDota + Valve) busca na próxima rodada"
   }
  ],
  "com_outro_nome": [
@@ -746,7 +698,7 @@
    "b": "Level UP",
    "liga": "CIS Battle 5",
    "placar": "2-0",
-   "na_base": "Monaspa x LVL UP",
+   "na_base": "V x LVL UP",
    "nota": "'Level UP' está na base como 'LVL UP' (2 mapas, placar 2-0)"
   },
   {
@@ -847,6 +799,15 @@
    "placar": "2-0",
    "na_base": "NS Club x Rostik Club",
    "nota": "'Rostik999 Club' está na base como 'Rostik Club' (2 mapas, placar 2-0)"
+  },
+  {
+   "inicio": "2026-12-26T13:55:00+00:00",
+   "a": "LEGION",
+   "b": "Natus Vincere",
+   "liga": "EPL Masters IV",
+   "placar": "0-2",
+   "na_base": "Natus Vincere x Pipsqueak + 4",
+   "nota": "'LEGION' está na base como 'Pipsqueak + 4' (2 mapas, placar 0-2)"
   }
  ]
 }
