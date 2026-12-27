@@ -1,101 +1,46 @@
 {
- "coletado_em": "2026-12-27T17:04:50+00:00",
+ "coletado_em": "2026-12-27T19:08:28+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=102366",
  "partidas": [
   {
-   "time_a": "Legends Gaming",
-   "time_b": "V",
-   "p_a": 0.545,
-   "p_b": 0.455,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 41767.29302711,
-   "volume": 19011.899823,
-   "bo": 3,
-   "torneio": "Esports Pro Circuit  Decider Stage B",
-   "inicio_utc": "2026-12-27 18:00:00+00",
-   "evento": "dota2-legend1-v2-2026-12-27",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "mapa": 1,
-     "linha": null,
-     "lados": [
-      "Legends Gaming",
-      "V"
-     ],
-     "p1": 0.55,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.08,
-     "liquidez": 6332.2681
-    },
-    {
-     "tipo": "child_moneyline",
-     "mapa": 2,
-     "linha": null,
-     "lados": [
-      "Legends Gaming",
-      "V"
-     ],
-     "p1": 0.51,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.02,
-     "liquidez": 5245.2996
-    },
-    {
-     "tipo": "totals",
-     "mapa": 0,
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.465,
-     "fonte_preco": "meio_do_livro",
-     "spread": 0.07,
-     "liquidez": 2658.5983
-    }
-   ]
-  },
-  {
-   "time_a": "Spirit Academy",
-   "time_b": "ggsel",
-   "p_a": 0.86,
-   "p_b": 0.14,
+   "time_a": "MODUS",
+   "time_b": "Monaspa",
+   "p_a": 0.69,
+   "p_b": 0.31,
    "fonte_preco": "meio_do_livro",
    "spread": 0.02,
-   "liquidez": 15680.17546808,
-   "volume": 3630.6344,
+   "liquidez": 4260.5348,
+   "volume": 14.78125,
    "bo": 3,
    "torneio": "CIS Battle Playoffs",
-   "inicio_utc": "2026-12-27 17:45:00+00",
-   "evento": "dota2-spirit1-ggs-2026-12-27",
+   "inicio_utc": "2026-12-28 08:00:00+00",
+   "evento": "dota2-modus-mnsp-2026-12-28",
    "mercados": [
     {
      "tipo": "child_moneyline",
      "mapa": 1,
      "linha": null,
      "lados": [
-      "Spirit Academy",
-      "ggsel"
+      "MODUS",
+      "Monaspa"
      ],
-     "p1": 0.795,
+     "p1": 0.625,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.05,
-     "liquidez": 33569.1406
+     "spread": 0.09,
+     "liquidez": 1948.2426
     },
     {
      "tipo": "child_moneyline",
      "mapa": 2,
      "linha": null,
      "lados": [
-      "Spirit Academy",
-      "ggsel"
+      "MODUS",
+      "Monaspa"
      ],
-     "p1": 0.74,
+     "p1": 0.63,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.12,
-     "liquidez": 2324.5556
+     "spread": 0.08,
+     "liquidez": 1964.986
     },
     {
      "tipo": "totals",
@@ -105,23 +50,91 @@
       "Over",
       "Under"
      ],
-     "p1": 0.27,
+     "p1": 0.445,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.16,
-     "liquidez": 1228.6713
+     "spread": 0.09,
+     "liquidez": 1733.2807
     },
     {
      "tipo": "map_handicap",
      "mapa": 0,
      "linha": -1.5,
      "lados": [
-      "Spirit Academy",
-      "ggsel"
+      "MODUS",
+      "Monaspa"
      ],
-     "p1": 0.725,
+     "p1": 0.41,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.13,
-     "liquidez": 22923.15137204
+     "spread": 0.08,
+     "liquidez": 1836.7358
+    }
+   ]
+  },
+  {
+   "time_a": "Yellow Submarine",
+   "time_b": "Zero Tenacity",
+   "p_a": 0.68,
+   "p_b": 0.32,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.02,
+   "liquidez": 4073.1349,
+   "volume": 1407.805048,
+   "bo": 3,
+   "torneio": "CIS Battle Playoffs",
+   "inicio_utc": "2026-12-28 14:00:00+00",
+   "evento": "dota2-yes-z10-2026-12-28",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "mapa": 1,
+     "linha": null,
+     "lados": [
+      "Yellow Submarine",
+      "Zero Tenacity"
+     ],
+     "p1": 0.67,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.08,
+     "liquidez": 473.0671
+    },
+    {
+     "tipo": "child_moneyline",
+     "mapa": 2,
+     "linha": null,
+     "lados": [
+      "Yellow Submarine",
+      "Zero Tenacity"
+     ],
+     "p1": 0.665,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.09,
+     "liquidez": 477.0907
+    },
+    {
+     "tipo": "totals",
+     "mapa": 0,
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.415,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.09,
+     "liquidez": 223.1623
+    },
+    {
+     "tipo": "map_handicap",
+     "mapa": 0,
+     "linha": -1.5,
+     "lados": [
+      "Yellow Submarine",
+      "Zero Tenacity"
+     ],
+     "p1": 0.46,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.12,
+     "liquidez": 311.1542
     }
    ]
   }
