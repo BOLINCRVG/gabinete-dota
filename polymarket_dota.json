@@ -1,46 +1,46 @@
 {
- "coletado_em": "2026-12-28T17:17:59+00:00",
+ "coletado_em": "2026-12-28T21:06:12+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=102366",
  "partidas": [
   {
-   "time_a": "Yellow Submarine",
-   "time_b": "Zero Tenacity",
-   "p_a": 0.715,
-   "p_b": 0.285,
+   "time_a": "Legends Gaming",
+   "time_b": "Troll Division",
+   "p_a": 0.875,
+   "p_b": 0.125,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 43052.09138755,
-   "volume": 10855.598128,
+   "liquidez": 3882.01121615,
+   "volume": 112.31315,
    "bo": 3,
-   "torneio": "CIS Battle Playoffs",
-   "inicio_utc": "2026-12-28 18:00:00+00",
-   "evento": "dota2-yes-z10-2026-12-28",
+   "torneio": "Esports Pro Circuit  Decider Stage B",
+   "inicio_utc": "2026-12-29 09:00:00+00",
+   "evento": "dota2-legend1-trolld-2026-12-29",
    "mercados": [
     {
      "tipo": "child_moneyline",
      "mapa": 1,
      "linha": null,
      "lados": [
-      "Yellow Submarine",
-      "Zero Tenacity"
+      "Legends Gaming",
+      "Troll Division"
      ],
-     "p1": 0.675,
+     "p1": 0.85,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.01,
-     "liquidez": 7179.3811
+     "spread": 0.04,
+     "liquidez": 3407.8418
     },
     {
      "tipo": "child_moneyline",
      "mapa": 2,
      "linha": null,
      "lados": [
-      "Yellow Submarine",
-      "Zero Tenacity"
+      "Legends Gaming",
+      "Troll Division"
      ],
-     "p1": 0.655,
+     "p1": 0.78,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.01,
-     "liquidez": 4637.4729
+     "spread": 0.18,
+     "liquidez": 201.7469
     },
     {
      "tipo": "totals",
@@ -50,23 +50,78 @@
       "Over",
       "Under"
      ],
-     "p1": 0.44,
+     "p1": 0.355,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.02,
-     "liquidez": 3481.0483
+     "spread": 0.09,
+     "liquidez": 1293.2892
+    }
+   ]
+  },
+  {
+   "time_a": "Zero Tenacity",
+   "time_b": "Legends Gaming",
+   "p_a": 0.64,
+   "p_b": 0.36,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.04,
+   "liquidez": 4795.66051229,
+   "volume": 163.882387,
+   "bo": 3,
+   "torneio": "CIS Battle Playoffs",
+   "inicio_utc": "2026-12-29 12:00:00+00",
+   "evento": "dota2-z10-legend1-2026-12-29",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "mapa": 1,
+     "linha": null,
+     "lados": [
+      "Zero Tenacity",
+      "Legends Gaming"
+     ],
+     "p1": 0.595,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.15,
+     "liquidez": 496.5875
+    },
+    {
+     "tipo": "child_moneyline",
+     "mapa": 2,
+     "linha": null,
+     "lados": [
+      "Zero Tenacity",
+      "Legends Gaming"
+     ],
+     "p1": 0.615,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.11,
+     "liquidez": 524.1965
+    },
+    {
+     "tipo": "totals",
+     "mapa": 0,
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.475,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.09,
+     "liquidez": 621.105
     },
     {
      "tipo": "map_handicap",
      "mapa": 0,
      "linha": -1.5,
      "lados": [
-      "Yellow Submarine",
-      "Zero Tenacity"
+      "Zero Tenacity",
+      "Legends Gaming"
      ],
-     "p1": 0.445,
+     "p1": 0.385,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.01,
-     "liquidez": 6493.87953509
+     "spread": 0.09,
+     "liquidez": 737.09
     }
    ]
   }
