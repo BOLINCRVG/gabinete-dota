@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-28T02:21:47+00:00",
+ "quando": "2026-12-28T17:19:08+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9172898314,
-  "data": "2026-12-27T13:18:21.000Z"
+  "match_id": 9174057097,
+  "data": "2026-12-27T21:24:27.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -34,14 +34,14 @@
   },
   "20275": {
    "status": 200,
-   "partidas": 37,
-   "mais_novas_que_a_base": 7,
+   "partidas": 39,
+   "mais_novas_que_a_base": 13,
    "resultado": 1
   },
   "19635": {
    "status": 200,
-   "partidas": 58,
-   "mais_novas_que_a_base": 4,
+   "partidas": 57,
+   "mais_novas_que_a_base": 6,
    "resultado": 1
   }
  },
@@ -68,8 +68,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 10,
-  "com_scoreboard": 9,
+  "jogos": 22,
+  "com_scoreboard": 20,
   "estrutura_jogo": {
    "players": [
     {
@@ -79,6 +79,12 @@
     }
    ],
    "radiant_team": {
+    "team_name": "str",
+    "team_id": "int",
+    "team_logo": "int",
+    "complete": "bool"
+   },
+   "dire_team": {
     "team_name": "str",
     "team_id": "int",
     "team_logo": "int",
@@ -132,39 +138,47 @@
     }
    }
   },
-  "lidos_pelo_app": 8,
+  "lidos_pelo_app": 12,
   "exemplo_lido": {
-   "radiant": "W FLORZE",
-   "dire": "",
+   "radiant": "Team Nexus",
+   "dire": "Team Fruit",
    "picks": [
     [
-     "98",
-     "56",
-     "112",
-     "79",
-     "27"
+     "18",
+     "17",
+     "131",
+     "57",
+     "123"
     ],
     [
-     "52",
-     "65",
-     "51",
-     "33",
-     "91"
+     "60",
+     "114",
+     "126",
+     "50",
+     "100"
     ]
    ],
    "bans": [
     [
-     "150",
-     "49",
-     "50"
+     "44",
+     "70",
+     "74",
+     "21",
+     "7",
+     "19",
+     "101"
     ],
     [
-     "19",
-     "102",
-     "69"
+     "41",
+     "40",
+     "6",
+     "2",
+     "1",
+     "145",
+     "12"
     ]
    ],
-   "duracao": 1176.1334228515625
+   "duracao": 1106.2333984375
   }
  }
 }
