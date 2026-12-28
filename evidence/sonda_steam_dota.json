@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-27T13:58:15+00:00",
+ "quando": "2026-12-28T02:21:47+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9171044881,
-  "data": "2026-12-26T18:56:37.000Z"
+  "match_id": 9172898314,
+  "data": "2026-12-27T13:18:21.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -26,16 +26,16 @@
   ]
  },
  "GetMatchHistory_por_liga": {
-  "20275": {
-   "status": 200,
-   "partidas": 37,
-   "mais_novas_que_a_base": 12,
-   "resultado": 1
-  },
   "20277": {
    "status": 200,
    "partidas": 52,
-   "mais_novas_que_a_base": 6,
+   "mais_novas_que_a_base": 0,
+   "resultado": 1
+  },
+  "20275": {
+   "status": 200,
+   "partidas": 37,
+   "mais_novas_que_a_base": 7,
    "resultado": 1
   },
   "19635": {
@@ -68,8 +68,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 59,
-  "com_scoreboard": 59,
+  "jogos": 10,
+  "com_scoreboard": 9,
   "estrutura_jogo": {
    "players": [
     {
@@ -79,12 +79,6 @@
     }
    ],
    "radiant_team": {
-    "team_name": "str",
-    "team_id": "int",
-    "team_logo": "int",
-    "complete": "bool"
-   },
-   "dire_team": {
     "team_name": "str",
     "team_id": "int",
     "team_logo": "int",
@@ -138,47 +132,39 @@
     }
    }
   },
-  "lidos_pelo_app": 38,
+  "lidos_pelo_app": 8,
   "exemplo_lido": {
-   "radiant": "Zero Tenacity",
-   "dire": "MODUS",
+   "radiant": "W FLORZE",
+   "dire": "",
    "picks": [
     [
-     "126",
-     "97",
-     "69",
-     "21",
-     "37"
+     "98",
+     "56",
+     "112",
+     "79",
+     "27"
     ],
     [
-     "16",
-     "48",
-     "155",
-     "123",
-     "121"
+     "52",
+     "65",
+     "51",
+     "33",
+     "91"
     ]
    ],
    "bans": [
     [
-     "79",
-     "23",
-     "7",
-     "50",
-     "105",
-     "80",
-     "1"
+     "150",
+     "49",
+     "50"
     ],
     [
      "19",
-     "66",
-     "38",
-     "17",
-     "39",
-     "33",
-     "78"
+     "102",
+     "69"
     ]
    ],
-   "duracao": 615.2333374023438
+   "duracao": 1176.1334228515625
   }
  }
 }
