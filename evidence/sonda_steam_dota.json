@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-28T17:19:08+00:00",
+ "quando": "2026-12-29T04:24:09+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9174057097,
-  "data": "2026-12-27T21:24:27.000Z"
+  "match_id": 9175804209,
+  "data": "2026-12-28T16:15:09.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -26,22 +26,22 @@
   ]
  },
  "GetMatchHistory_por_liga": {
-  "20277": {
-   "status": 200,
-   "partidas": 52,
-   "mais_novas_que_a_base": 0,
-   "resultado": 1
-  },
   "20275": {
    "status": 200,
-   "partidas": 39,
-   "mais_novas_que_a_base": 13,
+   "partidas": 40,
+   "mais_novas_que_a_base": 2,
    "resultado": 1
   },
   "19635": {
    "status": 200,
    "partidas": 57,
-   "mais_novas_que_a_base": 6,
+   "mais_novas_que_a_base": 2,
+   "resultado": 1
+  },
+  "20212": {
+   "status": 200,
+   "partidas": 48,
+   "mais_novas_que_a_base": 0,
    "resultado": 1
   }
  },
@@ -68,8 +68,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 22,
-  "com_scoreboard": 20,
+  "jogos": 7,
+  "com_scoreboard": 7,
   "estrutura_jogo": {
    "players": [
     {
@@ -78,18 +78,6 @@
      "team": "int"
     }
    ],
-   "radiant_team": {
-    "team_name": "str",
-    "team_id": "int",
-    "team_logo": "int",
-    "complete": "bool"
-   },
-   "dire_team": {
-    "team_name": "str",
-    "team_id": "int",
-    "team_logo": "int",
-    "complete": "bool"
-   },
    "lobby_id": "int",
    "match_id": "int",
    "spectators": "int",
@@ -138,47 +126,47 @@
     }
    }
   },
-  "lidos_pelo_app": 12,
+  "lidos_pelo_app": 7,
   "exemplo_lido": {
-   "radiant": "Team Nexus",
-   "dire": "Team Fruit",
+   "radiant": "",
+   "dire": "",
    "picks": [
     [
-     "18",
-     "17",
-     "131",
-     "57",
-     "123"
+     "36",
+     "38",
+     "28",
+     "26",
+     "100"
     ],
     [
-     "60",
-     "114",
-     "126",
-     "50",
-     "100"
+     "72",
+     "85",
+     "78",
+     "86",
+     "19"
     ]
    ],
    "bans": [
     [
-     "44",
-     "70",
-     "74",
-     "21",
-     "7",
-     "19",
-     "101"
+     "119",
+     "47",
+     "48",
+     "43",
+     "16",
+     "13",
+     "129"
     ],
     [
-     "41",
-     "40",
-     "6",
-     "2",
-     "1",
-     "145",
-     "12"
+     "77",
+     "87",
+     "131",
+     "55",
+     "42",
+     "120",
+     "54"
     ]
    ],
-   "duracao": 1106.2333984375
+   "duracao": 1429.36669921875
   }
  }
 }

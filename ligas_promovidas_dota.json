@@ -1,6 +1,6 @@
 {
  "_como": "ligas que a OpenDota marca fora de professional/premium; promovida = entra no produto como professional (ligas_dota.classificar). acompanhar = ligas cujas partidas o robo traz pelo /leagues/{id}/matchIds. julgadas = ligas ja olhadas pela varredura.",
- "gerado_em": "2026-12-28T17:31:15",
+ "gerado_em": "2026-12-29T04:36:08",
  "ligas": {
   "16110": {
    "nome": "Dota 2 Space League",
@@ -422,11 +422,11 @@
   "20275": {
    "nome": "Ultras Dota Pro League  2026-2027",
    "tier": "excluded",
-   "partidas": 895,
+   "partidas": 897,
    "pct_pro": 49.4,
    "ate": "2026-12-28",
    "promovida": true,
-   "motivo": "49% das participacoes sao de times do universo profissional (895 partidas; rodada 2); ja promovida: so sai abaixo de 40%"
+   "motivo": "49% das participacoes sao de times do universo profissional (897 partidas; rodada 2); ja promovida: so sai abaixo de 40%"
   },
   "20276": {
    "nome": "European Pro League  2026-2027 Season",
@@ -2590,7 +2590,17 @@
   },
   "20730": {
    "nome": "DODSTER INTERNATIONAL",
-   "ids": 1,
+   "ids": 3,
+   "time_pro": false
+  },
+  "20770": {
+   "nome": "我爱小田杯",
+   "ids": 0,
+   "time_pro": false
+  },
+  "20719": {
+   "nome": "IESF National Qualifiers",
+   "ids": 0,
    "time_pro": false
   }
  },
