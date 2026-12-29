@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-29T04:24:09+00:00",
+ "quando": "2026-12-29T15:30:01+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9175804209,
-  "data": "2026-12-28T16:15:09.000Z"
+  "match_id": 9176173930,
+  "data": "2026-12-28T19:03:25.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -28,20 +28,20 @@
  "GetMatchHistory_por_liga": {
   "20275": {
    "status": 200,
-   "partidas": 40,
-   "mais_novas_que_a_base": 2,
+   "partidas": 39,
+   "mais_novas_que_a_base": 10,
    "resultado": 1
   },
   "19635": {
    "status": 200,
-   "partidas": 57,
-   "mais_novas_que_a_base": 2,
+   "partidas": 58,
+   "mais_novas_que_a_base": 3,
    "resultado": 1
   },
   "20212": {
    "status": 200,
-   "partidas": 48,
-   "mais_novas_que_a_base": 0,
+   "partidas": 49,
+   "mais_novas_que_a_base": 2,
    "resultado": 1
   }
  },
@@ -68,8 +68,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 7,
-  "com_scoreboard": 7,
+  "jogos": 23,
+  "com_scoreboard": 21,
   "estrutura_jogo": {
    "players": [
     {
@@ -78,6 +78,18 @@
      "team": "int"
     }
    ],
+   "radiant_team": {
+    "team_name": "str",
+    "team_id": "int",
+    "team_logo": "int",
+    "complete": "bool"
+   },
+   "dire_team": {
+    "team_name": "str",
+    "team_id": "int",
+    "team_logo": "int",
+    "complete": "bool"
+   },
    "lobby_id": "int",
    "match_id": "int",
    "spectators": "int",
@@ -126,47 +138,47 @@
     }
    }
   },
-  "lidos_pelo_app": 7,
+  "lidos_pelo_app": 10,
   "exemplo_lido": {
-   "radiant": "",
-   "dire": "",
+   "radiant": "LV United",
+   "dire": "Wild Bats",
    "picks": [
     [
-     "36",
-     "38",
-     "28",
+     "11",
+     "54",
+     "2",
      "26",
-     "100"
+     "20"
     ],
     [
-     "72",
-     "85",
-     "78",
-     "86",
-     "19"
+     "38",
+     "48",
+     "46",
+     "105",
+     "101"
     ]
    ],
    "bans": [
     [
-     "119",
-     "47",
-     "48",
+     "65",
      "43",
-     "16",
-     "13",
-     "129"
+     "120",
+     "40",
+     "73",
+     "51",
+     "19"
     ],
     [
-     "77",
-     "87",
-     "131",
-     "55",
-     "42",
-     "120",
-     "54"
+     "76",
+     "80",
+     "12",
+     "111",
+     "13",
+     "86",
+     "17"
     ]
    ],
-   "duracao": 1429.36669921875
+   "duracao": 1550.133544921875
   }
  }
 }
