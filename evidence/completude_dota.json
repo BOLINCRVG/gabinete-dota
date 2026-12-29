@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-29T04:56:01+00:00",
+ "quando": "2026-12-29T05:14:42+00:00",
  "fonte": "Liquipedia:Matches",
  "janela_dias": 21,
  "series_conferidas": 324,
@@ -515,22 +515,6 @@
    "liga": "ESL Challenger CN S4",
    "placar": "3-1",
    "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
-  },
-  {
-   "inicio": "2026-12-28T16:00:00+00:00",
-   "a": "Natus Vincere",
-   "b": "LEGION",
-   "liga": "EPL Masters IV",
-   "placar": "3-0",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
-  },
-  {
-   "inicio": "2026-12-28T18:00:00+00:00",
-   "a": "Yellow Submarine",
-   "b": "Zero Tenacity",
-   "liga": "CIS Battle 5",
-   "placar": "2-0",
-   "motivo": "não está na base (a coleta da OpenDota ainda não trouxe)"
   }
  ],
  "com_outro_nome": [
@@ -767,6 +751,15 @@
    "placar": "2-1",
    "na_base": "Yellow Submarine x Pipsqueak + 4",
    "nota": "'LEGION' está na base como 'Pipsqueak + 4' (3 mapas, placar 2-1)"
+  },
+  {
+   "inicio": "2026-12-28T16:00:00+00:00",
+   "a": "Natus Vincere",
+   "b": "LEGION",
+   "liga": "EPL Masters IV",
+   "placar": "3-0",
+   "na_base": "Natus Vincere x Pipsqueak + 4",
+   "nota": "'LEGION' está na base como 'Pipsqueak + 4' (3 mapas, placar 3-0)"
   }
  ]
 }
