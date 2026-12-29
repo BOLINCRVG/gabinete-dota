@@ -1,16 +1,16 @@
 {
- "coletado_em": "2026-12-29T01:18:07+00:00",
+ "coletado_em": "2026-12-29T04:23:47+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=102366",
  "partidas": [
   {
    "time_a": "Legends Gaming",
    "time_b": "Troll Division",
-   "p_a": 0.905,
-   "p_b": 0.095,
+   "p_a": 0.925,
+   "p_b": 0.075,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.03,
-   "liquidez": 3119.44772303,
-   "volume": 1986.580206,
+   "spread": 0.01,
+   "liquidez": 5224.8612,
+   "volume": 2094.165493,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Decider Stage B",
    "inicio_utc": "2026-12-29 09:00:00+00",
@@ -24,10 +24,10 @@
       "Legends Gaming",
       "Troll Division"
      ],
-     "p1": 0.83,
+     "p1": 0.835,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.04,
-     "liquidez": 5021.9127
+     "spread": 0.03,
+     "liquidez": 4561.29649302
     },
     {
      "tipo": "child_moneyline",
@@ -37,10 +37,10 @@
       "Legends Gaming",
       "Troll Division"
      ],
-     "p1": 0.825,
+     "p1": 0.805,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.07,
-     "liquidez": 1672.5083
+     "spread": 0.03,
+     "liquidez": 1745.2132
     },
     {
      "tipo": "totals",
@@ -50,22 +50,22 @@
       "Over",
       "Under"
      ],
-     "p1": 0.22,
+     "p1": 0.305,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.22,
-     "liquidez": 1515.651
+     "spread": 0.05,
+     "liquidez": 1764.9584
     }
    ]
   },
   {
    "time_a": "Zero Tenacity",
    "time_b": "Legends Gaming",
-   "p_a": 0.645,
-   "p_b": 0.355,
+   "p_a": 0.635,
+   "p_b": 0.365,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 7718.20632333,
-   "volume": 215.799925,
+   "liquidez": 7736.53985457,
+   "volume": 245.795683,
    "bo": 3,
    "torneio": "CIS Battle Playoffs",
    "inicio_utc": "2026-12-29 12:00:00+00",
@@ -79,10 +79,10 @@
       "Zero Tenacity",
       "Legends Gaming"
      ],
-     "p1": 0.605,
+     "p1": 0.615,
      "fonte_preco": "meio_do_livro",
      "spread": 0.05,
-     "liquidez": 2757.1752
+     "liquidez": 2037.425
     },
     {
      "tipo": "child_moneyline",
@@ -92,10 +92,10 @@
       "Zero Tenacity",
       "Legends Gaming"
      ],
-     "p1": 0.605,
+     "p1": 0.62,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.05,
-     "liquidez": 2932.9133
+     "spread": 0.04,
+     "liquidez": 1741.6397
     },
     {
      "tipo": "totals",
@@ -105,10 +105,10 @@
       "Over",
       "Under"
      ],
-     "p1": 0.465,
+     "p1": 0.455,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.05,
-     "liquidez": 2557.8377
+     "spread": 0.07,
+     "liquidez": 1268.6641
     },
     {
      "tipo": "map_handicap",
@@ -118,10 +118,10 @@
       "Zero Tenacity",
       "Legends Gaming"
      ],
-     "p1": 0.365,
+     "p1": 0.385,
      "fonte_preco": "meio_do_livro",
      "spread": 0.05,
-     "liquidez": 3617.6142
+     "liquidez": 2416.019
     }
    ]
   }
