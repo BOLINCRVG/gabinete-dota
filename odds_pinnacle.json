@@ -1,9 +1,60 @@
 {
-  "lido_em": "2026-12-29T12:28:41-03:00",
+  "lido_em": "2026-12-29T17:56:43-03:00",
   "fonte": "https://guest.api.arcadia.pinnacle.com/0.1/",
   "fuso": "America/Sao_Paulo",
-  "jogos": [],
-  "linhas": [],
+  "jogos": [
+    {
+      "id": 1642677735,
+      "liga": "CIS Battle",
+      "casa": "Yellow Submarine",
+      "fora": "Zero Tenacity",
+      "bo": 5,
+      "tem_mercado_no_mapa": false,
+      "inicio_utc": "2026-12-29T16:00:00Z"
+    }
+  ],
+  "linhas": [
+    {
+      "jogo": 1642677735,
+      "tipo": "moneyline",
+      "periodo": 5,
+      "alternativa": false,
+      "lado": "home",
+      "pontos": null,
+      "odd": 1.4,
+      "americana": -250,
+      "limite": 100,
+      "margem_pct": 7.02,
+      "fecha_em": "2026-12-29T21:40:18.007000+00:00",
+      "mercado": "Vencedor - mapa 5",
+      "unidade": "",
+      "metrica": "ml",
+      "forma": "vence",
+      "mapa": 5,
+      "nome_pt": "Vencedor - mapa 5",
+      "chave": "1642677735|Vencedor - mapa 5|moneyline|5|home|"
+    },
+    {
+      "jogo": 1642677735,
+      "tipo": "moneyline",
+      "periodo": 5,
+      "alternativa": false,
+      "lado": "away",
+      "pontos": null,
+      "odd": 2.81,
+      "americana": 181,
+      "limite": 100,
+      "margem_pct": 7.02,
+      "fecha_em": "2026-12-29T21:40:18.007000+00:00",
+      "mercado": "Vencedor - mapa 5",
+      "unidade": "",
+      "metrica": "ml",
+      "forma": "vence",
+      "mapa": 5,
+      "nome_pt": "Vencedor - mapa 5",
+      "chave": "1642677735|Vencedor - mapa 5|moneyline|5|away|"
+    }
+  ],
   "descartes": {
     "ao_vivo": 0,
     "filho": 0,
