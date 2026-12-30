@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-30T02:59:19+00:00",
+ "quando": "2026-12-30T14:45:53+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9177982583,
-  "data": "2026-12-29T14:17:22.000Z"
+  "match_id": 9178889034,
+  "data": "2026-12-29T20:58:45.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -28,8 +28,8 @@
  "GetMatchHistory_por_liga": {
   "20275": {
    "status": 200,
-   "partidas": 40,
-   "mais_novas_que_a_base": 6,
+   "partidas": 42,
+   "mais_novas_que_a_base": 10,
    "resultado": 1
   },
   "20212": {
@@ -41,7 +41,7 @@
   "19635": {
    "status": 200,
    "partidas": 61,
-   "mais_novas_que_a_base": 5,
+   "mais_novas_que_a_base": 0,
    "resultado": 1
   }
  },
@@ -68,8 +68,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 13,
-  "com_scoreboard": 13,
+  "jogos": 32,
+  "com_scoreboard": 32,
   "estrutura_jogo": {
    "players": [
     {
@@ -94,12 +94,6 @@
      "score": "int",
      "tower_state": "int",
      "barracks_state": "int",
-     "picks": [
-      "dict"
-     ],
-     "bans": [
-      "dict"
-     ],
      "players": [
       "dict"
      ],
@@ -111,12 +105,6 @@
      "score": "int",
      "tower_state": "int",
      "barracks_state": "int",
-     "picks": [
-      "dict"
-     ],
-     "bans": [
-      "dict"
-     ],
      "players": [
       "dict"
      ],
@@ -126,39 +114,39 @@
     }
    }
   },
-  "lidos_pelo_app": 13,
+  "lidos_pelo_app": 19,
   "exemplo_lido": {
    "radiant": "",
    "dire": "",
    "picks": [
     [
-     "1",
-     "136",
-     "129",
-     "91",
-     "119"
+     "54",
+     "104",
+     "30",
+     "22",
+     "86"
     ],
     [
-     "19",
-     "75",
-     "131",
-     "43",
-     "64"
+     "29",
+     "46",
+     "16",
+     "123",
+     "5"
     ]
    ],
    "bans": [
     [
      "126",
-     "98",
-     "36"
+     "102",
+     "88"
     ],
     [
-     "71",
-     "49",
-     "65"
+     "90",
+     "105",
+     "60"
     ]
    ],
-   "duracao": 1121.9000244140625
+   "duracao": 227.60003662109375
   }
  }
 }
