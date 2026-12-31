@@ -1,5 +1,116 @@
 {
- "coletado_em": "2026-12-31T07:18:39+00:00",
+ "coletado_em": "2026-12-31T12:40:33+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=102366",
- "partidas": []
+ "partidas": [
+  {
+   "time_a": "Spirit Academy",
+   "time_b": "Troll Division",
+   "p_a": 0.835,
+   "p_b": 0.165,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.21,
+   "liquidez": 2321.5572,
+   "volume": 3.707863,
+   "bo": 3,
+   "torneio": "Esports Pro Circuit  Last Chance Qualifier",
+   "inicio_utc": "2027-01-03 09:00:00+00",
+   "evento": "dota2-spirit1-trolld-2027-01-03",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "mapa": 1,
+     "linha": null,
+     "lados": [
+      "Spirit Academy",
+      "Troll Division"
+     ],
+     "p1": 0.78,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.28,
+     "liquidez": 114.0091
+    },
+    {
+     "tipo": "child_moneyline",
+     "mapa": 2,
+     "linha": null,
+     "lados": [
+      "Spirit Academy",
+      "Troll Division"
+     ],
+     "p1": 0.78,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.28,
+     "liquidez": 119.739
+    },
+    {
+     "tipo": "totals",
+     "mapa": 0,
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.245,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.25,
+     "liquidez": 826.2981
+    }
+   ]
+  },
+  {
+   "time_a": "V",
+   "time_b": "Eclipse",
+   "p_a": 0.505,
+   "p_b": 0.495,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.89,
+   "liquidez": 125.5389,
+   "volume": null,
+   "bo": 3,
+   "torneio": "Esports Pro Circuit  Last Chance Qualifier",
+   "inicio_utc": "2027-01-03 12:00:00+00",
+   "evento": "dota2-v2-ecp-2027-01-03",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "mapa": 1,
+     "linha": null,
+     "lados": [
+      "V",
+      "Eclipse"
+     ],
+     "p1": 0.5,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.86,
+     "liquidez": 99.8598
+    },
+    {
+     "tipo": "child_moneyline",
+     "mapa": 2,
+     "linha": null,
+     "lados": [
+      "V",
+      "Eclipse"
+     ],
+     "p1": 0.5,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.86,
+     "liquidez": 99.86
+    },
+    {
+     "tipo": "totals",
+     "mapa": 0,
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "fonte_preco": "meio_do_livro",
+     "spread": 0.88,
+     "liquidez": 25.6993
+    }
+   ]
+  }
+ ]
 }
