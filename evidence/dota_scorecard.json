@@ -1,25 +1,25 @@
 {
  "season": 2026,
  "geral": {
-  "n": 13574,
-  "nota": 7.2,
-  "logloss": 0.623,
-  "acuracia": 0.636,
-  "ece": 0.022
+  "n": 13580,
+  "nota": 7.21,
+  "logloss": 0.6229,
+  "acuracia": 0.637,
+  "ece": 0.021
  },
  "conhecidos": {
-  "n": 8730,
+  "n": 8733,
   "nota": 6.14,
-  "logloss": 0.6569,
-  "acuracia": 0.604,
-  "ece": 0.035
+  "logloss": 0.6567,
+  "acuracia": 0.606,
+  "ece": 0.034
  },
  "pouco_conhecidos": {
-  "n": 4844,
-  "nota": 9.13,
-  "logloss": 0.5619,
-  "acuracia": 0.694,
-  "ece": 0.051
+  "n": 4847,
+  "nota": 9.12,
+  "logloss": 0.562,
+  "acuracia": 0.695,
+  "ece": 0.053
  },
  "torneios": [
   {
@@ -72,9 +72,9 @@
   },
   {
    "n": 3990,
-   "nota": 5.44,
-   "logloss": 0.6791,
-   "acuracia": 0.554,
+   "nota": 5.46,
+   "logloss": 0.6785,
+   "acuracia": 0.558,
    "ece": 0.044,
    "torneio": "Ultras Dota Pro League  2025-26"
   },
@@ -151,11 +151,11 @@
    "torneio": "1win Essence I"
   },
   {
-   "n": 903,
-   "nota": 6.2,
-   "logloss": 0.6548,
-   "acuracia": 0.601,
-   "ece": 0.026,
+   "n": 909,
+   "nota": 6.18,
+   "logloss": 0.6556,
+   "acuracia": 0.6,
+   "ece": 0.027,
    "torneio": "Ultras Dota Pro League  2026-2027"
   },
   {
@@ -345,7 +345,7 @@
   {
    "n": 184,
    "nota": 10.0,
-   "logloss": 0.4998,
+   "logloss": 0.4997,
    "acuracia": 0.766,
    "ece": 0.063,
    "torneio": "EPL World Series: Southeast Asia 2026-2027 Season"

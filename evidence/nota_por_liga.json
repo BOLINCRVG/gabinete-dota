@@ -1,7 +1,7 @@
 {
- "gerado_em": "2026-12-30T15:13:56",
+ "gerado_em": "2026-12-31T02:50:27",
  "season": 2026,
- "nota_geral": 7.2,
+ "nota_geral": 7.21,
  "min_n": 60,
  "ligas": [
   {
@@ -62,9 +62,9 @@
    "liga": "Ultras Dota Pro League  2025-26",
    "tier": "",
    "n": 3990,
-   "nota": 5.44,
-   "logloss": 0.6791,
-   "acuracia": 0.554,
+   "nota": 5.46,
+   "logloss": 0.6785,
+   "acuracia": 0.558,
    "ece": 0.044
   },
   {
@@ -151,11 +151,11 @@
   {
    "liga": "Ultras Dota Pro League  2026-2027",
    "tier": "",
-   "n": 903,
-   "nota": 6.2,
-   "logloss": 0.6548,
-   "acuracia": 0.601,
-   "ece": 0.026
+   "n": 909,
+   "nota": 6.18,
+   "logloss": 0.6556,
+   "acuracia": 0.6,
+   "ece": 0.027
   },
   {
    "liga": "CCT Dota 2 Season 2 Series 8",
@@ -369,7 +369,7 @@
    "tier": "",
    "n": 184,
    "nota": 10.0,
-   "logloss": 0.4998,
+   "logloss": 0.4997,
    "acuracia": 0.766,
    "ece": 0.063
   },
