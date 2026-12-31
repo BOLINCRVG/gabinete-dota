@@ -1,25 +1,25 @@
 {
  "season": 2026,
  "geral": {
-  "n": 13580,
+  "n": 13589,
   "nota": 7.21,
-  "logloss": 0.6229,
+  "logloss": 0.6228,
   "acuracia": 0.637,
-  "ece": 0.021
+  "ece": 0.02
  },
  "conhecidos": {
-  "n": 8733,
-  "nota": 6.14,
-  "logloss": 0.6567,
+  "n": 8741,
+  "nota": 6.15,
+  "logloss": 0.6565,
   "acuracia": 0.606,
   "ece": 0.034
  },
  "pouco_conhecidos": {
-  "n": 4847,
-  "nota": 9.12,
-  "logloss": 0.562,
-  "acuracia": 0.695,
-  "ece": 0.053
+  "n": 4848,
+  "nota": 9.13,
+  "logloss": 0.5619,
+  "acuracia": 0.693,
+  "ece": 0.052
  },
  "torneios": [
   {
@@ -71,20 +71,20 @@
    "torneio": "The Games of the Future 2026"
   },
   {
-   "n": 3990,
-   "nota": 5.46,
-   "logloss": 0.6785,
-   "acuracia": 0.558,
-   "ece": 0.044,
-   "torneio": "Ultras Dota Pro League  2025-26"
-  },
-  {
    "n": 87,
    "nota": 5.47,
    "logloss": 0.6783,
    "acuracia": 0.598,
    "ece": 0.129,
    "torneio": "BLAST SLAM VIII"
+  },
+  {
+   "n": 3990,
+   "nota": 5.47,
+   "logloss": 0.6783,
+   "acuracia": 0.555,
+   "ece": 0.044,
+   "torneio": "Ultras Dota Pro League  2025-26"
   },
   {
    "n": 60,
@@ -151,11 +151,11 @@
    "torneio": "1win Essence I"
   },
   {
-   "n": 909,
-   "nota": 6.18,
-   "logloss": 0.6556,
-   "acuracia": 0.6,
-   "ece": 0.027,
+   "n": 918,
+   "nota": 6.22,
+   "logloss": 0.6544,
+   "acuracia": 0.608,
+   "ece": 0.02,
    "torneio": "Ultras Dota Pro League  2026-2027"
   },
   {
@@ -329,7 +329,7 @@
   {
    "n": 238,
    "nota": 10.0,
-   "logloss": 0.4956,
+   "logloss": 0.4957,
    "acuracia": 0.765,
    "ece": 0.071,
    "torneio": "DreamLeague Season 28 Qualifiers"
@@ -337,7 +337,7 @@
   {
    "n": 226,
    "nota": 10.0,
-   "logloss": 0.527,
+   "logloss": 0.5271,
    "acuracia": 0.73,
    "ece": 0.069,
    "torneio": "DreamLeague Season 30 Qualifiers"
@@ -345,7 +345,7 @@
   {
    "n": 184,
    "nota": 10.0,
-   "logloss": 0.4997,
+   "logloss": 0.4998,
    "acuracia": 0.766,
    "ece": 0.063,
    "torneio": "EPL World Series: Southeast Asia 2026-2027 Season"
