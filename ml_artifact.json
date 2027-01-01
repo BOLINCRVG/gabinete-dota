@@ -16185,7 +16185,7 @@
     "b": 0.0845742240118233
   },
   "meta": {
-    "trained_at": "2026-12-31T15:45:53+00:00",
+    "trained_at": "2027-01-01T03:03:06+00:00",
     "data_min_date": "2026-01-02",
     "data_max_date": "2026-12-31",
     "cutoff_date": "2026-12-01",
@@ -27340,7 +27340,7 @@
       ]
     },
     "incremental": {
-      "last_run_at": "2026-12-31T15:45:53+00:00",
+      "last_run_at": "2027-01-01T03:03:06+00:00",
       "added_games": 1248,
       "csv_used": [
         "CSV_DIARIO/2026_Dota_match_data_oe_like.csv"
@@ -27354,7 +27354,7 @@
       "players_artifact": "players_artifact.json",
       "new_games": 1248,
       "games_used": 0,
-      "updated_at": "2026-12-31T15:45:53Z"
+      "updated_at": "2027-01-01T03:03:06Z"
     }
   }
 }

@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-31T14:57:44+00:00",
+ "quando": "2027-01-01T02:14:42+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9181178439,
-  "data": "2026-12-30T19:14:07.000Z"
+  "match_id": 9182808037,
+  "data": "2026-12-31T13:39:24.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -29,7 +29,7 @@
   "20275": {
    "status": 200,
    "partidas": 38,
-   "mais_novas_que_a_base": 9,
+   "mais_novas_que_a_base": 0,
    "resultado": 1
   }
  },
@@ -56,8 +56,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 25,
-  "com_scoreboard": 23,
+  "jogos": 4,
+  "com_scoreboard": 3,
   "estrutura_jogo": {
    "players": [
     {
@@ -66,18 +66,6 @@
      "team": "int"
     }
    ],
-   "radiant_team": {
-    "team_name": "str",
-    "team_id": "int",
-    "team_logo": "int",
-    "complete": "bool"
-   },
-   "dire_team": {
-    "team_name": "str",
-    "team_id": "int",
-    "team_logo": "int",
-    "complete": "bool"
-   },
    "lobby_id": "int",
    "match_id": "int",
    "spectators": "int",
@@ -88,22 +76,13 @@
    "dire_series_wins": "int",
    "series_type": "int",
    "scoreboard": {
-    "duration": "float",
+    "duration": "int",
     "roshan_respawn_timer": "int",
     "radiant": {
      "score": "int",
      "tower_state": "int",
      "barracks_state": "int",
-     "picks": [
-      "dict"
-     ],
-     "bans": [
-      "dict"
-     ],
      "players": [
-      "dict"
-     ],
-     "abilities": [
       "dict"
      ]
     },
@@ -111,62 +90,53 @@
      "score": "int",
      "tower_state": "int",
      "barracks_state": "int",
-     "picks": [
-      "dict"
-     ],
-     "bans": [
-      "dict"
-     ],
      "players": [
-      "dict"
-     ],
-     "abilities": [
       "dict"
      ]
     }
    }
   },
-  "lidos_pelo_app": 11,
+  "lidos_pelo_app": 1,
   "exemplo_lido": {
-   "radiant": "大香蕉",
-   "dire": "宝宝巴士",
+   "radiant": "Wild Dragon",
+   "dire": "Moonwalkers",
    "picks": [
     [
-     "19",
-     "39",
-     "60",
-     "119",
-     "87"
+     "81",
+     "136",
+     "120",
+     "40",
+     "86"
     ],
     [
-     "65",
-     "100",
-     "126",
-     "110",
-     "86"
+     "42",
+     "35",
+     "41",
+     "91",
+     "20"
     ]
    ],
    "bans": [
     [
-     "16",
-     "114",
-     "38",
-     "57",
-     "54",
-     "135",
-     "89"
+     "63",
+     "47",
+     "121",
+     "3",
+     "56",
+     "4",
+     "6"
     ],
     [
-     "121",
+     "18",
+     "50",
+     "57",
      "7",
-     "137",
-     "97",
+     "88",
      "102",
-     "76",
-     "93"
+     "114"
     ]
    ],
-   "duracao": 1629.566650390625
+   "duracao": 1003.86669921875
   }
  }
 }
