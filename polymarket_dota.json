@@ -1,15 +1,15 @@
 {
- "coletado_em": "2027-01-01T03:13:10+00:00",
+ "coletado_em": "2027-01-01T11:49:16+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=102366",
  "partidas": [
   {
    "time_a": "Spirit Academy",
    "time_b": "Troll Division",
-   "p_a": 0.83,
-   "p_b": 0.17,
+   "p_a": 0.845,
+   "p_b": 0.155,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.18,
-   "liquidez": 2383.9205,
+   "spread": 0.15,
+   "liquidez": 2480.7305,
    "volume": 3.707863,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Last Chance Qualifier",
@@ -24,10 +24,10 @@
       "Spirit Academy",
       "Troll Division"
      ],
-     "p1": 0.535,
+     "p1": 0.715,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.69,
-     "liquidez": 129.0399
+     "spread": 0.41,
+     "liquidez": 658.5242
     },
     {
      "tipo": "child_moneyline",
@@ -37,10 +37,10 @@
       "Spirit Academy",
       "Troll Division"
      ],
-     "p1": 0.52,
+     "p1": 0.65,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.6,
-     "liquidez": 161.8881
+     "spread": 0.32,
+     "liquidez": 297.8595
     },
     {
      "tipo": "totals",
@@ -50,21 +50,21 @@
       "Over",
       "Under"
      ],
-     "p1": 0.225,
+     "p1": 0.215,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.29,
-     "liquidez": 825.0187
+     "spread": 0.31,
+     "liquidez": 825.539
     }
    ]
   },
   {
    "time_a": "V",
    "time_b": "Eclipse",
-   "p_a": 0.565,
-   "p_b": 0.435,
+   "p_a": 0.805,
+   "p_b": 0.195,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.69,
-   "liquidez": 142.9118,
+   "spread": 0.19,
+   "liquidez": 2317.8724,
    "volume": 3.548385,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Last Chance Qualifier",
@@ -79,10 +79,10 @@
       "V",
       "Eclipse"
      ],
-     "p1": 0.495,
+     "p1": 0.505,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.61,
-     "liquidez": 116.149
+     "spread": 0.67,
+     "liquidez": 137.1559
     },
     {
      "tipo": "child_moneyline",
@@ -94,8 +94,8 @@
      ],
      "p1": 0.48,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.74,
-     "liquidez": 147.6972
+     "spread": 0.72,
+     "liquidez": 165.0492
     },
     {
      "tipo": "totals",
@@ -105,21 +105,21 @@
       "Over",
       "Under"
      ],
-     "p1": 0.51,
+     "p1": 0.49,
      "fonte_preco": "meio_do_livro",
      "spread": 0.86,
-     "liquidez": 25.6998
+     "liquidez": 25.6987
     }
    ]
   },
   {
    "time_a": "potn9ki",
    "time_b": "Eclipse",
-   "p_a": 0.525,
-   "p_b": 0.475,
+   "p_a": 0.695,
+   "p_b": 0.305,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.71,
-   "liquidez": 148.3687,
+   "spread": 0.19,
+   "liquidez": 700.6686,
    "volume": 3.7931,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Last Chance Qualifier",
@@ -134,10 +134,10 @@
       "potn9ki",
       "Eclipse"
      ],
-     "p1": 0.75,
+     "p1": 0.585,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.26,
-     "liquidez": 122.0973
+     "spread": 0.49,
+     "liquidez": 164.3109
     },
     {
      "tipo": "child_moneyline",
@@ -147,10 +147,10 @@
       "potn9ki",
       "Eclipse"
      ],
-     "p1": 0.74,
+     "p1": 0.585,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.24,
-     "liquidez": 122.1793
+     "spread": 0.49,
+     "liquidez": 157.273
     },
     {
      "tipo": "totals",
@@ -162,19 +162,19 @@
      ],
      "p1": 0.51,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.86,
-     "liquidez": 28.1597
+     "spread": 0.78,
+     "liquidez": 53.7678
     }
    ]
   },
   {
    "time_a": "potn9ki",
    "time_b": "Troll Division",
-   "p_a": 0.465,
-   "p_b": 0.535,
+   "p_a": 0.645,
+   "p_b": 0.355,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.79,
-   "liquidez": 121.379,
+   "spread": 0.45,
+   "liquidez": 135.928,
    "volume": null,
    "bo": 3,
    "torneio": "Esports Pro Circuit  Last Chance Qualifier",
@@ -189,10 +189,10 @@
       "potn9ki",
       "Troll Division"
      ],
-     "p1": 0.525,
+     "p1": 0.595,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.77,
-     "liquidez": 109.6483
+     "spread": 0.47,
+     "liquidez": 180.249
     },
     {
      "tipo": "child_moneyline",
@@ -202,10 +202,10 @@
       "potn9ki",
       "Troll Division"
      ],
-     "p1": 0.5,
+     "p1": 0.615,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.72,
-     "liquidez": 112.6093
+     "spread": 0.51,
+     "liquidez": 196.8506
     },
     {
      "tipo": "totals",
@@ -217,8 +217,8 @@
      ],
      "p1": 0.5,
      "fonte_preco": "meio_do_livro",
-     "spread": 0.92,
-     "liquidez": 15.9
+     "spread": 0.84,
+     "liquidez": 25.6991
     }
    ]
   }
