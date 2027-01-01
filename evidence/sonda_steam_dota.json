@@ -1,5 +1,5 @@
 {
- "quando": "2027-01-01T02:14:42+00:00",
+ "quando": "2027-01-01T13:09:38+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
   "match_id": 9182808037,
@@ -28,8 +28,8 @@
  "GetMatchHistory_por_liga": {
   "20275": {
    "status": 200,
-   "partidas": 38,
-   "mais_novas_que_a_base": 0,
+   "partidas": 39,
+   "mais_novas_que_a_base": 4,
    "resultado": 1
   }
  },
@@ -56,8 +56,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 4,
-  "com_scoreboard": 3,
+  "jogos": 18,
+  "com_scoreboard": 16,
   "estrutura_jogo": {
    "players": [
     {
@@ -76,13 +76,16 @@
    "dire_series_wins": "int",
    "series_type": "int",
    "scoreboard": {
-    "duration": "int",
+    "duration": "float",
     "roshan_respawn_timer": "int",
     "radiant": {
      "score": "int",
      "tower_state": "int",
      "barracks_state": "int",
      "players": [
+      "dict"
+     ],
+     "abilities": [
       "dict"
      ]
     },
@@ -92,51 +95,54 @@
      "barracks_state": "int",
      "players": [
       "dict"
+     ],
+     "abilities": [
+      "dict"
      ]
     }
    }
   },
-  "lidos_pelo_app": 1,
+  "lidos_pelo_app": 6,
   "exemplo_lido": {
-   "radiant": "Wild Dragon",
-   "dire": "Moonwalkers",
+   "radiant": "",
+   "dire": "",
    "picks": [
     [
-     "81",
+     "27",
      "136",
-     "120",
-     "40",
-     "86"
+     "63",
+     "135",
+     "114"
     ],
     [
-     "42",
-     "35",
-     "41",
-     "91",
-     "20"
+     "60",
+     "131",
+     "22",
+     "7",
+     "138"
     ]
    ],
    "bans": [
     [
-     "63",
-     "47",
-     "121",
-     "3",
-     "56",
-     "4",
-     "6"
+     "82",
+     "16",
+     "105",
+     "128",
+     "43",
+     "76",
+     "126"
     ],
     [
-     "18",
-     "50",
-     "57",
-     "7",
-     "88",
-     "102",
-     "114"
+     "90",
+     "34",
+     "21",
+     "86",
+     "71",
+     "110",
+     "47"
     ]
    ],
-   "duracao": 1003.86669921875
+   "duracao": 0.0
   }
  }
 }
