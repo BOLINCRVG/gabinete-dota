@@ -1,9 +1,9 @@
 {
- "quando": "2027-01-01T13:09:38+00:00",
+ "quando": "2027-01-02T01:39:16+00:00",
  "tem_chave": true,
  "ultimo_jogo_na_base": {
-  "match_id": 9182808037,
-  "data": "2026-12-31T13:39:24.000Z"
+  "match_id": 9184754687,
+  "data": "2027-01-01T11:57:17.000Z"
  },
  "estrutura_history": {
   "series_id": "int",
@@ -28,8 +28,8 @@
  "GetMatchHistory_por_liga": {
   "20275": {
    "status": 200,
-   "partidas": 39,
-   "mais_novas_que_a_base": 4,
+   "partidas": 43,
+   "mais_novas_que_a_base": 9,
    "resultado": 1
   }
  },
@@ -56,8 +56,8 @@
  },
  "GetLiveLeagueGames": {
   "status": 200,
-  "jogos": 18,
-  "com_scoreboard": 16,
+  "jogos": 12,
+  "com_scoreboard": 11,
   "estrutura_jogo": {
    "players": [
     {
@@ -82,6 +82,12 @@
      "score": "int",
      "tower_state": "int",
      "barracks_state": "int",
+     "picks": [
+      "dict"
+     ],
+     "bans": [
+      "dict"
+     ],
      "players": [
       "dict"
      ],
@@ -93,6 +99,12 @@
      "score": "int",
      "tower_state": "int",
      "barracks_state": "int",
+     "picks": [
+      "dict"
+     ],
+     "bans": [
+      "dict"
+     ],
      "players": [
       "dict"
      ],
@@ -102,47 +114,46 @@
     }
    }
   },
-  "lidos_pelo_app": 6,
+  "lidos_pelo_app": 8,
   "exemplo_lido": {
    "radiant": "",
    "dire": "",
    "picks": [
     [
-     "27",
-     "136",
-     "63",
-     "135",
-     "114"
+     "1",
+     "89",
+     "51",
+     "35",
+     "79"
     ],
     [
      "60",
-     "131",
-     "22",
-     "7",
-     "138"
+     "67",
+     "126",
+     "121",
+     "40"
     ]
    ],
    "bans": [
     [
-     "82",
+     "57",
+     "2",
+     "21",
+     "31",
      "16",
-     "105",
-     "128",
-     "43",
-     "76",
-     "126"
+     "97"
     ],
     [
-     "90",
-     "34",
-     "21",
-     "86",
-     "71",
-     "110",
-     "47"
+     "42",
+     "47",
+     "73",
+     "119",
+     "114",
+     "17",
+     "102"
     ]
    ],
-   "duracao": 0.0
+   "duracao": 1151.300048828125
   }
  }
 }
